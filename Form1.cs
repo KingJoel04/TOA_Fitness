@@ -16,5 +16,38 @@ namespace TOA_Fitness
         {
             InitializeComponent();
         }
+
+        private void Registration_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnAccount_Click(object sender, EventArgs e)
+        {
+           
+            if (txtEmail.Text == "" || txtUsername.Text == "" ||
+                txtPassword.Text == "" || txtCPassword.Text == "")
+            {
+                MessageBox.Show("Please fill in all fields.");
+            }
+            else if (!txtEmail.Text.Contains("@") || !txtEmail.Text.Contains("."))
+            {
+                MessageBox.Show("Please enter a valid email address.");
+            }
+            else if (txtPassword.Text != txtCPassword.Text)
+            {
+                MessageBox.Show("Passwords do not match.");
+            }
+            else
+            {
+                MessageBox.Show("Registration successful!");
+            }
+        }
     }
+    
 }
