@@ -20,39 +20,55 @@ namespace TOA_Fitness
 
         private void buttonLogin_Click(object sender, EventArgs e)
         {
-            string UsersName = textBoxUsers.Text;
-            string Password = textBoxPassword.Text;
+            try { string UsersName = textBoxUsers.Text.Trim();
+                string Password = textBoxPassword.Text.Trim();
 
-            string Filepath = "C:\\AIC\\Programing-2\\Users.CSV";
+                string Filepath = "C:\\AIC\\Programing-2\\Users.CSV";
 
-            String[] lines = File.ReadAllLines(Filepath);
+                if (!File.Exists(Filepath))
 
-            bool Login = false;
-
-            for(int i = 1; i < lines.Length; i++)
-
-            {
-                string[] parts = lines[i].Split(',');
-
-                if (parts[0] == UsersName && parts[1] == Password)
                 {
-                    Login = true;
-                    break;
+                    MessageBox.Show("FilePath doesn't exist!!");
+
+                    return;
+
+                }
+
+
+                String[] lines = File.ReadAllLines(Filepath);
+
+                bool Login = false;
+
+                for (int i = 1; i < lines.Length; i++)
+
+                {
+                    string[] parts = lines[i].Split(',');
+
+                    if (parts[0] == UsersName && parts[1] == Password)
+                    {
+                        Login = true;
+                        break;
+                    }
+                }
+
+                if (Login)
+                {
+                    textBoxUsers.Clear();
+                    textBoxPassword.Clear();
+                    MessageBox.Show("Login Successful.Wellcome to TOA FITNESS");
+                }
+                else
+                {
+                    textBoxUsers.Clear();
+                    textBoxPassword.Clear();
+                    MessageBox.Show("Invelid User Name or Passowrd!!");
                 }
             }
-
-            if (Login)
+            catch(Exception ex)
             {
-                textBoxUsers.Clear();
-                textBoxPassword.Clear();
-                MessageBox.Show("Login Successful.Wellcome to TOA FITNESS");
+                MessageBox.Show(ex.Message);
             }
-            else
-            {
-                textBoxUsers.Clear();
-                textBoxPassword.Clear();
-                MessageBox.Show("Invelid User Name or Passowrd!!");
+            
             }
-        }
     }
 }
