@@ -1,4 +1,5 @@
 ﻿using System;
+using System.IO;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -45,7 +46,18 @@ namespace TOA_Fitness
             }
             else
             {
+                // Write the user's email, username and password into the CSV file
+                StreamWriter sw = new StreamWriter("Users.csv", true);
+
+                    sw.WriteLine(txtEmail.Text + "," +
+                                 txtUsername.Text + "," +
+                                 txtPassword.Text);
+                // Close the file after saving the information
+                sw.Close();
+                
+
                 MessageBox.Show("Registration successful!");
+                
             }
         }
     }
