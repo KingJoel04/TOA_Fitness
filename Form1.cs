@@ -16,6 +16,10 @@ namespace TOA_Fitness
         public Registration()
         {
             InitializeComponent();
+            txtPassword.UseSystemPasswordChar = true;
+            txtCPassword.UseSystemPasswordChar = true;
+            iconButton1.IconSize = 16;
+            iconButton2.IconSize = 16;
         }
 
         private void Registration_Load(object sender, EventArgs e)
@@ -58,6 +62,34 @@ namespace TOA_Fitness
 
                 MessageBox.Show("Registration successful!");
                 
+            }
+        }
+
+        private void iconButton1_Click(object sender, EventArgs e)
+        {
+            if (txtPassword.UseSystemPasswordChar == true)
+            {
+                txtPassword.UseSystemPasswordChar = false;
+                iconButton1.IconChar = FontAwesome.Sharp.IconChar.EyeSlash;
+            }
+            else
+            {
+                txtPassword.UseSystemPasswordChar = true;
+                iconButton1.IconChar = FontAwesome.Sharp.IconChar.Eye;
+            }
+        }
+
+        private void iconButton2_Click(object sender, EventArgs e)
+        {
+            if (txtCPassword.UseSystemPasswordChar == true)
+            {
+                txtCPassword.UseSystemPasswordChar = false;
+                iconButton2.IconChar = FontAwesome.Sharp.IconChar.EyeSlash;
+            }
+            else
+            {
+                txtCPassword.UseSystemPasswordChar = true;
+                iconButton2.IconChar = FontAwesome.Sharp.IconChar.Eye;
             }
         }
     }
