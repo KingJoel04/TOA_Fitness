@@ -41,11 +41,11 @@
             this.button3 = new System.Windows.Forms.Button();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.panel1 = new System.Windows.Forms.Panel();
-            this.panel2 = new System.Windows.Forms.Panel();
-            this.panel3 = new System.Windows.Forms.Panel();
             this.label5 = new System.Windows.Forms.Label();
-            this.label6 = new System.Windows.Forms.Label();
+            this.panel2 = new System.Windows.Forms.Panel();
             this.label7 = new System.Windows.Forms.Label();
+            this.panel3 = new System.Windows.Forms.Panel();
+            this.label6 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
@@ -76,7 +76,6 @@
             this.label2.Size = new System.Drawing.Size(240, 81);
             this.label2.TabIndex = 4;
             this.label2.Text = "1. 24/7 GYM ACCESS\r\n2. GYM EQUIPMENT\r\n3. YOGA AREA";
-            this.label2.Click += new System.EventHandler(this.label2_Click);
             // 
             // label3
             // 
@@ -89,7 +88,6 @@
             this.label3.Size = new System.Drawing.Size(240, 135);
             this.label3.TabIndex = 5;
             this.label3.Text = "1. 24/7 GYM ACCESS\r\n2. GYM EQUIPMENT\r\n3. YOGA AREA\r\n4. SAUNA\r\n5. SWIMMING POOL";
-            this.label3.Click += new System.EventHandler(this.label3_Click);
             // 
             // label4
             // 
@@ -102,7 +100,6 @@
             this.label4.TabIndex = 6;
             this.label4.Text = "1. 24/7 GYM ACCESS\r\n2. GYM EQUIPMENT\r\n3. YOGA AREA\r\n4. SAUNA\r\n5. SWIMMING POOL\r\n6" +
     ". PREWORKOUT\r\n7. BOOK YOGA CLASS\r\n8. PERSONAL TRAINING";
-            this.label4.Click += new System.EventHandler(this.label4_Click);
             // 
             // notifyIcon1
             // 
@@ -133,7 +130,6 @@
             this.button1.TabIndex = 12;
             this.button1.Text = "Join Now";
             this.button1.UseVisualStyleBackColor = false;
-            this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
             // button2
             // 
@@ -146,7 +142,6 @@
             this.button2.TabIndex = 13;
             this.button2.Text = "Join Now";
             this.button2.UseVisualStyleBackColor = false;
-            this.button2.Click += new System.EventHandler(this.button2_Click);
             // 
             // button3
             // 
@@ -182,6 +177,17 @@
             this.panel1.Size = new System.Drawing.Size(242, 303);
             this.panel1.TabIndex = 16;
             // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.BackColor = System.Drawing.Color.Transparent;
+            this.label5.Font = new System.Drawing.Font("Garamond", 22F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.Location = new System.Drawing.Point(31, 9);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(180, 100);
+            this.label5.TabIndex = 19;
+            this.label5.Text = "SILVER\r\n   $9.99";
+            // 
             // panel2
             // 
             this.panel2.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("panel2.BackgroundImage")));
@@ -192,6 +198,17 @@
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(316, 405);
             this.panel2.TabIndex = 17;
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.BackColor = System.Drawing.Color.Transparent;
+            this.label7.Font = new System.Drawing.Font("Garamond", 22F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.Location = new System.Drawing.Point(-3, 4);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(340, 100);
+            this.label7.TabIndex = 21;
+            this.label7.Text = "   PLATINUM    \r\n        $16.99";
             // 
             // panel3
             // 
@@ -204,39 +221,16 @@
             this.panel3.Size = new System.Drawing.Size(252, 306);
             this.panel3.TabIndex = 18;
             // 
-            // label5
-            // 
-            this.label5.AutoSize = true;
-            this.label5.BackColor = System.Drawing.Color.Transparent;
-            this.label5.Font = new System.Drawing.Font("Garamond", 22F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.Location = new System.Drawing.Point(31, 9);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(180, 100);
-            this.label5.TabIndex = 19;
-            this.label5.Text = "SILVER\r\n   $9.99";
-            // 
             // label6
             // 
             this.label6.AutoSize = true;
             this.label6.BackColor = System.Drawing.Color.Transparent;
             this.label6.Font = new System.Drawing.Font("Garamond", 22F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.Location = new System.Drawing.Point(36, 7);
+            this.label6.Location = new System.Drawing.Point(46, 7);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(151, 100);
             this.label6.TabIndex = 20;
             this.label6.Text = "GOLD\r\n $14.99";
-            this.label6.Click += new System.EventHandler(this.label6_Click);
-            // 
-            // label7
-            // 
-            this.label7.AutoSize = true;
-            this.label7.BackColor = System.Drawing.Color.Transparent;
-            this.label7.Font = new System.Drawing.Font("Garamond", 22F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.Location = new System.Drawing.Point(-1, 4);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(340, 100);
-            this.label7.TabIndex = 21;
-            this.label7.Text = "   PLATINUM    \r\n        $16.99";
             // 
             // Membership
             // 
@@ -254,7 +248,6 @@
             this.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.Name = "Membership";
             this.Text = "VarishMembership";
-            this.Load += new System.EventHandler(this.Membership_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
