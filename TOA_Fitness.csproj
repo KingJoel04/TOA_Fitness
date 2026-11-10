@@ -145,5 +145,8 @@
   <ItemGroup>
     <None Include="Resources\download %2813%29.jpg" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TOA Fitness logo.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
