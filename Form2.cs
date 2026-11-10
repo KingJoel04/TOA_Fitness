@@ -44,7 +44,7 @@ namespace TOA_Fitness
                 {
                     string[] parts = lines[i].Split(',');
 
-                    if (parts[0] == UsersName && parts[1] == Password)
+                    if (parts[1] == UsersName && parts[2] == Password)
                     {
                         Login = true;
                         break;
@@ -70,5 +70,25 @@ namespace TOA_Fitness
             }
             
             }
+
+        private void Login_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textBoxUsers_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label3_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

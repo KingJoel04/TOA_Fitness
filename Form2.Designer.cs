@@ -31,19 +31,23 @@
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.textBoxPassword = new System.Windows.Forms.TextBox();
             this.textBoxUsers = new System.Windows.Forms.TextBox();
-            this.label1 = new System.Windows.Forms.Label();
-            this.label2 = new System.Windows.Forms.Label();
+            this.labelUserName = new System.Windows.Forms.Label();
+            this.labelPassword = new System.Windows.Forms.Label();
             this.buttonLogin = new System.Windows.Forms.Button();
-            this.label3 = new System.Windows.Forms.Label();
+            this.buttonRegistration = new System.Windows.Forms.Button();
+            this.labelLogin = new System.Windows.Forms.Label();
+            this.pictureBox2 = new System.Windows.Forms.PictureBox();
+            this.linkLabelForgotPassword = new System.Windows.Forms.LinkLabel();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.SuspendLayout();
             // 
             // pictureBox1
             // 
-            this.pictureBox1.BackColor = System.Drawing.Color.Navy;
+            this.pictureBox1.BackColor = System.Drawing.Color.AliceBlue;
             this.pictureBox1.Image = global::TOA_Fitness.Properties.Resources.Gemini_Generated_Image_fwhvp9fwhvp9fwhv1;
-            this.pictureBox1.Location = new System.Drawing.Point(512, 200);
-            this.pictureBox1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pictureBox1.Location = new System.Drawing.Point(568, 152);
+            this.pictureBox1.Margin = new System.Windows.Forms.Padding(4);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(182, 143);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -52,105 +56,143 @@
             // 
             // textBoxPassword
             // 
-            this.textBoxPassword.BackColor = System.Drawing.Color.Navy;
+            this.textBoxPassword.BackColor = System.Drawing.Color.AliceBlue;
             this.textBoxPassword.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.textBoxPassword.Font = new System.Drawing.Font("Calibri", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBoxPassword.ForeColor = System.Drawing.SystemColors.MenuBar;
-            this.textBoxPassword.Location = new System.Drawing.Point(477, 484);
-            this.textBoxPassword.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.textBoxPassword.Location = new System.Drawing.Point(528, 400);
+            this.textBoxPassword.Margin = new System.Windows.Forms.Padding(4);
             this.textBoxPassword.Multiline = true;
             this.textBoxPassword.Name = "textBoxPassword";
-            this.textBoxPassword.Size = new System.Drawing.Size(301, 44);
+            this.textBoxPassword.Size = new System.Drawing.Size(271, 43);
             this.textBoxPassword.TabIndex = 1;
             this.textBoxPassword.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
             // textBoxUsers
             // 
-            this.textBoxUsers.BackColor = System.Drawing.Color.Navy;
+            this.textBoxUsers.BackColor = System.Drawing.Color.AliceBlue;
             this.textBoxUsers.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.textBoxUsers.Font = new System.Drawing.Font("Calibri", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBoxUsers.ForeColor = System.Drawing.SystemColors.MenuBar;
-            this.textBoxUsers.Location = new System.Drawing.Point(504, 388);
-            this.textBoxUsers.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.textBoxUsers.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.textBoxUsers.Location = new System.Drawing.Point(528, 327);
+            this.textBoxUsers.Margin = new System.Windows.Forms.Padding(4);
             this.textBoxUsers.Multiline = true;
             this.textBoxUsers.Name = "textBoxUsers";
-            this.textBoxUsers.Size = new System.Drawing.Size(274, 48);
+            this.textBoxUsers.Size = new System.Drawing.Size(271, 48);
             this.textBoxUsers.TabIndex = 2;
             this.textBoxUsers.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            this.textBoxUsers.TextChanged += new System.EventHandler(this.textBoxUsers_TextChanged);
             // 
-            // label1
+            // labelUserName
             // 
-            this.label1.BackColor = System.Drawing.Color.Navy;
-            this.label1.Font = new System.Drawing.Font("Calibri", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.label1.Location = new System.Drawing.Point(375, 388);
-            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(142, 48);
-            this.label1.TabIndex = 3;
-            this.label1.Text = "User Name :";
-            this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.labelUserName.BackColor = System.Drawing.Color.Transparent;
+            this.labelUserName.Font = new System.Drawing.Font("Garamond", 13F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelUserName.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.labelUserName.Location = new System.Drawing.Point(281, 327);
+            this.labelUserName.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.labelUserName.Name = "labelUserName";
+            this.labelUserName.Size = new System.Drawing.Size(249, 48);
+            this.labelUserName.TabIndex = 3;
+            this.labelUserName.Text = "👤User Name :";
+            this.labelUserName.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
-            // label2
+            // labelPassword
             // 
-            this.label2.BackColor = System.Drawing.Color.Navy;
-            this.label2.Font = new System.Drawing.Font("Calibri", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.label2.Location = new System.Drawing.Point(375, 484);
-            this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(108, 44);
-            this.label2.TabIndex = 4;
-            this.label2.Text = "Password :";
-            this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.labelPassword.BackColor = System.Drawing.Color.Transparent;
+            this.labelPassword.Font = new System.Drawing.Font("Garamond", 15F, System.Drawing.FontStyle.Bold);
+            this.labelPassword.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.labelPassword.Location = new System.Drawing.Point(300, 400);
+            this.labelPassword.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.labelPassword.Name = "labelPassword";
+            this.labelPassword.Size = new System.Drawing.Size(205, 44);
+            this.labelPassword.TabIndex = 4;
+            this.labelPassword.Text = "🔒Password :";
+            this.labelPassword.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.labelPassword.Click += new System.EventHandler(this.label2_Click);
             // 
             // buttonLogin
             // 
-            this.buttonLogin.BackColor = System.Drawing.Color.Navy;
-            this.buttonLogin.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.buttonLogin.BackColor = System.Drawing.Color.MidnightBlue;
+            this.buttonLogin.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.buttonLogin.ForeColor = System.Drawing.Color.AliceBlue;
-            this.buttonLogin.Location = new System.Drawing.Point(477, 555);
-            this.buttonLogin.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.buttonLogin.Location = new System.Drawing.Point(550, 468);
+            this.buttonLogin.Margin = new System.Windows.Forms.Padding(4);
             this.buttonLogin.Name = "buttonLogin";
-            this.buttonLogin.Size = new System.Drawing.Size(240, 82);
+            this.buttonLogin.Size = new System.Drawing.Size(222, 59);
             this.buttonLogin.TabIndex = 5;
             this.buttonLogin.Text = "Login";
             this.buttonLogin.UseVisualStyleBackColor = false;
             this.buttonLogin.Click += new System.EventHandler(this.buttonLogin_Click);
             // 
-            // label3
+            // buttonRegistration
             // 
-            this.label3.BackColor = System.Drawing.Color.Navy;
-            this.label3.Font = new System.Drawing.Font("Perpetua", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.ForeColor = System.Drawing.SystemColors.InactiveBorder;
-            this.label3.Location = new System.Drawing.Point(428, 63);
-            this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(386, 111);
-            this.label3.TabIndex = 6;
-            this.label3.Text = "TOA FITNESS";
-            this.label3.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.buttonRegistration.BackColor = System.Drawing.Color.MidnightBlue;
+            this.buttonRegistration.Font = new System.Drawing.Font("Arial Narrow", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.buttonRegistration.ForeColor = System.Drawing.Color.Transparent;
+            this.buttonRegistration.Location = new System.Drawing.Point(550, 583);
+            this.buttonRegistration.Name = "buttonRegistration";
+            this.buttonRegistration.Size = new System.Drawing.Size(222, 54);
+            this.buttonRegistration.TabIndex = 7;
+            this.buttonRegistration.Text = "Register";
+            this.buttonRegistration.UseVisualStyleBackColor = false;
+            // 
+            // labelLogin
+            // 
+            this.labelLogin.Font = new System.Drawing.Font("Calisto MT", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelLogin.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.labelLogin.Location = new System.Drawing.Point(536, 56);
+            this.labelLogin.Name = "labelLogin";
+            this.labelLogin.Size = new System.Drawing.Size(236, 80);
+            this.labelLogin.TabIndex = 8;
+            this.labelLogin.Text = "Login";
+            this.labelLogin.Click += new System.EventHandler(this.label3_Click);
+            // 
+            // pictureBox2
+            // 
+            this.pictureBox2.Image = global::TOA_Fitness.Properties.Resources.TOA_Fitness_logo;
+            this.pictureBox2.Location = new System.Drawing.Point(12, 12);
+            this.pictureBox2.Name = "pictureBox2";
+            this.pictureBox2.Size = new System.Drawing.Size(158, 102);
+            this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox2.TabIndex = 9;
+            this.pictureBox2.TabStop = false;
+            // 
+            // linkLabelForgotPassword
+            // 
+            this.linkLabelForgotPassword.ActiveLinkColor = System.Drawing.Color.Pink;
+            this.linkLabelForgotPassword.Location = new System.Drawing.Point(550, 531);
+            this.linkLabelForgotPassword.Name = "linkLabelForgotPassword";
+            this.linkLabelForgotPassword.Size = new System.Drawing.Size(222, 36);
+            this.linkLabelForgotPassword.TabIndex = 10;
+            this.linkLabelForgotPassword.TabStop = true;
+            this.linkLabelForgotPassword.Text = "Forgot Password";
+            this.linkLabelForgotPassword.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // Login
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 29F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.SystemColors.ActiveCaption;
-            this.BackgroundImage = global::TOA_Fitness.Properties.Resources.Blurred_TOA_Fitness_Logo_Wallpaper1;
+            this.BackColor = System.Drawing.Color.Black;
+            this.BackgroundImage = global::TOA_Fitness.Properties.Resources.download__13_;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.ClientSize = new System.Drawing.Size(1200, 816);
-            this.Controls.Add(this.label3);
+            this.ClientSize = new System.Drawing.Size(1200, 701);
+            this.Controls.Add(this.linkLabelForgotPassword);
+            this.Controls.Add(this.pictureBox2);
+            this.Controls.Add(this.labelLogin);
+            this.Controls.Add(this.buttonRegistration);
             this.Controls.Add(this.buttonLogin);
-            this.Controls.Add(this.label2);
-            this.Controls.Add(this.label1);
+            this.Controls.Add(this.labelPassword);
+            this.Controls.Add(this.labelUserName);
             this.Controls.Add(this.textBoxUsers);
             this.Controls.Add(this.textBoxPassword);
             this.Controls.Add(this.pictureBox1);
             this.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.Name = "Login";
-            this.Text = "AbidurLogin";
+            this.Text = "AbidLogin";
+            this.Load += new System.EventHandler(this.Login_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -161,9 +203,12 @@
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.TextBox textBoxPassword;
         private System.Windows.Forms.TextBox textBoxUsers;
-        private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Label labelUserName;
+        private System.Windows.Forms.Label labelPassword;
         private System.Windows.Forms.Button buttonLogin;
-        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.Button buttonRegistration;
+        private System.Windows.Forms.Label labelLogin;
+        private System.Windows.Forms.PictureBox pictureBox2;
+        private System.Windows.Forms.LinkLabel linkLabelForgotPassword;
     }
 }

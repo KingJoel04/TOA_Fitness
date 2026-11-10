@@ -83,6 +83,16 @@ namespace TOA_Fitness.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap download__13_ {
+            get {
+                object obj = ResourceManager.GetObject("download (13)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Gemini_Generated_Image_fwhvp9fwhvp9fwhv {
             get {
                 object obj = ResourceManager.GetObject("Gemini_Generated_Image_fwhvp9fwhvp9fwhv", resourceCulture);
@@ -116,6 +126,16 @@ namespace TOA_Fitness.Properties {
         internal static System.Drawing.Bitmap Photo_Icon {
             get {
                 object obj = ResourceManager.GetObject("Photo_Icon", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap TOA_Fitness_logo {
+            get {
+                object obj = ResourceManager.GetObject("TOA Fitness logo", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

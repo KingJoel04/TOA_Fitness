@@ -126,5 +126,11 @@
   <ItemGroup>
     <None Include="Resources\Gemini_Generated_Image_fwhvp9fwhvp9fwhv1.jpg" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download %2813%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TOA Fitness logo.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
