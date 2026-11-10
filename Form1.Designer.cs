@@ -48,11 +48,11 @@
             this.label1.AutoSize = true;
             this.label1.BackColor = System.Drawing.Color.Transparent;
             this.label1.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.label1.Font = new System.Drawing.Font("Algerian", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Font = new System.Drawing.Font("Calisto MT", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.label1.Location = new System.Drawing.Point(358, 14);
+            this.label1.Location = new System.Drawing.Point(451, 22);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(453, 68);
+            this.label1.Size = new System.Drawing.Size(362, 69);
             this.label1.TabIndex = 0;
             this.label1.Text = "Registration";
             // 
@@ -62,7 +62,7 @@
             this.label2.BackColor = System.Drawing.Color.Transparent;
             this.label2.Font = new System.Drawing.Font("Garamond", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.label2.Location = new System.Drawing.Point(504, 76);
+            this.label2.Location = new System.Drawing.Point(526, 80);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(218, 22);
             this.label2.TabIndex = 1;
@@ -77,7 +77,7 @@
             this.pictureBox1.InitialImage = null;
             this.pictureBox1.Location = new System.Drawing.Point(127, 142);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(297, 519);
+            this.pictureBox1.Size = new System.Drawing.Size(288, 519);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox1.TabIndex = 2;
             this.pictureBox1.TabStop = false;
@@ -89,7 +89,7 @@
             this.label3.BackColor = System.Drawing.Color.Transparent;
             this.label3.Font = new System.Drawing.Font("Garamond", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label3.ForeColor = System.Drawing.Color.Snow;
-            this.label3.Location = new System.Drawing.Point(479, 255);
+            this.label3.Location = new System.Drawing.Point(479, 260);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(142, 31);
             this.label3.TabIndex = 3;
@@ -133,7 +133,8 @@
             // 
             // txtEmail
             // 
-            this.txtEmail.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(27)))), ((int)(((byte)(61)))));
+            this.txtEmail.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+            this.txtEmail.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtEmail.Font = new System.Drawing.Font("Garamond", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtEmail.ForeColor = System.Drawing.Color.LavenderBlush;
             this.txtEmail.Location = new System.Drawing.Point(666, 260);
@@ -143,7 +144,8 @@
             // 
             // txtUsername
             // 
-            this.txtUsername.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(27)))), ((int)(((byte)(61)))));
+            this.txtUsername.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+            this.txtUsername.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtUsername.Font = new System.Drawing.Font("Garamond", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtUsername.ForeColor = System.Drawing.SystemColors.InactiveBorder;
             this.txtUsername.Location = new System.Drawing.Point(666, 309);
@@ -153,7 +155,8 @@
             // 
             // txtPassword
             // 
-            this.txtPassword.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(27)))), ((int)(((byte)(61)))));
+            this.txtPassword.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+            this.txtPassword.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtPassword.Font = new System.Drawing.Font("Garamond", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtPassword.ForeColor = System.Drawing.SystemColors.InactiveBorder;
             this.txtPassword.Location = new System.Drawing.Point(666, 362);
@@ -163,7 +166,8 @@
             // 
             // txtCPassword
             // 
-            this.txtCPassword.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(27)))), ((int)(((byte)(61)))));
+            this.txtCPassword.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+            this.txtCPassword.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtCPassword.Font = new System.Drawing.Font("Garamond", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtCPassword.ForeColor = System.Drawing.SystemColors.InactiveBorder;
             this.txtCPassword.Location = new System.Drawing.Point(666, 415);
@@ -173,18 +177,18 @@
             // 
             // btnAccount
             // 
-            this.btnAccount.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(21)))), ((int)(((byte)(27)))), ((int)(((byte)(61)))));
+            this.btnAccount.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.btnAccount.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.btnAccount.FlatAppearance.BorderColor = System.Drawing.Color.Lavender;
             this.btnAccount.FlatAppearance.BorderSize = 2;
-            this.btnAccount.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnAccount.FlatStyle = System.Windows.Forms.FlatStyle.System;
             this.btnAccount.Font = new System.Drawing.Font("Georgia", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnAccount.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.btnAccount.ForeColor = System.Drawing.Color.Black;
             this.btnAccount.Location = new System.Drawing.Point(612, 503);
             this.btnAccount.Name = "btnAccount";
             this.btnAccount.Size = new System.Drawing.Size(232, 84);
             this.btnAccount.TabIndex = 11;
-            this.btnAccount.Text = "CREATE ACCOUNT";
+            this.btnAccount.Text = "Create Account";
             this.btnAccount.TextImageRelation = System.Windows.Forms.TextImageRelation.TextBeforeImage;
             this.btnAccount.UseVisualStyleBackColor = false;
             this.btnAccount.Click += new System.EventHandler(this.btnAccount_Click);
@@ -193,7 +197,8 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackgroundImage = global::TOA_Fitness.Properties.Resources.Blurred_TOA_Fitness_Logo_Wallpaper1;
+            this.BackColor = System.Drawing.Color.DarkSlateGray;
+            this.BackgroundImage = global::TOA_Fitness.Properties.Resources.download__13_;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.ClientSize = new System.Drawing.Size(1169, 724);
             this.Controls.Add(this.btnAccount);
