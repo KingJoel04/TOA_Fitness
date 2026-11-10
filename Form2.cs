@@ -8,19 +8,30 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using FontAwesome.Sharp;
 
 namespace TOA_Fitness
 {
     public partial class Login : Form
+
+
     {
+
+        private bool isPasswordVisible = false;
         public Login()
         {
             InitializeComponent();
+            textBoxPassword.UseSystemPasswordChar = true;
+            textBoxPassword.PasswordChar = '●';
+            iconButtonHidePassword.IconChar = IconChar.Eye;
+
         }
 
         private void buttonLogin_Click(object sender, EventArgs e)
         {
-            try { string UsersName = textBoxUsers.Text.Trim();
+            try
+            {
+                string UsersName = textBoxUsers.Text.Trim();
                 string Password = textBoxPassword.Text.Trim();
 
                 string Filepath = "C:\\AIC\\Programing-2\\Users.CSV";
@@ -64,31 +75,35 @@ namespace TOA_Fitness
                     MessageBox.Show("Invelid User Name or Passowrd!!");
                 }
             }
-            catch(Exception ex)
+            catch (Exception ex)
             {
                 MessageBox.Show(ex.Message);
             }
-            
+
+        }
+
+        private void iconButtonHidePassword_Click(object sender, EventArgs e)
+        {
+            // Toggle the password visibility state
+            isPasswordVisible = !isPasswordVisible;
+
+            if (isPasswordVisible)
+            {
+                // Show plain text
+                textBoxPassword.UseSystemPasswordChar = false;
+
+                // Change icon to Eye Slash (to indicate clicking it will hide it again)
+                iconButtonHidePassword.IconChar = IconChar.EyeSlash;
             }
+            else
+            {
+                // Hide text (masked bullets)
+                textBoxPassword.UseSystemPasswordChar = true;
 
-        private void Login_Load(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label2_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void textBoxUsers_TextChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label3_Click(object sender, EventArgs e)
-        {
-
+                // Change icon back to standard Eye
+                iconButtonHidePassword.IconChar = IconChar.Eye;
+            }
         }
     }
+
 }
