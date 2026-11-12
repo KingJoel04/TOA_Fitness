@@ -121,9 +121,10 @@
   <data name="download (13)" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\download (13).jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Blurred TOA Fitness Logo Wallpaper (1)" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Blurred TOA Fitness Logo Wallpaper (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  <data name="TOA blur" type="System.Resources.ResXFileRef, System.Windows.Forms">
+	<data name="Blurred TOA Fitness Logo Wallpaper (1)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+		<value>..\Resources\Blurred TOA Fitness Logo Wallpaper (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+	</data>
+	  <data name="TOA blur" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\TOA blur.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="TOA Fitness logo (1)" type="System.Resources.ResXFileRef, System.Windows.Forms">
@@ -153,10 +154,7 @@
   <data name="Photo_Icon" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Photo_Icon.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="download (13)" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\download (13).jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Gemini_Generated_Image_fwhvp9fwhvp9fwhv1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+   <data name="Gemini_Generated_Image_fwhvp9fwhvp9fwhv1" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Gemini_Generated_Image_fwhvp9fwhvp9fwhv1.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Blurred TOA Fitness Logo Wallpaper1" type="System.Resources.ResXFileRef, System.Windows.Forms">
