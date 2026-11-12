@@ -120,6 +120,7 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="Resources\Blurred TOA Fitness Logo Wallpaper %281%29.png" />
     <None Include="Resources\TOA Fitness logo %281%29.png" />
   </ItemGroup>
   <ItemGroup>

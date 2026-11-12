@@ -63,6 +63,9 @@ namespace TOA_Fitness.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Blurred_TOA_Fitness_Logo_Wallpaper__1_ {
+            get {
+                object obj = ResourceManager.GetObject("Blurred TOA Fitness Logo Wallpaper (1)", resourceCulture);
         internal static System.Drawing.Bitmap Blurred_Blue_White_Fitness_Emblem {
             get {
                 object obj = ResourceManager.GetObject("Blurred Blue-White Fitness Emblem", resourceCulture);
