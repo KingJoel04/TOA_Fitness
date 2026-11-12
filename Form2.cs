@@ -104,6 +104,12 @@ namespace TOA_Fitness
                 iconButtonHidePassword.IconChar = IconChar.Eye;
             }
         }
+
+        private void buttonRegistration_Click(object sender, EventArgs e)
+        {
+            Registration registration = new Registration();
+            registration.Show();
+        }
     }
 
 }

@@ -135,6 +135,7 @@
             this.buttonRegistration.TabIndex = 7;
             this.buttonRegistration.Text = "Register";
             this.buttonRegistration.UseVisualStyleBackColor = false;
+            this.buttonRegistration.Click += new System.EventHandler(this.buttonRegistration_Click);
             // 
             // labelLogin
             // 
@@ -142,7 +143,7 @@
             this.labelLogin.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.labelLogin.Location = new System.Drawing.Point(577, 45);
             this.labelLogin.Name = "labelLogin";
-            this.labelLogin.Size = new System.Drawing.Size(173, 80);
+            this.labelLogin.Size = new System.Drawing.Size(195, 80);
             this.labelLogin.TabIndex = 8;
             this.labelLogin.Text = "Login";
             // 
@@ -184,7 +185,7 @@
             // 
             // Login
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 19F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(10F, 24F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Black;
             this.BackgroundImage = global::TOA_Fitness.Properties.Resources.download__13_;
