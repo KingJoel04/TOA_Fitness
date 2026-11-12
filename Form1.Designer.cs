@@ -224,9 +224,9 @@
             this.iconButton1.IconColor = System.Drawing.Color.Black;
             this.iconButton1.IconFont = FontAwesome.Sharp.IconFont.Auto;
             this.iconButton1.IconSize = 40;
-            this.iconButton1.Location = new System.Drawing.Point(1011, 359);
+            this.iconButton1.Location = new System.Drawing.Point(1011, 361);
             this.iconButton1.Name = "iconButton1";
-            this.iconButton1.Size = new System.Drawing.Size(47, 30);
+            this.iconButton1.Size = new System.Drawing.Size(47, 28);
             this.iconButton1.TabIndex = 13;
             this.iconButton1.Text = "👁️";
             this.iconButton1.UseVisualStyleBackColor = true;
@@ -238,9 +238,9 @@
             this.iconButton2.IconColor = System.Drawing.Color.Black;
             this.iconButton2.IconFont = FontAwesome.Sharp.IconFont.Auto;
             this.iconButton2.IconSize = 40;
-            this.iconButton2.Location = new System.Drawing.Point(1011, 409);
+            this.iconButton2.Location = new System.Drawing.Point(1011, 410);
             this.iconButton2.Name = "iconButton2";
-            this.iconButton2.Size = new System.Drawing.Size(47, 28);
+            this.iconButton2.Size = new System.Drawing.Size(47, 27);
             this.iconButton2.TabIndex = 14;
             this.iconButton2.Text = "👁️";
             this.iconButton2.UseVisualStyleBackColor = true;
