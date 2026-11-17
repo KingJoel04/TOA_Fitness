@@ -70,6 +70,7 @@ namespace TOA_Fitness
 
                     Dashboard DSB = new Dashboard();
                     DSB.Show();
+                    this.Hide();
 
 
                 }
@@ -114,6 +115,11 @@ namespace TOA_Fitness
         {
             Registration registration = new Registration();
             registration.Show();
+        }
+
+        private void Login_Load(object sender, EventArgs e)
+        {
+
         }
     }
 
