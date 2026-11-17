@@ -67,6 +67,11 @@ namespace TOA_Fitness
                     textBoxUsers.Clear();
                     textBoxPassword.Clear();
                     MessageBox.Show("Login Successful.Wellcome to TOA FITNESS");
+
+                    Dashboard DSB = new Dashboard();
+                    DSB.Show();
+
+
                 }
                 else
                 {
