@@ -59,30 +59,28 @@
             // 
             this.textBoxPassword.BackColor = System.Drawing.Color.AliceBlue;
             this.textBoxPassword.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.textBoxPassword.Font = new System.Drawing.Font("Garamond", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textBoxPassword.Font = new System.Drawing.Font("Arial", 17F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBoxPassword.ForeColor = System.Drawing.Color.Black;
             this.textBoxPassword.Location = new System.Drawing.Point(528, 400);
             this.textBoxPassword.Margin = new System.Windows.Forms.Padding(4);
             this.textBoxPassword.Multiline = true;
             this.textBoxPassword.Name = "textBoxPassword";
-            this.textBoxPassword.Size = new System.Drawing.Size(271, 43);
+            this.textBoxPassword.Size = new System.Drawing.Size(271, 38);
             this.textBoxPassword.TabIndex = 1;
-            this.textBoxPassword.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             this.textBoxPassword.UseSystemPasswordChar = true;
             // 
             // textBoxUsers
             // 
             this.textBoxUsers.BackColor = System.Drawing.Color.AliceBlue;
             this.textBoxUsers.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.textBoxUsers.Font = new System.Drawing.Font("Garamond", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textBoxUsers.Font = new System.Drawing.Font("Arial Narrow", 17F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBoxUsers.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             this.textBoxUsers.Location = new System.Drawing.Point(528, 327);
             this.textBoxUsers.Margin = new System.Windows.Forms.Padding(4);
             this.textBoxUsers.Multiline = true;
             this.textBoxUsers.Name = "textBoxUsers";
-            this.textBoxUsers.Size = new System.Drawing.Size(271, 48);
+            this.textBoxUsers.Size = new System.Drawing.Size(271, 38);
             this.textBoxUsers.TabIndex = 2;
-            this.textBoxUsers.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
             // labelUserName
             // 
@@ -139,11 +137,12 @@
             // 
             // labelLogin
             // 
+            this.labelLogin.BackColor = System.Drawing.Color.Transparent;
             this.labelLogin.Font = new System.Drawing.Font("Calisto MT", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelLogin.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.labelLogin.Location = new System.Drawing.Point(577, 45);
+            this.labelLogin.Location = new System.Drawing.Point(536, 44);
             this.labelLogin.Name = "labelLogin";
-            this.labelLogin.Size = new System.Drawing.Size(195, 80);
+            this.labelLogin.Size = new System.Drawing.Size(245, 80);
             this.labelLogin.TabIndex = 8;
             this.labelLogin.Text = "Login";
             // 
@@ -171,17 +170,17 @@
             // iconButtonHidePassword
             // 
             this.iconButtonHidePassword.BackColor = System.Drawing.Color.Transparent;
-            this.iconButtonHidePassword.Font = new System.Drawing.Font("Garamond", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.iconButtonHidePassword.Font = new System.Drawing.Font("Calibri", 11F);
             this.iconButtonHidePassword.IconChar = FontAwesome.Sharp.IconChar.None;
             this.iconButtonHidePassword.IconColor = System.Drawing.Color.Black;
             this.iconButtonHidePassword.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            this.iconButtonHidePassword.Location = new System.Drawing.Point(754, 400);
+            this.iconButtonHidePassword.Location = new System.Drawing.Point(745, 400);
             this.iconButtonHidePassword.Name = "iconButtonHidePassword";
-            this.iconButtonHidePassword.Size = new System.Drawing.Size(45, 43);
+            this.iconButtonHidePassword.Size = new System.Drawing.Size(54, 40);
             this.iconButtonHidePassword.TabIndex = 11;
             this.iconButtonHidePassword.Text = "👁️";
             this.iconButtonHidePassword.UseVisualStyleBackColor = false;
-            this.iconButtonHidePassword.Click += new System.EventHandler(this.iconButtonHidePassword_Click);
+            this.iconButtonHidePassword.Click += new System.EventHandler(this.iconButtonHidePassword_Click_1);
             // 
             // Login
             // 
@@ -190,7 +189,7 @@
             this.BackColor = System.Drawing.Color.Black;
             this.BackgroundImage = global::TOA_Fitness.Properties.Resources.download__13_;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.ClientSize = new System.Drawing.Size(1200, 701);
+            this.ClientSize = new System.Drawing.Size(1200, 704);
             this.Controls.Add(this.iconButtonHidePassword);
             this.Controls.Add(this.linkLabelForgotPassword);
             this.Controls.Add(this.pictureBox2);

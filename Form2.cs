@@ -21,9 +21,17 @@ namespace TOA_Fitness
         public Login()
         {
             InitializeComponent();
-            textBoxPassword.UseSystemPasswordChar = true;
+
+            this.ActiveControl = textBoxUsers;
+
+            // Keep password hidden by default when the form opens
+            textBoxPassword.UseSystemPasswordChar = false;
             textBoxPassword.PasswordChar = '●';
-            iconButtonHidePassword.IconChar = IconChar.Eye;
+
+            // Show the slashed-out eye icon because the password is currently hidden
+            iconButtonHidePassword.IconChar = FontAwesome.Sharp.IconChar.EyeSlash;
+
+           
 
         }
 
@@ -34,23 +42,26 @@ namespace TOA_Fitness
                 string UsersName = textBoxUsers.Text.Trim();
                 string Password = textBoxPassword.Text.Trim();
 
-                string Filepath = "C:\\AIC\\Programing-2\\Users.CSV";
+                //string Filepath = "C:\\AIC\\Programing-2\\Users.CSV";
+                // Get the path to Users.csv in the application's
+                // running folder (bin\Debug).
+                // This is the same file used by the Registration form.
+                string filePath = Path.Combine(
+                    AppDomain.CurrentDomain.BaseDirectory,
+                    "Users.csv");
 
-                if (!File.Exists(Filepath))
-
+                if (!File.Exists(filePath))
                 {
                     MessageBox.Show("FilePath doesn't exist!!");
-
                     return;
-
                 }
 
 
-                String[] lines = File.ReadAllLines(Filepath);
+                String[] lines = File.ReadAllLines(filePath);
 
                 bool Login = false;
 
-                for (int i = 1; i < lines.Length; i++)
+                for (int i = 0; i < lines.Length; i++)
 
                 {
                     string[] parts = lines[i].Split(',');
@@ -67,6 +78,12 @@ namespace TOA_Fitness
                     textBoxUsers.Clear();
                     textBoxPassword.Clear();
                     MessageBox.Show("Login Successful.Wellcome to TOA FITNESS");
+
+                    Dashboard DSB = new Dashboard();
+                    DSB.Show();
+                    this.Hide();
+
+
                 }
                 else
                 {
@@ -109,6 +126,39 @@ namespace TOA_Fitness
         {
             Registration registration = new Registration();
             registration.Show();
+        }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void iconButtonHidePassword_Click_1(object sender, EventArgs e)
+        {
+            // Toggle the password visibility state
+            isPasswordVisible = !isPasswordVisible;
+
+            if (isPasswordVisible)
+            {
+                // Show plain text ( '\0' clears the password mask )
+                textBoxPassword.PasswordChar = '\0';
+
+                // Change icon to an open Eye (to indicate clicking it will hide the password again)
+                iconButtonHidePassword.IconChar = FontAwesome.Sharp.IconChar.Eye;
+            }
+            else
+            {
+                // Hide text using your custom bullet character
+                textBoxPassword.PasswordChar = '●';
+
+                // Change icon back to Eye Slash (to indicate clicking it will reveal the password)
+                iconButtonHidePassword.IconChar = FontAwesome.Sharp.IconChar.EyeSlash;
+            }
+        }
+
+        private void Login_Load(object sender, EventArgs e)
+        {
+
         }
     }
 

@@ -119,6 +119,7 @@
             this.iconButton1.Size = new System.Drawing.Size(55, 36);
             this.iconButton1.TabIndex = 11;
             this.iconButton1.UseVisualStyleBackColor = false;
+            this.iconButton1.Click += new System.EventHandler(this.iconButton1_Click);
             // 
             // button1
             // 
