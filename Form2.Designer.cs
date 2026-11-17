@@ -139,11 +139,12 @@
             // 
             // labelLogin
             // 
+            this.labelLogin.BackColor = System.Drawing.Color.Transparent;
             this.labelLogin.Font = new System.Drawing.Font("Calisto MT", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelLogin.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.labelLogin.Location = new System.Drawing.Point(536, 44);
             this.labelLogin.Name = "labelLogin";
-            this.labelLogin.Size = new System.Drawing.Size(298, 80);
+            this.labelLogin.Size = new System.Drawing.Size(245, 80);
             this.labelLogin.TabIndex = 8;
             this.labelLogin.Text = "Login";
             // 
