@@ -18,5 +18,14 @@ namespace TOA_Fitness
         {
 
         }
+
+        private void btnMembership_Click(object sender, EventArgs e)
+        {
+            Membership membershipForm = new Membership();
+            membershipForm.Show();
+
+            //Hide the current form (Dashboard)
+            this.Hide();
+        }
     }
 }
