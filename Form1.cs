@@ -49,19 +49,25 @@ namespace TOA_Fitness
                 MessageBox.Show("Passwords do not match.");
             }
             else
-            {
-                // Write the user's email, username and password into the CSV file
+            { // Write the user's email, username and password into the CSV file
                 StreamWriter sw = new StreamWriter("Users.csv", true);
 
-                    sw.WriteLine(txtEmail.Text + "," +
-                                 txtUsername.Text + "," +
-                                 txtPassword.Text);
-                // Close the file after saving the information
-                sw.Close();
-                
+                sw.WriteLine(txtEmail.Text + "," +
+                             txtUsername.Text + "," +
+                             txtPassword.Text);
 
-                MessageBox.Show("Registration successful!");
-                
+                sw.Close();
+
+                // Show success message
+                MessageBox.Show("Account created successfully!");
+
+                // Open Login form
+                Login login = new Login();
+                login.Show();
+
+                // Hide Registration form
+                this.Hide();
+
             }
         }
 
