@@ -3,18 +3,113 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using FontAwesome.Sharp;
 
 namespace TOA_Fitness
 {
     public partial class Login : Form
+
+
     {
+
+        private bool isPasswordVisible = false;
         public Login()
         {
             InitializeComponent();
+            textBoxPassword.UseSystemPasswordChar = true;
+            textBoxPassword.PasswordChar = '●';
+            iconButtonHidePassword.IconChar = IconChar.Eye;
+
+        }
+
+        private void buttonLogin_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                string UsersName = textBoxUsers.Text.Trim();
+                string Password = textBoxPassword.Text.Trim();
+
+                string Filepath = "C:\\AIC\\Programing-2\\Users.CSV";
+
+                if (!File.Exists(Filepath))
+
+                {
+                    MessageBox.Show("FilePath doesn't exist!!");
+
+                    return;
+
+                }
+
+
+                String[] lines = File.ReadAllLines(Filepath);
+
+                bool Login = false;
+
+                for (int i = 1; i < lines.Length; i++)
+
+                {
+                    string[] parts = lines[i].Split(',');
+
+                    if (parts[1] == UsersName && parts[2] == Password)
+                    {
+                        Login = true;
+                        break;
+                    }
+                }
+
+                if (Login)
+                {
+                    textBoxUsers.Clear();
+                    textBoxPassword.Clear();
+                    MessageBox.Show("Login Successful.Wellcome to TOA FITNESS");
+                }
+                else
+                {
+                    textBoxUsers.Clear();
+                    textBoxPassword.Clear();
+                    MessageBox.Show("Invelid User Name or Passowrd!!");
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
+
+        }
+
+        private void iconButtonHidePassword_Click(object sender, EventArgs e)
+        {
+            // Toggle the password visibility state
+            isPasswordVisible = !isPasswordVisible;
+
+            if (isPasswordVisible)
+            {
+                // Show plain text
+                textBoxPassword.UseSystemPasswordChar = false;
+
+                // Change icon to Eye Slash (to indicate clicking it will hide it again)
+                iconButtonHidePassword.IconChar = IconChar.EyeSlash;
+            }
+            else
+            {
+                // Hide text (masked bullets)
+                textBoxPassword.UseSystemPasswordChar = true;
+
+                // Change icon back to standard Eye
+                iconButtonHidePassword.IconChar = IconChar.Eye;
+            }
+        }
+
+        private void buttonRegistration_Click(object sender, EventArgs e)
+        {
+            Registration registration = new Registration();
+            registration.Show();
         }
     }
+
 }
