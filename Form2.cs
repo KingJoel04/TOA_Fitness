@@ -79,6 +79,7 @@ namespace TOA_Fitness
 
                     Dashboard DSB = new Dashboard();
                     DSB.Show();
+                    this.Hide();
 
 
                 }

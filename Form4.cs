@@ -17,5 +17,11 @@ namespace TOA_Fitness
             InitializeComponent();
         }
 
+        private void iconButton1_Click(object sender, EventArgs e)
+        {
+            Dashboard DSB = new Dashboard();
+            DSB.Show();
+            this.Hide();
+        }
     }
 }
