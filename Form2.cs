@@ -40,26 +40,28 @@ namespace TOA_Fitness
             try
             {
                 string UsersName = textBoxUsers.Text.Trim();
-
                 string Password = textBoxPassword.Text.Trim();
 
-                string Filepath = "C:\\AIC\\Programing-2\\Users.CSV";
+                //string Filepath = "C:\\AIC\\Programing-2\\Users.CSV";
+                // Get the path to Users.csv in the application's
+                // running folder (bin\Debug).
+                // This is the same file used by the Registration form.
+                string filePath = Path.Combine(
+                    AppDomain.CurrentDomain.BaseDirectory,
+                    "Users.csv");
 
-                if (!File.Exists(Filepath))
-
+                if (!File.Exists(filePath))
                 {
                     MessageBox.Show("FilePath doesn't exist!!");
-
                     return;
-
                 }
 
 
-                String[] lines = File.ReadAllLines(Filepath);
+                String[] lines = File.ReadAllLines(filePath);
 
                 bool Login = false;
 
-                for (int i = 1; i < lines.Length; i++)
+                for (int i = 0; i < lines.Length; i++)
 
                 {
                     string[] parts = lines[i].Split(',');
@@ -152,6 +154,11 @@ namespace TOA_Fitness
                 // Change icon back to Eye Slash (to indicate clicking it will reveal the password)
                 iconButtonHidePassword.IconChar = FontAwesome.Sharp.IconChar.EyeSlash;
             }
+        }
+
+        private void Login_Load(object sender, EventArgs e)
+        {
+
         }
     }
 

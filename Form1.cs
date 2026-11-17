@@ -50,13 +50,28 @@ namespace TOA_Fitness
             }
             else
             { // Write the user's email, username and password into the CSV file
-                StreamWriter sw = new StreamWriter("Users.csv", true);
+                /*StreamWriter sw = new StreamWriter("Users.csv", true);
 
                 sw.WriteLine(txtEmail.Text + "," +
                              txtUsername.Text + "," +
                              txtPassword.Text);
 
-                sw.Close();
+                sw.Close();*/
+                // Get the path to Users.csv in the application's running folder (bin\Debug).
+                // The same file path should be used in the Login form to read user details.
+                string filePath = Path.Combine(
+                    AppDomain.CurrentDomain.BaseDirectory,
+                    "Users.csv");
+
+                // Append the new user's details to Users.csv without deleting existing records.
+                // The data is stored in the order: Email, Username, Password.
+                // The using statement automatically closes the file after writing.
+                using (StreamWriter sw = new StreamWriter(filePath, true))
+                {
+                    sw.WriteLine(txtEmail.Text + "," +
+                                 txtUsername.Text + "," +
+                                 txtPassword.Text);
+                }
 
                 // Show success message
                 MessageBox.Show("Account created successfully!");
