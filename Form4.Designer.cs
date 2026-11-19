@@ -56,50 +56,50 @@
             // 
             this.label1.AutoSize = true;
             this.label1.BackColor = System.Drawing.Color.Transparent;
-            this.label1.Font = new System.Drawing.Font("Calisto MT", 32F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Font = new System.Drawing.Font("Calisto MT", 35F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.label1.Location = new System.Drawing.Point(216, 18);
+            this.label1.Location = new System.Drawing.Point(243, 20);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(482, 72);
+            this.label1.Size = new System.Drawing.Size(421, 78);
             this.label1.TabIndex = 0;
-            this.label1.Text = "MEMBERSHIP";
+            this.label1.Text = "Membership";
             this.label1.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
             // label2
             // 
             this.label2.AutoSize = true;
             this.label2.BackColor = System.Drawing.Color.Transparent;
-            this.label2.Font = new System.Drawing.Font("Garamond", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Font = new System.Drawing.Font("Garamond", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.label2.Location = new System.Drawing.Point(2, 147);
+            this.label2.Location = new System.Drawing.Point(5, 147);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(240, 81);
+            this.label2.Size = new System.Drawing.Size(221, 87);
             this.label2.TabIndex = 4;
-            this.label2.Text = "1. 24/7 GYM ACCESS\r\n2. GYM EQUIPMENT\r\n3. YOGA AREA";
+            this.label2.Text = "1. 24/7 Gym Access\r\n2. Gym Equipment\r\n3. Yoga Area";
             // 
             // label3
             // 
             this.label3.AutoSize = true;
             this.label3.BackColor = System.Drawing.Color.Transparent;
-            this.label3.Font = new System.Drawing.Font("Garamond", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.Font = new System.Drawing.Font("Garamond", 13F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label3.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.label3.Location = new System.Drawing.Point(2, 117);
+            this.label3.Location = new System.Drawing.Point(5, 112);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(240, 135);
+            this.label3.Size = new System.Drawing.Size(221, 145);
             this.label3.TabIndex = 5;
-            this.label3.Text = "1. 24/7 GYM ACCESS\r\n2. GYM EQUIPMENT\r\n3. YOGA AREA\r\n4. SAUNA\r\n5. SWIMMING POOL";
+            this.label3.Text = "1. 24/7 Gym Access\r\n2. Gym Equipment\r\n3. Yoga Area\r\n4. Sauna\r\n5. Swimming Pool";
             // 
             // label4
             // 
             this.label4.AutoSize = true;
             this.label4.BackColor = System.Drawing.Color.Transparent;
-            this.label4.Font = new System.Drawing.Font("Garamond", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.Location = new System.Drawing.Point(3, 128);
+            this.label4.Font = new System.Drawing.Font("Garamond", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.Location = new System.Drawing.Point(6, 116);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(286, 216);
+            this.label4.Size = new System.Drawing.Size(238, 248);
             this.label4.TabIndex = 6;
-            this.label4.Text = "1. 24/7 GYM ACCESS\r\n2. GYM EQUIPMENT\r\n3. YOGA AREA\r\n4. SAUNA\r\n5. SWIMMING POOL\r\n6" +
-    ". PREWORKOUT\r\n7. BOOK YOGA CLASS\r\n8. PERSONAL TRAINING";
+            this.label4.Text = "1. 24/7 Gym Access\r\n2. Gym Equipment\r\n3. Yoga Area\r\n4. Sauna\r\n5. Swimming Pool\r\n6" +
+    ". Preworkout\r\n7. Book Yoga Class\r\n8. Personal Training";
             // 
             // notifyIcon1
             // 
@@ -182,11 +182,11 @@
             this.label5.AutoSize = true;
             this.label5.BackColor = System.Drawing.Color.Transparent;
             this.label5.Font = new System.Drawing.Font("Garamond", 22F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.Location = new System.Drawing.Point(31, 9);
+            this.label5.Location = new System.Drawing.Point(59, 7);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(180, 100);
+            this.label5.Size = new System.Drawing.Size(123, 100);
             this.label5.TabIndex = 19;
-            this.label5.Text = "SILVER\r\n   $9.99";
+            this.label5.Text = "Silver\r\n$9.99";
             // 
             // panel2
             // 
@@ -204,11 +204,11 @@
             this.label7.AutoSize = true;
             this.label7.BackColor = System.Drawing.Color.Transparent;
             this.label7.Font = new System.Drawing.Font("Garamond", 22F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.Location = new System.Drawing.Point(-3, 4);
+            this.label7.Location = new System.Drawing.Point(33, 17);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(340, 100);
+            this.label7.Size = new System.Drawing.Size(269, 100);
             this.label7.TabIndex = 21;
-            this.label7.Text = "   PLATINUM    \r\n        $16.99";
+            this.label7.Text = "   Platinum    \r\n     $16.99";
             // 
             // panel3
             // 
@@ -226,11 +226,11 @@
             this.label6.AutoSize = true;
             this.label6.BackColor = System.Drawing.Color.Transparent;
             this.label6.Font = new System.Drawing.Font("Garamond", 22F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.Location = new System.Drawing.Point(46, 7);
+            this.label6.Location = new System.Drawing.Point(68, 7);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(151, 100);
+            this.label6.Size = new System.Drawing.Size(134, 100);
             this.label6.TabIndex = 20;
-            this.label6.Text = "GOLD\r\n $14.99";
+            this.label6.Text = " Gold\r\n$14.99";
             // 
             // Membership
             // 
