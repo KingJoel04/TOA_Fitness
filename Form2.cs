@@ -126,6 +126,7 @@ namespace TOA_Fitness
         {
             Registration registration = new Registration();
             registration.Show();
+            this.Hide();
         }
 
         private void label1_Click(object sender, EventArgs e)
