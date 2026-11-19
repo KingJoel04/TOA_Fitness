@@ -79,6 +79,7 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Users.cs" />
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
     </EmbeddedResource>
@@ -111,12 +112,55 @@
       <DependentUpon>Settings.settings</DependentUpon>
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
     </Compile>
+    <None Include="Users.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\Blurred TOA Fitness Logo Wallpaper %281%29.png" />
+    <None Include="Resources\TOA Fitness logo %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TOA Fitness logo %281%291.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TOA blur.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Blurred TOA Fitness Logo Wallpaper.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Blurred Blue-White Fitness Emblem.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Blurred TOA Fitness Logo Wallpaper1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Stacy Sims Power Happens Review_ Strength Training for Women Over 40.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download %2810%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download %2811%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download %2812%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Logo-Icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Photo_Icon.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Gemini_Generated_Image_fwhvp9fwhvp9fwhv.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Gemini_Generated_Image_fwhvp9fwhvp9fwhv1.jpg" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\download %2813%29.jpg" />
