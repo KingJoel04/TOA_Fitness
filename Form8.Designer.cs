@@ -1,6 +1,6 @@
 ﻿namespace TOA_Fitness
 {
-    partial class Form8
+    partial class Profile
     {
         /// <summary>
         /// Required designer variable.
@@ -28,10 +28,17 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            this.SuspendLayout();
+            // 
+            // Profile
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Text = "Form8";
+            this.Name = "Profile";
+            this.Text = "Profile Vru";
+            this.ResumeLayout(false);
+
         }
 
         #endregion

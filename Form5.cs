@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace TOA_Fitness
 {
-    public partial class Form5 : Form
+    public partial class Store : Form
     {
-        public Form5()
+        public Store()
         {
             InitializeComponent();
         }

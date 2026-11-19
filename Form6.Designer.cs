@@ -1,6 +1,6 @@
 ﻿namespace TOA_Fitness
 {
-    partial class Form6
+    partial class Cart
     {
         /// <summary>
         /// Required designer variable.
@@ -28,10 +28,17 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            this.SuspendLayout();
+            // 
+            // Cart
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Text = "Form6";
+            this.Name = "Cart";
+            this.Text = "CartJoel";
+            this.ResumeLayout(false);
+
         }
 
         #endregion
