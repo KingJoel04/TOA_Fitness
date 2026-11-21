@@ -34,7 +34,8 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.BackgroundImage = global::TOA_Fitness.Properties.Resources.download__13_;
+            this.ClientSize = new System.Drawing.Size(1092, 669);
             this.Name = "Cart";
             this.Text = "CartJoel";
             this.ResumeLayout(false);
