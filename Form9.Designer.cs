@@ -1,10 +1,6 @@
 ﻿namespace TOA_Fitness
 {
-<<<<<<< HEAD
     partial class PersonalTriner
-=======
-    partial class PersonalTriner
->>>>>>> 5f250ca50f3200ad0ca545c66028ab5f006c7df5
     {
         /// <summary>
         /// Required designer variable.
@@ -94,6 +90,7 @@
             this.btnTrainer.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnTrainer.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnTrainer.UseVisualStyleBackColor = true;
+            this.btnTrainer.Click += new System.EventHandler(this.btnTrainer_Click);
             // 
             // btnMembership
             // 
@@ -172,7 +169,6 @@
         }
 
         #endregion
-<<<<<<< HEAD
 
         private System.Windows.Forms.Panel pnlSideBar;
         private FontAwesome.Sharp.IconButton btnDashboard;
@@ -180,7 +176,5 @@
         private FontAwesome.Sharp.IconButton btnMembership;
         private FontAwesome.Sharp.IconButton btnTrainer;
         private FontAwesome.Sharp.IconButton btnProfile;
-=======
->>>>>>> 5f250ca50f3200ad0ca545c66028ab5f006c7df5
     }
 }

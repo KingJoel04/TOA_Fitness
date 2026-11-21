@@ -23,5 +23,24 @@ namespace TOA_Fitness
         {
 
         }
+
+        private void btnMembership_Click(object sender, EventArgs e)
+        {
+            Membership membership = new Membership();
+            membership.Show();
+            this.Hide();
+        }
+
+        private void btnTrainer_Click(object sender, EventArgs e)
+        {
+            PersonalTriner trainer = new PersonalTriner();
+            trainer.Show();
+            this.Hide();
+        }
+
+        private void label3_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
