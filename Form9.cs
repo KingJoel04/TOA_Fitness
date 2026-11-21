@@ -16,5 +16,15 @@ namespace TOA_Fitness
         {
             InitializeComponent();
         }
+
+        private void PersonalTriner_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnDashboard_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
