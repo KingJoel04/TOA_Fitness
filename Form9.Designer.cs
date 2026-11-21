@@ -1,0 +1,186 @@
+﻿namespace TOA_Fitness
+{
+<<<<<<< HEAD
+    partial class PersonalTriner
+=======
+    partial class PersonalTriner
+>>>>>>> 5f250ca50f3200ad0ca545c66028ab5f006c7df5
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.pnlSideBar = new System.Windows.Forms.Panel();
+            this.btnProfile = new FontAwesome.Sharp.IconButton();
+            this.btnTrainer = new FontAwesome.Sharp.IconButton();
+            this.btnMembership = new FontAwesome.Sharp.IconButton();
+            this.btnStore = new FontAwesome.Sharp.IconButton();
+            this.btnDashboard = new FontAwesome.Sharp.IconButton();
+            this.pnlSideBar.SuspendLayout();
+            this.SuspendLayout();
+            // 
+            // pnlSideBar
+            // 
+            this.pnlSideBar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(30)))), ((int)(((byte)(34)))));
+            this.pnlSideBar.Controls.Add(this.btnProfile);
+            this.pnlSideBar.Controls.Add(this.btnTrainer);
+            this.pnlSideBar.Controls.Add(this.btnMembership);
+            this.pnlSideBar.Controls.Add(this.btnStore);
+            this.pnlSideBar.Controls.Add(this.btnDashboard);
+            this.pnlSideBar.Dock = System.Windows.Forms.DockStyle.Left;
+            this.pnlSideBar.Location = new System.Drawing.Point(0, 0);
+            this.pnlSideBar.Name = "pnlSideBar";
+            this.pnlSideBar.Size = new System.Drawing.Size(168, 669);
+            this.pnlSideBar.TabIndex = 0;
+            // 
+            // btnProfile
+            // 
+            this.btnProfile.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.btnProfile.FlatAppearance.BorderSize = 0;
+            this.btnProfile.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnProfile.ForeColor = System.Drawing.Color.White;
+            this.btnProfile.IconChar = FontAwesome.Sharp.IconChar.Portrait;
+            this.btnProfile.IconColor = System.Drawing.Color.White;
+            this.btnProfile.IconFont = FontAwesome.Sharp.IconFont.Auto;
+            this.btnProfile.IconSize = 28;
+            this.btnProfile.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnProfile.Location = new System.Drawing.Point(0, 619);
+            this.btnProfile.Name = "btnProfile";
+            this.btnProfile.Size = new System.Drawing.Size(168, 50);
+            this.btnProfile.TabIndex = 5;
+            this.btnProfile.Text = "Profile";
+            this.btnProfile.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnProfile.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.btnProfile.UseVisualStyleBackColor = true;
+            // 
+            // btnTrainer
+            // 
+            this.btnTrainer.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btnTrainer.FlatAppearance.BorderSize = 0;
+            this.btnTrainer.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnTrainer.ForeColor = System.Drawing.Color.White;
+            this.btnTrainer.IconChar = FontAwesome.Sharp.IconChar.Dumbbell;
+            this.btnTrainer.IconColor = System.Drawing.Color.White;
+            this.btnTrainer.IconFont = FontAwesome.Sharp.IconFont.Auto;
+            this.btnTrainer.IconSize = 28;
+            this.btnTrainer.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnTrainer.Location = new System.Drawing.Point(0, 150);
+            this.btnTrainer.Name = "btnTrainer";
+            this.btnTrainer.Size = new System.Drawing.Size(168, 50);
+            this.btnTrainer.TabIndex = 4;
+            this.btnTrainer.Text = "Personal Trainer";
+            this.btnTrainer.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnTrainer.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.btnTrainer.UseVisualStyleBackColor = true;
+            // 
+            // btnMembership
+            // 
+            this.btnMembership.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btnMembership.FlatAppearance.BorderSize = 0;
+            this.btnMembership.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnMembership.ForeColor = System.Drawing.Color.White;
+            this.btnMembership.IconChar = FontAwesome.Sharp.IconChar.IdCard;
+            this.btnMembership.IconColor = System.Drawing.Color.White;
+            this.btnMembership.IconFont = FontAwesome.Sharp.IconFont.Auto;
+            this.btnMembership.IconSize = 28;
+            this.btnMembership.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnMembership.Location = new System.Drawing.Point(0, 100);
+            this.btnMembership.Name = "btnMembership";
+            this.btnMembership.Size = new System.Drawing.Size(168, 50);
+            this.btnMembership.TabIndex = 3;
+            this.btnMembership.Text = "Membership";
+            this.btnMembership.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnMembership.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.btnMembership.UseVisualStyleBackColor = true;
+            // 
+            // btnStore
+            // 
+            this.btnStore.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btnStore.FlatAppearance.BorderSize = 0;
+            this.btnStore.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnStore.ForeColor = System.Drawing.Color.White;
+            this.btnStore.IconChar = FontAwesome.Sharp.IconChar.Store;
+            this.btnStore.IconColor = System.Drawing.Color.White;
+            this.btnStore.IconFont = FontAwesome.Sharp.IconFont.Auto;
+            this.btnStore.IconSize = 28;
+            this.btnStore.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnStore.Location = new System.Drawing.Point(0, 50);
+            this.btnStore.Name = "btnStore";
+            this.btnStore.Size = new System.Drawing.Size(168, 50);
+            this.btnStore.TabIndex = 2;
+            this.btnStore.Text = "Store";
+            this.btnStore.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnStore.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.btnStore.UseVisualStyleBackColor = true;
+            // 
+            // btnDashboard
+            // 
+            this.btnDashboard.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btnDashboard.FlatAppearance.BorderSize = 0;
+            this.btnDashboard.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnDashboard.ForeColor = System.Drawing.Color.White;
+            this.btnDashboard.IconChar = FontAwesome.Sharp.IconChar.House;
+            this.btnDashboard.IconColor = System.Drawing.Color.White;
+            this.btnDashboard.IconFont = FontAwesome.Sharp.IconFont.Auto;
+            this.btnDashboard.IconSize = 28;
+            this.btnDashboard.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnDashboard.Location = new System.Drawing.Point(0, 0);
+            this.btnDashboard.Name = "btnDashboard";
+            this.btnDashboard.Size = new System.Drawing.Size(168, 50);
+            this.btnDashboard.TabIndex = 1;
+            this.btnDashboard.Text = "Dashboard";
+            this.btnDashboard.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnDashboard.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.btnDashboard.UseVisualStyleBackColor = true;
+            this.btnDashboard.Click += new System.EventHandler(this.btnDashboard_Click);
+            // 
+            // PersonalTriner
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackgroundImage = global::TOA_Fitness.Properties.Resources.download__13_;
+            this.ClientSize = new System.Drawing.Size(1092, 669);
+            this.Controls.Add(this.pnlSideBar);
+            this.Name = "PersonalTriner";
+            this.Text = "Form9";
+            this.Load += new System.EventHandler(this.PersonalTriner_Load);
+            this.pnlSideBar.ResumeLayout(false);
+            this.ResumeLayout(false);
+
+        }
+
+        #endregion
+<<<<<<< HEAD
+
+        private System.Windows.Forms.Panel pnlSideBar;
+        private FontAwesome.Sharp.IconButton btnDashboard;
+        private FontAwesome.Sharp.IconButton btnStore;
+        private FontAwesome.Sharp.IconButton btnMembership;
+        private FontAwesome.Sharp.IconButton btnTrainer;
+        private FontAwesome.Sharp.IconButton btnProfile;
+=======
+>>>>>>> 5f250ca50f3200ad0ca545c66028ab5f006c7df5
+    }
+}

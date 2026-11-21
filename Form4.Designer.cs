@@ -69,11 +69,11 @@
             // 
             this.label2.AutoSize = true;
             this.label2.BackColor = System.Drawing.Color.Transparent;
-            this.label2.Font = new System.Drawing.Font("Garamond", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Font = new System.Drawing.Font("Garamond", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.label2.Location = new System.Drawing.Point(2, 125);
+            this.label2.Location = new System.Drawing.Point(3, 132);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(238, 93);
+            this.label2.Size = new System.Drawing.Size(210, 87);
             this.label2.TabIndex = 4;
             this.label2.Text = "1. 24/7 Gym Access\r\n2. Gym Equipment\r\n3. Yoga Area";
             this.label2.Click += new System.EventHandler(this.label2_Click);
@@ -82,11 +82,11 @@
             // 
             this.label3.AutoSize = true;
             this.label3.BackColor = System.Drawing.Color.Transparent;
-            this.label3.Font = new System.Drawing.Font("Garamond", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.Font = new System.Drawing.Font("Garamond", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label3.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.label3.Location = new System.Drawing.Point(3, 111);
+            this.label3.Location = new System.Drawing.Point(3, 101);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(238, 155);
+            this.label3.Size = new System.Drawing.Size(210, 145);
             this.label3.TabIndex = 5;
             this.label3.Text = "1. 24/7 Gym Access\r\n2. Gym Equipment\r\n3. Yoga Area\r\n4. Sauna\r\n5. Swimming Pool";
             // 
@@ -95,12 +95,13 @@
             this.label4.AutoSize = true;
             this.label4.BackColor = System.Drawing.Color.Transparent;
             this.label4.Font = new System.Drawing.Font("Garamond", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.Location = new System.Drawing.Point(3, 108);
+            this.label4.Location = new System.Drawing.Point(4, 108);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(238, 248);
             this.label4.TabIndex = 6;
             this.label4.Text = "1. 24/7 Gym Access\r\n2. Gym Equipment\r\n3. Yoga Area\r\n4. Sauna\r\n5. Swimming Pool\r\n6" +
     ". Preworkout\r\n7. Book Yoga Class\r\n8. Personal Training";
+            this.label4.Click += new System.EventHandler(this.label4_Click);
             // 
             // notifyIcon1
             // 
@@ -114,10 +115,10 @@
             this.iconButton1.IconChar = FontAwesome.Sharp.IconChar.ReplyAll;
             this.iconButton1.IconColor = System.Drawing.Color.Black;
             this.iconButton1.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            this.iconButton1.Location = new System.Drawing.Point(908, 11);
+            this.iconButton1.Location = new System.Drawing.Point(908, 1);
             this.iconButton1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.iconButton1.Name = "iconButton1";
-            this.iconButton1.Size = new System.Drawing.Size(55, 36);
+            this.iconButton1.Size = new System.Drawing.Size(66, 51);
             this.iconButton1.TabIndex = 11;
             this.iconButton1.UseVisualStyleBackColor = false;
             this.iconButton1.Click += new System.EventHandler(this.iconButton1_Click);
@@ -126,11 +127,11 @@
             // 
             this.button1.BackColor = System.Drawing.SystemColors.MenuHighlight;
             this.button1.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.button1.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button1.Location = new System.Drawing.Point(55, 268);
+            this.button1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.button1.Location = new System.Drawing.Point(41, 253);
             this.button1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(117, 35);
+            this.button1.Size = new System.Drawing.Size(131, 53);
             this.button1.TabIndex = 12;
             this.button1.Text = "Join Now";
             this.button1.UseVisualStyleBackColor = false;
@@ -139,11 +140,11 @@
             // 
             this.button2.BackColor = System.Drawing.SystemColors.MenuHighlight;
             this.button2.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.button2.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button2.Location = new System.Drawing.Point(90, 358);
+            this.button2.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.button2.Location = new System.Drawing.Point(60, 365);
             this.button2.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(117, 35);
+            this.button2.Size = new System.Drawing.Size(144, 51);
             this.button2.TabIndex = 13;
             this.button2.Text = "Join Now";
             this.button2.UseVisualStyleBackColor = false;
@@ -152,11 +153,11 @@
             // 
             this.button3.BackColor = System.Drawing.SystemColors.MenuHighlight;
             this.button3.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.button3.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button3.Location = new System.Drawing.Point(71, 268);
+            this.button3.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.button3.Location = new System.Drawing.Point(48, 249);
             this.button3.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(117, 35);
+            this.button3.Size = new System.Drawing.Size(140, 53);
             this.button3.TabIndex = 14;
             this.button3.Text = "Join Now";
             this.button3.UseVisualStyleBackColor = false;
@@ -202,10 +203,10 @@
             this.panel2.Controls.Add(this.label7);
             this.panel2.Controls.Add(this.label4);
             this.panel2.Controls.Add(this.button2);
-            this.panel2.Location = new System.Drawing.Point(338, 171);
+            this.panel2.Location = new System.Drawing.Point(338, 149);
             this.panel2.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(314, 397);
+            this.panel2.Size = new System.Drawing.Size(314, 419);
             this.panel2.TabIndex = 17;
             // 
             // label7
