@@ -34,6 +34,7 @@
             this.btnMembership = new FontAwesome.Sharp.IconButton();
             this.btnStore = new FontAwesome.Sharp.IconButton();
             this.btnDashboard = new FontAwesome.Sharp.IconButton();
+            this.LblPersonalTrainer = new System.Windows.Forms.Label();
             this.pnlSideBar.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -153,18 +154,33 @@
             this.btnDashboard.UseVisualStyleBackColor = true;
             this.btnDashboard.Click += new System.EventHandler(this.btnDashboard_Click);
             // 
+            // LblPersonalTrainer
+            // 
+            this.LblPersonalTrainer.AutoSize = true;
+            this.LblPersonalTrainer.BackColor = System.Drawing.Color.Transparent;
+            this.LblPersonalTrainer.Font = new System.Drawing.Font("Garamond", 25.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.LblPersonalTrainer.ForeColor = System.Drawing.Color.White;
+            this.LblPersonalTrainer.Location = new System.Drawing.Point(451, 50);
+            this.LblPersonalTrainer.Name = "LblPersonalTrainer";
+            this.LblPersonalTrainer.Size = new System.Drawing.Size(331, 50);
+            this.LblPersonalTrainer.TabIndex = 1;
+            this.LblPersonalTrainer.Text = "Personal Trainer";
+            // 
             // PersonalTriner
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = global::TOA_Fitness.Properties.Resources.download__13_;
             this.ClientSize = new System.Drawing.Size(1092, 669);
+            this.Controls.Add(this.LblPersonalTrainer);
             this.Controls.Add(this.pnlSideBar);
+            this.ForeColor = System.Drawing.SystemColors.Control;
             this.Name = "PersonalTriner";
-            this.Text = "Form9";
+            this.Text = "Personal Trainer";
             this.Load += new System.EventHandler(this.PersonalTriner_Load);
             this.pnlSideBar.ResumeLayout(false);
             this.ResumeLayout(false);
+            this.PerformLayout();
 
         }
 
@@ -176,5 +192,6 @@
         private FontAwesome.Sharp.IconButton btnMembership;
         private FontAwesome.Sharp.IconButton btnTrainer;
         private FontAwesome.Sharp.IconButton btnProfile;
+        private System.Windows.Forms.Label LblPersonalTrainer;
     }
 }
