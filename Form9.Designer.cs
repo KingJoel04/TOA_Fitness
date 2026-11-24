@@ -35,11 +35,11 @@
             this.btnStore = new FontAwesome.Sharp.IconButton();
             this.btnDashboard = new FontAwesome.Sharp.IconButton();
             this.pnlContent = new System.Windows.Forms.Panel();
-            this.pnlFilter = new System.Windows.Forms.Panel();
-            this.LblPersonalTrainer = new System.Windows.Forms.Label();
-            this.tetSearch = new System.Windows.Forms.TextBox();
-            this.cboSpecialty = new System.Windows.Forms.ComboBox();
             this.flpTrainers = new System.Windows.Forms.FlowLayoutPanel();
+            this.pnlFilter = new System.Windows.Forms.Panel();
+            this.cboSpecialty = new System.Windows.Forms.ComboBox();
+            this.txtSearch = new System.Windows.Forms.TextBox();
+            this.LblPersonalTrainer = new System.Windows.Forms.Label();
             this.pnlSideBar.SuspendLayout();
             this.pnlContent.SuspendLayout();
             this.pnlFilter.SuspendLayout();
@@ -173,16 +173,48 @@
             this.pnlContent.Size = new System.Drawing.Size(924, 669);
             this.pnlContent.TabIndex = 2;
             // 
+            // flpTrainers
+            // 
+            this.flpTrainers.AutoScroll = true;
+            this.flpTrainers.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(30)))));
+            this.flpTrainers.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.flpTrainers.Location = new System.Drawing.Point(0, 140);
+            this.flpTrainers.Name = "flpTrainers";
+            this.flpTrainers.Padding = new System.Windows.Forms.Padding(10);
+            this.flpTrainers.Size = new System.Drawing.Size(924, 529);
+            this.flpTrainers.TabIndex = 4;
+            // 
             // pnlFilter
             // 
             this.pnlFilter.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(30)))));
             this.pnlFilter.Controls.Add(this.cboSpecialty);
-            this.pnlFilter.Controls.Add(this.tetSearch);
+            this.pnlFilter.Controls.Add(this.txtSearch);
             this.pnlFilter.Dock = System.Windows.Forms.DockStyle.Top;
             this.pnlFilter.Location = new System.Drawing.Point(0, 80);
             this.pnlFilter.Name = "pnlFilter";
             this.pnlFilter.Size = new System.Drawing.Size(924, 60);
             this.pnlFilter.TabIndex = 3;
+            // 
+            // cboSpecialty
+            // 
+            this.cboSpecialty.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cboSpecialty.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.cboSpecialty.FormattingEnabled = true;
+            this.cboSpecialty.Location = new System.Drawing.Point(340, 15);
+            this.cboSpecialty.Name = "cboSpecialty";
+            this.cboSpecialty.Size = new System.Drawing.Size(160, 24);
+            this.cboSpecialty.TabIndex = 1;
+            // 
+            // txtSearch
+            // 
+            this.txtSearch.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(30)))), ((int)(((byte)(34)))));
+            this.txtSearch.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtSearch.ForeColor = System.Drawing.Color.White;
+            this.txtSearch.Location = new System.Drawing.Point(20, 15);
+            this.txtSearch.Name = "txtSearch";
+            this.txtSearch.Size = new System.Drawing.Size(300, 22);
+            this.txtSearch.TabIndex = 0;
+            this.txtSearch.TextChanged += new System.EventHandler(this.txtSearch_TextChanged);
             // 
             // LblPersonalTrainer
             // 
@@ -196,34 +228,6 @@
             this.LblPersonalTrainer.TabIndex = 2;
             this.LblPersonalTrainer.Text = "Personal Trainer";
             this.LblPersonalTrainer.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // tetSearch
-            // 
-            this.tetSearch.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(30)))), ((int)(((byte)(34)))));
-            this.tetSearch.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.tetSearch.ForeColor = System.Drawing.Color.White;
-            this.tetSearch.Location = new System.Drawing.Point(20, 15);
-            this.tetSearch.Name = "tetSearch";
-            this.tetSearch.Size = new System.Drawing.Size(300, 22);
-            this.tetSearch.TabIndex = 0;
-            // 
-            // cboSpecialty
-            // 
-            this.cboSpecialty.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cboSpecialty.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.cboSpecialty.FormattingEnabled = true;
-            this.cboSpecialty.Location = new System.Drawing.Point(340, 15);
-            this.cboSpecialty.Name = "cboSpecialty";
-            this.cboSpecialty.Size = new System.Drawing.Size(160, 24);
-            this.cboSpecialty.TabIndex = 1;
-            // 
-            // flpTrainers
-            // 
-            this.flpTrainers.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.flpTrainers.Location = new System.Drawing.Point(0, 140);
-            this.flpTrainers.Name = "flpTrainers";
-            this.flpTrainers.Size = new System.Drawing.Size(924, 529);
-            this.flpTrainers.TabIndex = 4;
             // 
             // PersonalTriner
             // 
@@ -256,7 +260,7 @@
         private System.Windows.Forms.Panel pnlContent;
         private System.Windows.Forms.Label LblPersonalTrainer;
         private System.Windows.Forms.Panel pnlFilter;
-        private System.Windows.Forms.TextBox tetSearch;
+        private System.Windows.Forms.TextBox txtSearch;
         private System.Windows.Forms.ComboBox cboSpecialty;
         private System.Windows.Forms.FlowLayoutPanel flpTrainers;
     }
