@@ -35,10 +35,14 @@
             this.btnStore = new FontAwesome.Sharp.IconButton();
             this.btnDashboard = new FontAwesome.Sharp.IconButton();
             this.pnlContent = new System.Windows.Forms.Panel();
-            this.LblPersonalTrainer = new System.Windows.Forms.Label();
             this.pnlFilter = new System.Windows.Forms.Panel();
+            this.LblPersonalTrainer = new System.Windows.Forms.Label();
+            this.tetSearch = new System.Windows.Forms.TextBox();
+            this.cboSpecialty = new System.Windows.Forms.ComboBox();
+            this.flpTrainers = new System.Windows.Forms.FlowLayoutPanel();
             this.pnlSideBar.SuspendLayout();
             this.pnlContent.SuspendLayout();
+            this.pnlFilter.SuspendLayout();
             this.SuspendLayout();
             // 
             // pnlSideBar
@@ -160,6 +164,7 @@
             // pnlContent
             // 
             this.pnlContent.BackgroundImage = global::TOA_Fitness.Properties.Resources.download__13_;
+            this.pnlContent.Controls.Add(this.flpTrainers);
             this.pnlContent.Controls.Add(this.pnlFilter);
             this.pnlContent.Controls.Add(this.LblPersonalTrainer);
             this.pnlContent.Dock = System.Windows.Forms.DockStyle.Fill;
@@ -167,6 +172,17 @@
             this.pnlContent.Name = "pnlContent";
             this.pnlContent.Size = new System.Drawing.Size(924, 669);
             this.pnlContent.TabIndex = 2;
+            // 
+            // pnlFilter
+            // 
+            this.pnlFilter.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(30)))));
+            this.pnlFilter.Controls.Add(this.cboSpecialty);
+            this.pnlFilter.Controls.Add(this.tetSearch);
+            this.pnlFilter.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlFilter.Location = new System.Drawing.Point(0, 80);
+            this.pnlFilter.Name = "pnlFilter";
+            this.pnlFilter.Size = new System.Drawing.Size(924, 60);
+            this.pnlFilter.TabIndex = 3;
             // 
             // LblPersonalTrainer
             // 
@@ -181,12 +197,33 @@
             this.LblPersonalTrainer.Text = "Personal Trainer";
             this.LblPersonalTrainer.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
-            // pnlFilter
+            // tetSearch
             // 
-            this.pnlFilter.Location = new System.Drawing.Point(262, 161);
-            this.pnlFilter.Name = "pnlFilter";
-            this.pnlFilter.Size = new System.Drawing.Size(200, 100);
-            this.pnlFilter.TabIndex = 3;
+            this.tetSearch.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(30)))), ((int)(((byte)(34)))));
+            this.tetSearch.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.tetSearch.ForeColor = System.Drawing.Color.White;
+            this.tetSearch.Location = new System.Drawing.Point(20, 15);
+            this.tetSearch.Name = "tetSearch";
+            this.tetSearch.Size = new System.Drawing.Size(300, 22);
+            this.tetSearch.TabIndex = 0;
+            // 
+            // cboSpecialty
+            // 
+            this.cboSpecialty.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cboSpecialty.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.cboSpecialty.FormattingEnabled = true;
+            this.cboSpecialty.Location = new System.Drawing.Point(340, 15);
+            this.cboSpecialty.Name = "cboSpecialty";
+            this.cboSpecialty.Size = new System.Drawing.Size(160, 24);
+            this.cboSpecialty.TabIndex = 1;
+            // 
+            // flpTrainers
+            // 
+            this.flpTrainers.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.flpTrainers.Location = new System.Drawing.Point(0, 140);
+            this.flpTrainers.Name = "flpTrainers";
+            this.flpTrainers.Size = new System.Drawing.Size(924, 529);
+            this.flpTrainers.TabIndex = 4;
             // 
             // PersonalTriner
             // 
@@ -202,6 +239,8 @@
             this.Load += new System.EventHandler(this.PersonalTriner_Load);
             this.pnlSideBar.ResumeLayout(false);
             this.pnlContent.ResumeLayout(false);
+            this.pnlFilter.ResumeLayout(false);
+            this.pnlFilter.PerformLayout();
             this.ResumeLayout(false);
 
         }
@@ -217,5 +256,8 @@
         private System.Windows.Forms.Panel pnlContent;
         private System.Windows.Forms.Label LblPersonalTrainer;
         private System.Windows.Forms.Panel pnlFilter;
+        private System.Windows.Forms.TextBox tetSearch;
+        private System.Windows.Forms.ComboBox cboSpecialty;
+        private System.Windows.Forms.FlowLayoutPanel flpTrainers;
     }
 }
