@@ -34,8 +34,11 @@
             this.btnMembership = new FontAwesome.Sharp.IconButton();
             this.btnStore = new FontAwesome.Sharp.IconButton();
             this.btnDashboard = new FontAwesome.Sharp.IconButton();
+            this.pnlContent = new System.Windows.Forms.Panel();
             this.LblPersonalTrainer = new System.Windows.Forms.Label();
+            this.pnlFilter = new System.Windows.Forms.Panel();
             this.pnlSideBar.SuspendLayout();
+            this.pnlContent.SuspendLayout();
             this.SuspendLayout();
             // 
             // pnlSideBar
@@ -154,17 +157,36 @@
             this.btnDashboard.UseVisualStyleBackColor = true;
             this.btnDashboard.Click += new System.EventHandler(this.btnDashboard_Click);
             // 
+            // pnlContent
+            // 
+            this.pnlContent.BackgroundImage = global::TOA_Fitness.Properties.Resources.download__13_;
+            this.pnlContent.Controls.Add(this.pnlFilter);
+            this.pnlContent.Controls.Add(this.LblPersonalTrainer);
+            this.pnlContent.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlContent.Location = new System.Drawing.Point(168, 0);
+            this.pnlContent.Name = "pnlContent";
+            this.pnlContent.Size = new System.Drawing.Size(924, 669);
+            this.pnlContent.TabIndex = 2;
+            // 
             // LblPersonalTrainer
             // 
-            this.LblPersonalTrainer.AutoSize = true;
             this.LblPersonalTrainer.BackColor = System.Drawing.Color.Transparent;
+            this.LblPersonalTrainer.Dock = System.Windows.Forms.DockStyle.Top;
             this.LblPersonalTrainer.Font = new System.Drawing.Font("Garamond", 25.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LblPersonalTrainer.ForeColor = System.Drawing.Color.White;
-            this.LblPersonalTrainer.Location = new System.Drawing.Point(451, 50);
+            this.LblPersonalTrainer.Location = new System.Drawing.Point(0, 0);
             this.LblPersonalTrainer.Name = "LblPersonalTrainer";
-            this.LblPersonalTrainer.Size = new System.Drawing.Size(331, 50);
-            this.LblPersonalTrainer.TabIndex = 1;
+            this.LblPersonalTrainer.Size = new System.Drawing.Size(924, 80);
+            this.LblPersonalTrainer.TabIndex = 2;
             this.LblPersonalTrainer.Text = "Personal Trainer";
+            this.LblPersonalTrainer.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // pnlFilter
+            // 
+            this.pnlFilter.Location = new System.Drawing.Point(262, 161);
+            this.pnlFilter.Name = "pnlFilter";
+            this.pnlFilter.Size = new System.Drawing.Size(200, 100);
+            this.pnlFilter.TabIndex = 3;
             // 
             // PersonalTriner
             // 
@@ -172,15 +194,15 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = global::TOA_Fitness.Properties.Resources.download__13_;
             this.ClientSize = new System.Drawing.Size(1092, 669);
-            this.Controls.Add(this.LblPersonalTrainer);
+            this.Controls.Add(this.pnlContent);
             this.Controls.Add(this.pnlSideBar);
             this.ForeColor = System.Drawing.SystemColors.Control;
             this.Name = "PersonalTriner";
             this.Text = "Personal Trainer";
             this.Load += new System.EventHandler(this.PersonalTriner_Load);
             this.pnlSideBar.ResumeLayout(false);
+            this.pnlContent.ResumeLayout(false);
             this.ResumeLayout(false);
-            this.PerformLayout();
 
         }
 
@@ -192,6 +214,8 @@
         private FontAwesome.Sharp.IconButton btnMembership;
         private FontAwesome.Sharp.IconButton btnTrainer;
         private FontAwesome.Sharp.IconButton btnProfile;
+        private System.Windows.Forms.Panel pnlContent;
         private System.Windows.Forms.Label LblPersonalTrainer;
+        private System.Windows.Forms.Panel pnlFilter;
     }
 }
