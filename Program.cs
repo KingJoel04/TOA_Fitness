@@ -16,7 +16,7 @@ namespace TOA_Fitness
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Store());
+            Application.Run(new Login());
         }
     }
 }

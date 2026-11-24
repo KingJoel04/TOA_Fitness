@@ -28,6 +28,13 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.pnlSideBar = new System.Windows.Forms.Panel();
+            this.btnDashboard = new FontAwesome.Sharp.IconButton();
+            this.btnStore = new FontAwesome.Sharp.IconButton();
+            this.btnMembership = new FontAwesome.Sharp.IconButton();
+            this.btnTrainer = new FontAwesome.Sharp.IconButton();
+            this.btnProfile = new FontAwesome.Sharp.IconButton();
+            this.pnlSideBar.SuspendLayout();
             this.SuspendLayout();
             // 
             // PersonalTriner
@@ -42,5 +49,12 @@
         }
 
         #endregion
+
+        private System.Windows.Forms.Panel pnlSideBar;
+        private FontAwesome.Sharp.IconButton btnDashboard;
+        private FontAwesome.Sharp.IconButton btnStore;
+        private FontAwesome.Sharp.IconButton btnMembership;
+        private FontAwesome.Sharp.IconButton btnTrainer;
+        private FontAwesome.Sharp.IconButton btnProfile;
     }
 }
