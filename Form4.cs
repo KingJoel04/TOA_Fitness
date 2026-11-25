@@ -38,5 +38,10 @@ namespace TOA_Fitness
         {
 
         }
+
+        private void Membership_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

@@ -102,7 +102,7 @@
             this.label2.BackColor = System.Drawing.Color.Transparent;
             this.label2.Font = new System.Drawing.Font("Garamond", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.Color.White;
-            this.label2.Location = new System.Drawing.Point(490, 555);
+            this.label2.Location = new System.Drawing.Point(485, 553);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(277, 34);
             this.label2.TabIndex = 8;
@@ -116,11 +116,12 @@
             this.label3.BackColor = System.Drawing.Color.Transparent;
             this.label3.Font = new System.Drawing.Font("Garamond", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label3.ForeColor = System.Drawing.Color.White;
-            this.label3.Location = new System.Drawing.Point(199, 609);
+            this.label3.Location = new System.Drawing.Point(184, 609);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(886, 34);
             this.label3.TabIndex = 9;
             this.label3.Text = "Join the club, gear up, and get expert guidance every step of the way";
+            this.label3.Click += new System.EventHandler(this.label3_Click);
             // 
             // pictureBox4
             // 
@@ -186,6 +187,7 @@
             this.btnTrainer.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnTrainer.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnTrainer.UseVisualStyleBackColor = true;
+            this.btnTrainer.Click += new System.EventHandler(this.btnTrainer_Click);
             // 
             // btnMembership
             // 
@@ -206,6 +208,7 @@
             this.btnMembership.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnMembership.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnMembership.UseVisualStyleBackColor = true;
+            this.btnMembership.Click += new System.EventHandler(this.btnMembership_Click);
             // 
             // btnStore
             // 
