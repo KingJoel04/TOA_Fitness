@@ -78,6 +78,7 @@
             this.btnProfile.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnProfile.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnProfile.UseVisualStyleBackColor = true;
+            this.btnProfile.Click += new System.EventHandler(this.btnProfile_Click);
             // 
             // btnTrainer
             // 
@@ -119,6 +120,7 @@
             this.btnMembership.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnMembership.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnMembership.UseVisualStyleBackColor = true;
+            this.btnMembership.Click += new System.EventHandler(this.btnMembership_Click);
             // 
             // btnStore
             // 
@@ -139,6 +141,7 @@
             this.btnStore.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnStore.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnStore.UseVisualStyleBackColor = true;
+            this.btnStore.Click += new System.EventHandler(this.btnStore_Click);
             // 
             // btnDashboard
             // 
