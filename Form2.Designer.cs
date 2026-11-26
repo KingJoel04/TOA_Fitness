@@ -149,12 +149,13 @@
             // pictureBox2
             // 
             this.pictureBox2.Image = global::TOA_Fitness.Properties.Resources.TOA_Fitness_logo;
-            this.pictureBox2.Location = new System.Drawing.Point(12, 12);
+            this.pictureBox2.Location = new System.Drawing.Point(-1, 0);
             this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.Size = new System.Drawing.Size(158, 102);
+            this.pictureBox2.Size = new System.Drawing.Size(155, 101);
             this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox2.TabIndex = 9;
             this.pictureBox2.TabStop = false;
+            this.pictureBox2.Click += new System.EventHandler(this.pictureBox2_Click);
             // 
             // linkLabelForgotPassword
             // 

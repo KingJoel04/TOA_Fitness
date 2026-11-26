@@ -1,6 +1,6 @@
 ﻿namespace TOA_Fitness
 {
-    partial class Form6
+    partial class Cart
     {
         /// <summary>
         /// Required designer variable.
@@ -28,12 +28,37 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            this.LblTitle = new System.Windows.Forms.Label();
+            this.SuspendLayout();
+            // 
+            // LblTitle
+            // 
+            this.LblTitle.AutoSize = true;
+            this.LblTitle.BackColor = System.Drawing.Color.Transparent;
+            this.LblTitle.Font = new System.Drawing.Font("Calisto MT", 25.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.LblTitle.ForeColor = System.Drawing.Color.White;
+            this.LblTitle.Location = new System.Drawing.Point(401, 40);
+            this.LblTitle.Name = "LblTitle";
+            this.LblTitle.Size = new System.Drawing.Size(222, 50);
+            this.LblTitle.TabIndex = 0;
+            this.LblTitle.Text = "Your Cart";
+            // 
+            // Cart
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Text = "Form6";
+            this.BackgroundImage = global::TOA_Fitness.Properties.Resources.download__13_;
+            this.ClientSize = new System.Drawing.Size(1092, 669);
+            this.Controls.Add(this.LblTitle);
+            this.Name = "Cart";
+            this.Text = "Cart";
+            this.ResumeLayout(false);
+            this.PerformLayout();
+
         }
 
         #endregion
+
+        private System.Windows.Forms.Label LblTitle;
     }
 }
