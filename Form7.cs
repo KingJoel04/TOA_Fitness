@@ -86,5 +86,10 @@ namespace TOA_Fitness
             pro.Show();
             this.Hide();
         }
+
+        private void Payment_Load_1(object sender, EventArgs e)
+        {
+
+        }
     }
 }
