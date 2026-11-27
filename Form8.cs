@@ -3,6 +3,8 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.Drawing.Drawing2D;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -12,9 +14,139 @@ namespace TOA_Fitness
 {
     public partial class Form8 : Form
     {
+        string currentUsername;
         public Form8()
         {
             InitializeComponent();
+
+        }
+        public Form8(string username)
+        {
+            InitializeComponent();
+
+            currentUsername = username;
+
+            LoadProfile();
+        }
+
+      
+       
+
+        private void btnDashBoard_Click(object sender, EventArgs e)
+        {
+            Dashboard d = new Dashboard();
+            d.Show();
+            this.Hide();
+        }
+
+        private void btnStore_Click(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void btnMembership_Click(object sender, EventArgs e)
+        {
+            Membership m = new Membership();
+            m.Show();
+            this.Hide();
+        }
+
+        private void btnTrainer_Click(object sender, EventArgs e)
+        {
+           
+        }
+
+        private void Form8_Load(object sender, EventArgs e)
+        {
+            string currentUsername;
+        }
+        private void LoadProfile()
+        {
+            string filePath = Path.Combine(
+        Application.StartupPath, "Users.csv");
+
+            if (File.Exists(filePath))
+            {
+                string[] lines = File.ReadAllLines(filePath);
+
+                for (int i = 1; i < lines.Length; i++)
+                {
+                    string[] parts = lines[i].Split(',');
+
+                    if (parts.Length >= 3)
+                    {
+                        if (parts[1] == currentUsername)
+                        {
+                            textBox1.Text = parts[1];
+                            textBox2.Text = parts[1];
+                            textBox3.Text = parts[0];
+
+                            textBox4.Text = "Not available";
+                            textBox5.Text = "Not available";
+
+                            break;
+                        }
+                    }
+                }
+            }
+            else
+            {
+                MessageBox.Show("Users.csv file not found!");
+            }
+           
+
+        }
+
+
+        private void btnEdit_Click(object sender, EventArgs e)
+        {
+            if (btnEdit.Text == "✏️ Edit Profile")
+            {
+                textBox2.ReadOnly = false;
+                textBox3.ReadOnly = false;
+
+                btnEdit.Text = "Save Changes";
+            }
+            else
+            {
+                string filePath = Path.Combine(
+                    Application.StartupPath, "Users.csv");
+
+                string[] lines = File.ReadAllLines(filePath);
+
+                for (int i = 1; i < lines.Length; i++)
+                {
+                    string[] parts = lines[i].Split(',');
+
+                    if (parts.Length >= 3 && parts[1] == currentUsername)
+                    {
+                        lines[i] = textBox3.Text + "," +
+                                   textBox2.Text + "," +
+                                   parts[2];
+
+                        break;
+                    }
+                }
+
+                File.WriteAllLines(filePath, lines);
+
+                currentUsername = textBox2.Text;
+                textBox1.Text = currentUsername;
+
+                textBox2.ReadOnly = true;
+                textBox3.ReadOnly = true;
+
+                btnEdit.Text = "✏️ Edit Profile";
+
+                MessageBox.Show("Profile updated successfully!");
+            }
+        }
+
+        private void btnRenewMembership_Click(object sender, EventArgs e)
+        {
+            Membership m = new Membership();
+            m.Show();
+            this.Hide();
         }
     }
 }
