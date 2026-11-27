@@ -19,9 +19,11 @@ namespace TOA_Fitness
 
         private void btnReturn_Click(object sender, EventArgs e)
         {
-            Store store = new Store();
-            store.Show();
-            this.Hide();
+            foreach (Form f in Application.OpenForms)
+            {
+                if (f is Store) { f.Show(); break; }
+            }
+            this.Close();
         }
     }
 }
