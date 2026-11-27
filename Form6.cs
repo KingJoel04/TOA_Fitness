@@ -10,11 +10,20 @@ using System.Windows.Forms;
 
 namespace TOA_Fitness
 {
-    public partial class Form6 : Form
+    public partial class Cart : Form
     {
-        public Form6()
+        public Cart()
         {
             InitializeComponent();
+        }
+
+        private void btnReturn_Click(object sender, EventArgs e)
+        {
+            foreach (Form f in Application.OpenForms)
+            {
+                if (f is Store) { f.Show(); break; }
+            }
+            this.Close();
         }
     }
 }

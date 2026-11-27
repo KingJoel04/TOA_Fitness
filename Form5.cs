@@ -40,6 +40,15 @@ namespace TOA_Fitness
             buttonTrackSuitCart.Click += buttonCart1_Click;
             buttonBottleCart.Click += buttonBottleCart_Click;
             buttonSuppCart.Click += buttonCart3_Click;
+
+            // Refresh the cart count whenever the store is shown again
+            this.VisibleChanged += (s, e) =>
+            {
+                if (!Visible) return;
+                CartManager.Load();
+                cartCount = CartManager.Count;
+                ButtonCart.Text = "Cart (" + cartCount + ")";
+            };
         }
 
         private void buttonDeshBoard_Click(object sender, EventArgs e)
@@ -346,6 +355,12 @@ namespace TOA_Fitness
         {
             PersonalTriner prsltrnr = new PersonalTriner();
             prsltrnr.Show();
+            this.Hide();
+        }
+
+        private void ButtonCart_Click(object sender, EventArgs e)
+        {
+            new CartForm(this).Show();
             this.Hide();
         }
     }
