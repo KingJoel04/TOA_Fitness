@@ -253,6 +253,16 @@ namespace TOA_Fitness.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Slate_Blue_Academic_Waves {
+            get {
+                object obj = ResourceManager.GetObject("Slate Blue Academic Waves", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Stacy_Sims_Power_Happens_Review__Strength_Training_for_Women_Over_40 {
             get {
                 object obj = ResourceManager.GetObject("Stacy Sims Power Happens Review_ Strength Training for Women Over 40", resourceCulture);
@@ -296,6 +306,16 @@ namespace TOA_Fitness.Properties {
         internal static System.Drawing.Bitmap TOA_Fitness_logo__1_1 {
             get {
                 object obj = ResourceManager.GetObject("TOA Fitness logo (1)1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap TOA_Fitness_Profile_Dashboard {
+            get {
+                object obj = ResourceManager.GetObject("TOA Fitness Profile Dashboard", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

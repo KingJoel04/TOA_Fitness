@@ -14,12 +14,13 @@ namespace TOA_Fitness
 {
     public partial class Profile : Form
     {
+        private string currentUsername = "";
         public Profile()
         {
             InitializeComponent();
 
         }
-        public Form8(string username)
+        public Profile(string username)
         {
             InitializeComponent();
 
@@ -57,7 +58,6 @@ namespace TOA_Fitness
 
         private void Form8_Load(object sender, EventArgs e)
         {
-            string currentUsername;
         }
         private void LoadProfile()
         {

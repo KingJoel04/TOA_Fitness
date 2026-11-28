@@ -42,5 +42,23 @@ namespace TOA_Fitness
         {
 
         }
+
+        private void btnDashboard_Click(object sender, EventArgs e)
+        {
+        }
+
+        private void btnStore_Click(object sender, EventArgs e)
+        {
+            Store store = new Store();
+            store.Show();
+            this.Hide();
+        }
+
+        private void btnProfile_Click(object sender, EventArgs e)
+        {
+            Profile profile = new Profile();
+            profile.Show();
+            this.Hide();
+        }
     }
 }
