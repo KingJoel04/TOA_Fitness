@@ -121,6 +121,12 @@
   <data name="Logo-Icon" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Logo-Icon.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="Gemini_Generated_Image_fwhvp9fwhvp9fwhv" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Gemini_Generated_Image_fwhvp9fwhvp9fwhv.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="TOA Fitness logo (1)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\TOA Fitness logo (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="Blurred TOA Fitness Logo Wallpaper1" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Blurred TOA Fitness Logo Wallpaper1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
@@ -157,6 +163,18 @@
   <data name="Photo_Icon" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Photo_Icon.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="download (16)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\download (16).jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Designer" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Designer.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Stacy Sims Power Happens Review_ Strength Training for Women Over 40" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Stacy Sims Power Happens Review_ Strength Training for Women Over 40.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Moody Blue Gym Equipment Background1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Moody Blue Gym Equipment Background1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="TOA Fitness logo" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\TOA Fitness logo.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
@@ -166,16 +184,22 @@
   <data name="TOA Fitness logo (1)1" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\TOA Fitness logo (1)1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Gemini_Generated_Image_fwhvp9fwhvp9fwhv" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Gemini_Generated_Image_fwhvp9fwhvp9fwhv.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Stacy Sims Power Happens Review_ Strength Training for Women Over 40" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Stacy Sims Power Happens Review_ Strength Training for Women Over 40.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="TOA Fitness logo (1)" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\TOA Fitness logo (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
   <data name="Protein Supliment" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Protein Supliment.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Moody Blue Gym Equipment Background" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Moody Blue Gym Equipment Background.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Frosted Glass Gym Gradient" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Frosted Glass Gym Gradient.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Slate Blue Academic Waves" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Slate Blue Academic Waves.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="TOA Fitness Profile Dashboard" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\TOA Fitness Profile Dashboard.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="download (16)1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\download (16)1.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
 </root>

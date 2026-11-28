@@ -103,6 +103,16 @@ namespace TOA_Fitness.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Designer {
+            get {
+                object obj = ResourceManager.GetObject("Designer", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap download__10_ {
             get {
                 object obj = ResourceManager.GetObject("download (10)", resourceCulture);
@@ -143,6 +153,36 @@ namespace TOA_Fitness.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap download__16_ {
+            get {
+                object obj = ResourceManager.GetObject("download (16)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap download__16_1 {
+            get {
+                object obj = ResourceManager.GetObject("download (16)1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Frosted_Glass_Gym_Gradient {
+            get {
+                object obj = ResourceManager.GetObject("Frosted Glass Gym Gradient", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Gemini_Generated_Image_fwhvp9fwhvp9fwhv {
             get {
                 object obj = ResourceManager.GetObject("Gemini_Generated_Image_fwhvp9fwhvp9fwhv", resourceCulture);
@@ -166,6 +206,26 @@ namespace TOA_Fitness.Properties {
         internal static System.Drawing.Bitmap Logo_Icon {
             get {
                 object obj = ResourceManager.GetObject("Logo-Icon", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Moody_Blue_Gym_Equipment_Background {
+            get {
+                object obj = ResourceManager.GetObject("Moody Blue Gym Equipment Background", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Moody_Blue_Gym_Equipment_Background1 {
+            get {
+                object obj = ResourceManager.GetObject("Moody Blue Gym Equipment Background1", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

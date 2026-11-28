@@ -168,6 +168,14 @@
     <None Include="Resources\TrackSuite Sat.jpg" />
     <None Include="Resources\WaterBottle.jpg" />
     <None Include="Resources\Protein Supliment.jpg" />
+    <None Include="Resources\Moody Blue Gym Equipment Background.png" />
+    <None Include="Resources\download %2816%29.jpg" />
+    <None Include="Resources\Moody Blue Gym Equipment Background1.png" />
+    <None Include="Resources\Frosted Glass Gym Gradient.png" />
+    <None Include="Resources\Designer.png" />
+    <None Include="Resources\Slate Blue Academic Waves.png" />
+    <None Include="Resources\TOA Fitness Profile Dashboard.png" />
+    <None Include="Resources\download %2816%291.jpg" />
     <Content Include="Users.csv">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
