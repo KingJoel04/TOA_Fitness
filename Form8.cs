@@ -42,6 +42,9 @@ namespace TOA_Fitness
         private void btnStore_Click(object sender, EventArgs e)
         {
             
+            Store s = new Store();
+            s.Show();
+            this.Hide();
         }
 
         private void btnMembership_Click(object sender, EventArgs e)
@@ -53,7 +56,9 @@ namespace TOA_Fitness
 
         private void btnTrainer_Click(object sender, EventArgs e)
         {
-           
+            PersonalTriner p = new PersonalTriner();
+            p.Show();
+            this.Hide();
         }
 
         private void Form8_Load(object sender, EventArgs e)
