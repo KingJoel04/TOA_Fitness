@@ -63,6 +63,9 @@ namespace TOA_Fitness
 
         private void Form8_Load(object sender, EventArgs e)
         {
+            txtName.Text = CurrentUser.Username;
+            txtUserName.Text = CurrentUser.Username;
+            txtEmail.Text = CurrentUser.Email;
         }
         private void LoadProfile()
         {
@@ -81,12 +84,12 @@ namespace TOA_Fitness
                     {
                         if (parts[1] == currentUsername)
                         {
-                            textBox1.Text = parts[1];
-                            textBox2.Text = parts[1];
-                            textBox3.Text = parts[0];
+                            txtName.Text = parts[1];
+                            txtUserName.Text = parts[1];
+                            txtEmail.Text = parts[0];
 
-                            textBox4.Text = "Not available";
-                            textBox5.Text = "Not available";
+                            txtMembership.Text = "Not available";
+                            txtStatus.Text = "Not available";
 
                             break;
                         }
@@ -106,8 +109,8 @@ namespace TOA_Fitness
         {
             if (btnEdit.Text == "✏️ Edit Profile")
             {
-                textBox2.ReadOnly = false;
-                textBox3.ReadOnly = false;
+                txtUserName.ReadOnly = false;
+                txtEmail.ReadOnly = false;
 
                 btnEdit.Text = "Save Changes";
             }
@@ -124,8 +127,8 @@ namespace TOA_Fitness
 
                     if (parts.Length >= 3 && parts[1] == currentUsername)
                     {
-                        lines[i] = textBox3.Text + "," +
-                                   textBox2.Text + "," +
+                        lines[i] = txtEmail.Text + "," +
+                                   txtUserName.Text + "," +
                                    parts[2];
 
                         break;
@@ -134,11 +137,11 @@ namespace TOA_Fitness
 
                 File.WriteAllLines(filePath, lines);
 
-                currentUsername = textBox2.Text;
-                textBox1.Text = currentUsername;
+                currentUsername = txtUserName.Text;
+                txtName.Text = currentUsername;
 
-                textBox2.ReadOnly = true;
-                textBox3.ReadOnly = true;
+                txtUserName.ReadOnly = true;
+                txtEmail.ReadOnly = true;
 
                 btnEdit.Text = "✏️ Edit Profile";
 

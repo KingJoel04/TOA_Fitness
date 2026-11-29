@@ -54,10 +54,12 @@ namespace TOA_Fitness
             this.Hide();
         }
 
-        private void btnProfile_Click(object sender, EventArgs e)
+      
+
+        private void btnProfile_Click_1(object sender, EventArgs e)
         {
-            Profile profile = new Profile();
-            profile.Show();
+            Profile p = new Profile();
+            p.Show();
             this.Hide();
         }
     }

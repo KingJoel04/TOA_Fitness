@@ -60,21 +60,31 @@ namespace TOA_Fitness
                 String[] lines = File.ReadAllLines(filePath);
 
                 bool Login = false;
+                string loggedInEmail = "";
+                string loggedInUsername = "";
 
                 for (int i = 0; i < lines.Length; i++)
 
                 {
                     string[] parts = lines[i].Split(',');
 
-                    if (parts[1] == UsersName && parts[2] == Password)
+                    if (parts.Length >= 3 &&
+                        parts[1] == UsersName &&
+                         parts[2] == Password)
                     {
                         Login = true;
+
+                        loggedInEmail = parts[0];
+                        loggedInUsername = parts[1];
+
                         break;
                     }
                 }
 
                 if (Login)
                 {
+                    CurrentUser.Username = loggedInUsername;
+                    CurrentUser.Email = loggedInEmail;
                     textBoxUsers.Clear();
                     textBoxPassword.Clear();
                     MessageBox.Show("Login Successful.Wellcome to TOA FITNESS");

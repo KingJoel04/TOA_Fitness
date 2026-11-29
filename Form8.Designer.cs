@@ -37,17 +37,17 @@
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.txtName = new System.Windows.Forms.TextBox();
             this.label3 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
             this.label6 = new System.Windows.Forms.Label();
             this.label7 = new System.Windows.Forms.Label();
             this.label8 = new System.Windows.Forms.Label();
-            this.textBox2 = new System.Windows.Forms.TextBox();
-            this.textBox3 = new System.Windows.Forms.TextBox();
-            this.textBox4 = new System.Windows.Forms.TextBox();
-            this.textBox5 = new System.Windows.Forms.TextBox();
+            this.txtUserName = new System.Windows.Forms.TextBox();
+            this.txtEmail = new System.Windows.Forms.TextBox();
+            this.txtMembership = new System.Windows.Forms.TextBox();
+            this.txtStatus = new System.Windows.Forms.TextBox();
             this.btnEdit = new System.Windows.Forms.Button();
             this.btnRenewMembership = new System.Windows.Forms.Button();
             this.panel1.SuspendLayout();
@@ -166,12 +166,12 @@
             this.label2.TabIndex = 3;
             this.label2.Text = "Name:";
             // 
-            // textBox1
+            // txtName
             // 
-            this.textBox1.Location = new System.Drawing.Point(643, 144);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(194, 22);
-            this.textBox1.TabIndex = 4;
+            this.txtName.Location = new System.Drawing.Point(643, 144);
+            this.txtName.Name = "txtName";
+            this.txtName.Size = new System.Drawing.Size(194, 22);
+            this.txtName.TabIndex = 4;
             // 
             // label3
             // 
@@ -191,7 +191,7 @@
             this.label4.BackColor = System.Drawing.Color.Transparent;
             this.label4.Font = new System.Drawing.Font("Calisto MT", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label4.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.label4.Location = new System.Drawing.Point(663, 351);
+            this.label4.Location = new System.Drawing.Point(715, 349);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(263, 32);
             this.label4.TabIndex = 6;
@@ -227,7 +227,7 @@
             this.label7.BackColor = System.Drawing.Color.Transparent;
             this.label7.Font = new System.Drawing.Font("Calisto MT", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label7.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.label7.Location = new System.Drawing.Point(726, 461);
+            this.label7.Location = new System.Drawing.Point(778, 457);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(84, 26);
             this.label7.TabIndex = 9;
@@ -239,39 +239,39 @@
             this.label8.BackColor = System.Drawing.Color.Transparent;
             this.label8.Font = new System.Drawing.Font("Calisto MT", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label8.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.label8.Location = new System.Drawing.Point(664, 411);
+            this.label8.Location = new System.Drawing.Point(716, 411);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(146, 26);
             this.label8.TabIndex = 10;
             this.label8.Text = "Membership:";
             // 
-            // textBox2
+            // txtUserName
             // 
-            this.textBox2.Location = new System.Drawing.Point(445, 415);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(194, 22);
-            this.textBox2.TabIndex = 11;
+            this.txtUserName.Location = new System.Drawing.Point(464, 411);
+            this.txtUserName.Name = "txtUserName";
+            this.txtUserName.Size = new System.Drawing.Size(202, 22);
+            this.txtUserName.TabIndex = 11;
             // 
-            // textBox3
+            // txtEmail
             // 
-            this.textBox3.Location = new System.Drawing.Point(445, 461);
-            this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(194, 22);
-            this.textBox3.TabIndex = 12;
+            this.txtEmail.Location = new System.Drawing.Point(464, 461);
+            this.txtEmail.Name = "txtEmail";
+            this.txtEmail.Size = new System.Drawing.Size(202, 22);
+            this.txtEmail.TabIndex = 12;
             // 
-            // textBox4
+            // txtMembership
             // 
-            this.textBox4.Location = new System.Drawing.Point(829, 411);
-            this.textBox4.Name = "textBox4";
-            this.textBox4.Size = new System.Drawing.Size(194, 22);
-            this.textBox4.TabIndex = 13;
+            this.txtMembership.Location = new System.Drawing.Point(896, 411);
+            this.txtMembership.Name = "txtMembership";
+            this.txtMembership.Size = new System.Drawing.Size(194, 22);
+            this.txtMembership.TabIndex = 13;
             // 
-            // textBox5
+            // txtStatus
             // 
-            this.textBox5.Location = new System.Drawing.Point(829, 466);
-            this.textBox5.Name = "textBox5";
-            this.textBox5.Size = new System.Drawing.Size(194, 22);
-            this.textBox5.TabIndex = 14;
+            this.txtStatus.Location = new System.Drawing.Point(896, 460);
+            this.txtStatus.Name = "txtStatus";
+            this.txtStatus.Size = new System.Drawing.Size(194, 22);
+            this.txtStatus.TabIndex = 14;
             // 
             // btnEdit
             // 
@@ -299,7 +299,7 @@
             this.btnRenewMembership.UseVisualStyleBackColor = true;
             this.btnRenewMembership.Click += new System.EventHandler(this.btnRenewMembership_Click);
             // 
-            // Form8
+            // Profile
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -308,22 +308,22 @@
             this.ClientSize = new System.Drawing.Size(1111, 647);
             this.Controls.Add(this.btnRenewMembership);
             this.Controls.Add(this.btnEdit);
-            this.Controls.Add(this.textBox5);
-            this.Controls.Add(this.textBox4);
-            this.Controls.Add(this.textBox3);
-            this.Controls.Add(this.textBox2);
+            this.Controls.Add(this.txtStatus);
+            this.Controls.Add(this.txtMembership);
+            this.Controls.Add(this.txtEmail);
+            this.Controls.Add(this.txtUserName);
             this.Controls.Add(this.label8);
             this.Controls.Add(this.label7);
             this.Controls.Add(this.label6);
             this.Controls.Add(this.label5);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.label3);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.txtName);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.pictureBox2);
             this.Controls.Add(this.panel1);
-            this.Name = "Form8";
+            this.Name = "Profile";
             this.Text = "User_Profile";
             this.Load += new System.EventHandler(this.Form8_Load);
             this.panel1.ResumeLayout(false);
@@ -344,17 +344,17 @@
         private System.Windows.Forms.PictureBox pictureBox2;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox txtName;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.Label label6;
         private System.Windows.Forms.Label label7;
         private System.Windows.Forms.Label label8;
-        private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.TextBox textBox3;
-        private System.Windows.Forms.TextBox textBox4;
-        private System.Windows.Forms.TextBox textBox5;
+        private System.Windows.Forms.TextBox txtUserName;
+        private System.Windows.Forms.TextBox txtEmail;
+        private System.Windows.Forms.TextBox txtMembership;
+        private System.Windows.Forms.TextBox txtStatus;
         private System.Windows.Forms.Button btnEdit;
         private System.Windows.Forms.Button btnRenewMembership;
     }
