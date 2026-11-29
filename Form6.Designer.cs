@@ -48,6 +48,7 @@
             // 
             this.btnReturn.BackColor = System.Drawing.Color.Transparent;
             this.btnReturn.BackgroundImage = global::TOA_Fitness.Properties.Resources.download__13_;
+            this.btnReturn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnReturn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnReturn.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnReturn.ForeColor = System.Drawing.Color.White;

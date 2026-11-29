@@ -10,6 +10,9 @@ using System.Windows.Forms;
 
 namespace TOA_Fitness
 {
+    // Membership page.
+    // Shows the Silver, Gold and Platinum plans with their prices and features.
+    // The back arrow button in the top right returns to the Dashboard.
     public partial class Membership : Form
     {
         public Membership()
@@ -17,6 +20,7 @@ namespace TOA_Fitness
             InitializeComponent();
         }
 
+        // Back arrow button: return to the Dashboard and hide this page
         private void iconButton1_Click(object sender, EventArgs e)
         {
             Dashboard DSB = new Dashboard();
@@ -39,6 +43,7 @@ namespace TOA_Fitness
 
         }
 
+        // Runs when the Membership page opens (nothing extra to set up yet)
         private void Membership_Load(object sender, EventArgs e)
         {
 

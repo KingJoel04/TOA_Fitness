@@ -61,6 +61,7 @@
             // 
             // btnProfile
             // 
+            this.btnProfile.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnProfile.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.btnProfile.FlatAppearance.BorderSize = 0;
             this.btnProfile.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -82,6 +83,7 @@
             // 
             // btnTrainer
             // 
+            this.btnTrainer.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnTrainer.Dock = System.Windows.Forms.DockStyle.Top;
             this.btnTrainer.FlatAppearance.BorderSize = 0;
             this.btnTrainer.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -103,6 +105,7 @@
             // 
             // btnMembership
             // 
+            this.btnMembership.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnMembership.Dock = System.Windows.Forms.DockStyle.Top;
             this.btnMembership.FlatAppearance.BorderSize = 0;
             this.btnMembership.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -124,6 +127,7 @@
             // 
             // btnStore
             // 
+            this.btnStore.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnStore.Dock = System.Windows.Forms.DockStyle.Top;
             this.btnStore.FlatAppearance.BorderSize = 0;
             this.btnStore.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -145,6 +149,7 @@
             // 
             // btnDashboard
             // 
+            this.btnDashboard.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnDashboard.Dock = System.Windows.Forms.DockStyle.Top;
             this.btnDashboard.FlatAppearance.BorderSize = 0;
             this.btnDashboard.FlatStyle = System.Windows.Forms.FlatStyle.Flat;

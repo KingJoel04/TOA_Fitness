@@ -72,6 +72,7 @@
             // btnMembership
             // 
             this.btnMembership.BackgroundImage = global::TOA_Fitness.Properties.Resources.Designer;
+            this.btnMembership.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnMembership.Font = new System.Drawing.Font("Calisto MT", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnMembership.ForeColor = System.Drawing.SystemColors.ButtonFace;
             this.btnMembership.Location = new System.Drawing.Point(-3, 334);
@@ -85,6 +86,7 @@
             // btnTrainer
             // 
             this.btnTrainer.BackgroundImage = global::TOA_Fitness.Properties.Resources.Designer;
+            this.btnTrainer.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnTrainer.Font = new System.Drawing.Font("Calisto MT", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnTrainer.ForeColor = System.Drawing.SystemColors.ButtonFace;
             this.btnTrainer.Location = new System.Drawing.Point(0, 411);
@@ -101,7 +103,7 @@
             this.pictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.pictureBox1.Location = new System.Drawing.Point(0, 0);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(125, 70);
+            this.pictureBox1.Size = new System.Drawing.Size(139, 80);
             this.pictureBox1.TabIndex = 0;
             this.pictureBox1.TabStop = false;
             // 
@@ -109,6 +111,7 @@
             // 
             this.btnDashBoard.BackColor = System.Drawing.Color.Transparent;
             this.btnDashBoard.BackgroundImage = global::TOA_Fitness.Properties.Resources.Designer;
+            this.btnDashBoard.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnDashBoard.Font = new System.Drawing.Font("Calisto MT", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnDashBoard.ForeColor = System.Drawing.SystemColors.ButtonFace;
             this.btnDashBoard.Location = new System.Drawing.Point(0, 180);
@@ -122,6 +125,7 @@
             // btnStore
             // 
             this.btnStore.BackgroundImage = global::TOA_Fitness.Properties.Resources.Designer;
+            this.btnStore.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnStore.Font = new System.Drawing.Font("Calisto MT", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnStore.ForeColor = System.Drawing.SystemColors.ButtonFace;
             this.btnStore.Location = new System.Drawing.Point(0, 257);
@@ -276,6 +280,7 @@
             // btnEdit
             // 
             this.btnEdit.BackgroundImage = global::TOA_Fitness.Properties.Resources.Designer;
+            this.btnEdit.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnEdit.Font = new System.Drawing.Font("Calisto MT", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnEdit.ForeColor = System.Drawing.SystemColors.ButtonFace;
             this.btnEdit.Location = new System.Drawing.Point(385, 532);
@@ -289,6 +294,7 @@
             // btnRenewMembership
             // 
             this.btnRenewMembership.BackgroundImage = global::TOA_Fitness.Properties.Resources.Designer;
+            this.btnRenewMembership.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnRenewMembership.Font = new System.Drawing.Font("Calisto MT", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnRenewMembership.ForeColor = System.Drawing.SystemColors.ButtonFace;
             this.btnRenewMembership.Location = new System.Drawing.Point(731, 532);
@@ -299,7 +305,7 @@
             this.btnRenewMembership.UseVisualStyleBackColor = true;
             this.btnRenewMembership.Click += new System.EventHandler(this.btnRenewMembership_Click);
             // 
-            // Form8
+            // Profile
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -323,8 +329,8 @@
             this.Controls.Add(this.label1);
             this.Controls.Add(this.pictureBox2);
             this.Controls.Add(this.panel1);
-            this.Name = "Form8";
-            this.Text = "User_Profile";
+            this.Name = "Profile";
+            this.Text = "User Profile";
             this.Load += new System.EventHandler(this.Form8_Load);
             this.panel1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();

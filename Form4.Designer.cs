@@ -258,7 +258,7 @@
             this.Controls.Add(this.iconButton1);
             this.Controls.Add(this.label1);
             this.Name = "Membership";
-            this.Text = "VarishMembership";
+            this.Text = "Membership";
             this.Load += new System.EventHandler(this.Membership_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.panel1.ResumeLayout(false);

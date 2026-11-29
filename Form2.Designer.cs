@@ -111,6 +111,7 @@
             // buttonLogin
             // 
             this.buttonLogin.BackColor = System.Drawing.Color.MidnightBlue;
+            this.buttonLogin.Cursor = System.Windows.Forms.Cursors.Hand;
             this.buttonLogin.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.buttonLogin.ForeColor = System.Drawing.Color.AliceBlue;
             this.buttonLogin.Location = new System.Drawing.Point(550, 468);
@@ -125,6 +126,7 @@
             // buttonRegistration
             // 
             this.buttonRegistration.BackColor = System.Drawing.Color.MidnightBlue;
+            this.buttonRegistration.Cursor = System.Windows.Forms.Cursors.Hand;
             this.buttonRegistration.Font = new System.Drawing.Font("Arial Narrow", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.buttonRegistration.ForeColor = System.Drawing.Color.Transparent;
             this.buttonRegistration.Location = new System.Drawing.Point(550, 534);
@@ -160,6 +162,7 @@
             // linkLabelForgotPassword
             // 
             this.linkLabelForgotPassword.ActiveLinkColor = System.Drawing.Color.Pink;
+            this.linkLabelForgotPassword.Cursor = System.Windows.Forms.Cursors.Hand;
             this.linkLabelForgotPassword.Location = new System.Drawing.Point(550, 591);
             this.linkLabelForgotPassword.Name = "linkLabelForgotPassword";
             this.linkLabelForgotPassword.Size = new System.Drawing.Size(222, 36);
@@ -205,7 +208,7 @@
             this.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.Name = "Login";
-            this.Text = "AbidLogin";
+            this.Text = "Login";
             this.Load += new System.EventHandler(this.Login_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();

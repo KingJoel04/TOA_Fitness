@@ -103,7 +103,7 @@
             // 
             // panelProductTracksuit
             // 
-            this.panelProductTracksuit.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.panelProductTracksuit.BackColor = System.Drawing.Color.Transparent;
             this.panelProductTracksuit.Controls.Add(this.labelPriceTracsuit);
             this.panelProductTracksuit.Controls.Add(this.labelTracSuitDescripstin);
             this.panelProductTracksuit.Controls.Add(this.labelPrice);
@@ -117,7 +117,7 @@
             this.panelProductTracksuit.Location = new System.Drawing.Point(176, 112);
             this.panelProductTracksuit.Margin = new System.Windows.Forms.Padding(4);
             this.panelProductTracksuit.Name = "panelProductTracksuit";
-            this.panelProductTracksuit.Size = new System.Drawing.Size(920, 294);
+            this.panelProductTracksuit.Size = new System.Drawing.Size(924, 294);
             this.panelProductTracksuit.TabIndex = 2;
             // 
             // labelPriceTracsuit
@@ -241,7 +241,7 @@
             // panelProductWaterBottle
             // 
             this.panelProductWaterBottle.AutoScroll = true;
-            this.panelProductWaterBottle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.panelProductWaterBottle.BackColor = System.Drawing.Color.Transparent;
             this.panelProductWaterBottle.Controls.Add(this.labelBottlePrice);
             this.panelProductWaterBottle.Controls.Add(this.labelBottleDescription);
             this.panelProductWaterBottle.Controls.Add(this.label4);
@@ -251,10 +251,10 @@
             this.panelProductWaterBottle.Controls.Add(this.radioButtonBottleM2);
             this.panelProductWaterBottle.Controls.Add(this.label2);
             this.panelProductWaterBottle.Controls.Add(this.pictureBoxBottle);
-            this.panelProductWaterBottle.Location = new System.Drawing.Point(194, 434);
+            this.panelProductWaterBottle.Location = new System.Drawing.Point(173, 434);
             this.panelProductWaterBottle.Margin = new System.Windows.Forms.Padding(4);
             this.panelProductWaterBottle.Name = "panelProductWaterBottle";
-            this.panelProductWaterBottle.Size = new System.Drawing.Size(902, 284);
+            this.panelProductWaterBottle.Size = new System.Drawing.Size(927, 284);
             this.panelProductWaterBottle.TabIndex = 3;
             // 
             // labelBottlePrice
@@ -366,6 +366,7 @@
             // ButtonCart
             // 
             this.ButtonCart.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.ButtonCart.Cursor = System.Windows.Forms.Cursors.Hand;
             this.ButtonCart.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.ButtonCart.Location = new System.Drawing.Point(973, 13);
             this.ButtonCart.Margin = new System.Windows.Forms.Padding(4);
@@ -379,6 +380,7 @@
             // buttonDeshBoard
             // 
             this.buttonDeshBoard.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.buttonDeshBoard.Cursor = System.Windows.Forms.Cursors.Hand;
             this.buttonDeshBoard.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
             this.buttonDeshBoard.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.buttonDeshBoard.Location = new System.Drawing.Point(3, 18);
@@ -391,7 +393,7 @@
             // 
             // panelNevigationButtons
             // 
-            this.panelNevigationButtons.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.panelNevigationButtons.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(30)))), ((int)(((byte)(34)))));
             this.panelNevigationButtons.Controls.Add(this.buttonPersonalTraining);
             this.panelNevigationButtons.Controls.Add(this.buttonPersonalTrainer);
             this.panelNevigationButtons.Controls.Add(this.buttonMembership);
@@ -404,6 +406,7 @@
             // buttonPersonalTraining
             // 
             this.buttonPersonalTraining.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.buttonPersonalTraining.Cursor = System.Windows.Forms.Cursors.Hand;
             this.buttonPersonalTraining.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
             this.buttonPersonalTraining.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.buttonPersonalTraining.Location = new System.Drawing.Point(3, 85);
@@ -417,6 +420,7 @@
             // buttonPersonalTrainer
             // 
             this.buttonPersonalTrainer.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.buttonPersonalTrainer.Cursor = System.Windows.Forms.Cursors.Hand;
             this.buttonPersonalTrainer.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
             this.buttonPersonalTrainer.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.buttonPersonalTrainer.Location = new System.Drawing.Point(0, 227);
@@ -430,6 +434,7 @@
             // buttonMembership
             // 
             this.buttonMembership.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.buttonMembership.Cursor = System.Windows.Forms.Cursors.Hand;
             this.buttonMembership.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
             this.buttonMembership.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.buttonMembership.Location = new System.Drawing.Point(0, 158);
@@ -442,7 +447,7 @@
             // 
             // panel1
             // 
-            this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.panel1.BackColor = System.Drawing.Color.Transparent;
             this.panel1.Controls.Add(this.labelSuppDescription);
             this.panel1.Controls.Add(this.labelSuppPrice);
             this.panel1.Controls.Add(this.label5);
@@ -452,10 +457,10 @@
             this.panel1.Controls.Add(this.radioButtonSupM3);
             this.panel1.Controls.Add(this.label3);
             this.panel1.Controls.Add(this.pictureBox1);
-            this.panel1.Location = new System.Drawing.Point(198, 740);
+            this.panel1.Location = new System.Drawing.Point(173, 740);
             this.panel1.Margin = new System.Windows.Forms.Padding(4);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(902, 309);
+            this.panel1.Size = new System.Drawing.Size(927, 309);
             this.panel1.TabIndex = 5;
             // 
             // labelSuppDescription
@@ -580,7 +585,7 @@
             this.Font = new System.Drawing.Font("Microsoft Sans Serif", 11F);
             this.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.Name = "Store";
-            this.Text = "StoreAbid";
+            this.Text = "Store";
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxLogo)).EndInit();
             this.panelProductTracksuit.ResumeLayout(false);
             this.panelProductTracksuit.PerformLayout();

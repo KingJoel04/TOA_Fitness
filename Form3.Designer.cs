@@ -150,7 +150,8 @@
             // 
             // btnProfile
             // 
-            this.btnProfile.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.btnProfile.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnProfile.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.btnProfile.FlatAppearance.BorderSize = 0;
             this.btnProfile.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnProfile.ForeColor = System.Drawing.Color.White;
@@ -159,7 +160,7 @@
             this.btnProfile.IconFont = FontAwesome.Sharp.IconFont.Auto;
             this.btnProfile.IconSize = 28;
             this.btnProfile.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnProfile.Location = new System.Drawing.Point(0, 618);
+            this.btnProfile.Location = new System.Drawing.Point(0, 619);
             this.btnProfile.Name = "btnProfile";
             this.btnProfile.Size = new System.Drawing.Size(168, 50);
             this.btnProfile.TabIndex = 4;
@@ -167,9 +168,11 @@
             this.btnProfile.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnProfile.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnProfile.UseVisualStyleBackColor = true;
+            this.btnProfile.Click += new System.EventHandler(this.btnProfile_Click_1);
             // 
             // btnTrainer
             // 
+            this.btnTrainer.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnTrainer.Dock = System.Windows.Forms.DockStyle.Top;
             this.btnTrainer.FlatAppearance.BorderSize = 0;
             this.btnTrainer.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -191,6 +194,7 @@
             // 
             // btnMembership
             // 
+            this.btnMembership.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnMembership.Dock = System.Windows.Forms.DockStyle.Top;
             this.btnMembership.FlatAppearance.BorderSize = 0;
             this.btnMembership.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -212,6 +216,7 @@
             // 
             // btnStore
             // 
+            this.btnStore.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnStore.Dock = System.Windows.Forms.DockStyle.Top;
             this.btnStore.FlatAppearance.BorderSize = 0;
             this.btnStore.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -229,9 +234,11 @@
             this.btnStore.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnStore.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnStore.UseVisualStyleBackColor = true;
+            this.btnStore.Click += new System.EventHandler(this.btnStore_Click_1);
             // 
             // btnDashboard
             // 
+            this.btnDashboard.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnDashboard.Dock = System.Windows.Forms.DockStyle.Top;
             this.btnDashboard.FlatAppearance.BorderSize = 0;
             this.btnDashboard.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
