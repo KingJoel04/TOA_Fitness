@@ -62,7 +62,6 @@ namespace TOA_Fitness
                 string filePath = Path.Combine(
                     AppDomain.CurrentDomain.BaseDirectory,
                     "Users.csv");
-                MessageBox.Show(filePath);
 
                 // Append the new user's details to Users.csv without deleting existing records.
                 // The data is stored in the order: Email, Username, Password.
@@ -89,8 +88,7 @@ namespace TOA_Fitness
                                  txtUsername.Text + "," +
                                  txtPassword.Text);
                 }
-                MessageBox.Show("File saved. Size: " + new FileInfo(filePath).Length + " bytes");
-                // Show success message
+               
                 MessageBox.Show("Account created successfully!");
 
                 // Open Login form
