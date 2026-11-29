@@ -1,4 +1,5 @@
 ﻿using System;
+using System.IO;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -12,6 +13,7 @@ namespace TOA_Fitness
 {
     public partial class Payment : Form
     {
+        public string MembershipType { get; set; }
         public Payment()
         {
             InitializeComponent();
@@ -72,7 +74,52 @@ namespace TOA_Fitness
 
         private void button6_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Payment Successful! Thank you for your payment.");
+            try
+            {
+                string filePath = Path.Combine(
+                    AppDomain.CurrentDomain.BaseDirectory,
+                    "Users.csv");
+
+                string[] lines = File.ReadAllLines(filePath);
+
+                bool userFound = false;
+
+                for (int i = 0; i < lines.Length; i++)
+                {
+                    string[] parts = lines[i].Split(',');
+
+                    if (parts.Length >= 3 &&
+                        parts[1] == CurrentUser.Username)
+                    {
+                        lines[i] = parts[0] + "," +
+                                   parts[1] + "," +
+                                   parts[2] + "," +
+                                   MembershipType + "," +
+                                   "Active";
+
+                        userFound = true;
+                        break;
+                    }
+                }
+
+                if (userFound)
+                {
+                    File.WriteAllLines(filePath, lines);
+
+                    CurrentUser.Membership = MembershipType;
+                    CurrentUser.Status = "Active";
+
+                    MessageBox.Show("Payment Successful! Your membership is now active.");
+                }
+                else
+                {
+                    MessageBox.Show("User record not found.");
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
         }
 
         private void button11_Click(object sender, EventArgs e)

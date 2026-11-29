@@ -43,5 +43,30 @@ namespace TOA_Fitness
         {
 
         }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            Payment pay = new Payment();
+            pay.MembershipType = "Platinum";
+            pay.Show();
+            this.Hide();
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            Payment pay = new Payment();
+            pay.MembershipType = "Silver";
+            pay.Show();
+            this.Hide(); 
+           
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            Payment pay = new Payment();
+            pay.MembershipType = "Gold";
+            pay.Show();
+            this.Hide();
+        }
     }
 }

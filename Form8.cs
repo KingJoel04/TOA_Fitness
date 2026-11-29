@@ -63,6 +63,11 @@ namespace TOA_Fitness
 
         private void Form8_Load(object sender, EventArgs e)
         {
+            txtMembership.Text = CurrentUser.Membership;
+            txtStatus.Text = CurrentUser.Status;
+
+            txtMembership.ReadOnly = true;
+            txtStatus.ReadOnly = true;
             txtName.Text = CurrentUser.Username;
             txtUserName.Text = CurrentUser.Username;
             txtEmail.Text = CurrentUser.Email;

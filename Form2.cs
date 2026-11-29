@@ -67,6 +67,10 @@ namespace TOA_Fitness
 
                 {
                     string[] parts = lines[i].Split(',');
+                    if (parts[0] == "Email")
+                    {
+                        continue;
+                    }
 
                     if (parts.Length >= 3 &&
                         parts[1] == UsersName &&
@@ -76,6 +80,11 @@ namespace TOA_Fitness
 
                         loggedInEmail = parts[0];
                         loggedInUsername = parts[1];
+                        CurrentUser.Membership = parts.Length >= 4
+                        ? parts[3] : "No Membership";
+
+                        CurrentUser.Status = parts.Length >= 5
+                            ? parts[4] : "Inactive";
 
                         break;
                     }

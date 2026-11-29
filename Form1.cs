@@ -62,17 +62,34 @@ namespace TOA_Fitness
                 string filePath = Path.Combine(
                     AppDomain.CurrentDomain.BaseDirectory,
                     "Users.csv");
+                MessageBox.Show(filePath);
 
                 // Append the new user's details to Users.csv without deleting existing records.
                 // The data is stored in the order: Email, Username, Password.
                 // The using statement automatically closes the file after writing.
+                string existingData = "";
+
+                if (File.Exists(filePath))
+                {
+                    existingData = File.ReadAllText(filePath);
+                }
+
                 using (StreamWriter sw = new StreamWriter(filePath, true))
                 {
+                    if (existingData.Length == 0)
+                    {
+                        sw.WriteLine("Email,Username,Password");
+                    }
+                    else if (!existingData.EndsWith(Environment.NewLine))
+                    {
+                        sw.WriteLine();
+                    }
+
                     sw.WriteLine(txtEmail.Text + "," +
                                  txtUsername.Text + "," +
                                  txtPassword.Text);
                 }
-
+                MessageBox.Show("File saved. Size: " + new FileInfo(filePath).Length + " bytes");
                 // Show success message
                 MessageBox.Show("Account created successfully!");
 

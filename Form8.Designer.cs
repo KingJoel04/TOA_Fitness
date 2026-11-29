@@ -263,6 +263,7 @@
             // 
             this.txtMembership.Location = new System.Drawing.Point(896, 411);
             this.txtMembership.Name = "txtMembership";
+            this.txtMembership.ReadOnly = true;
             this.txtMembership.Size = new System.Drawing.Size(194, 22);
             this.txtMembership.TabIndex = 13;
             // 
@@ -270,6 +271,7 @@
             // 
             this.txtStatus.Location = new System.Drawing.Point(896, 460);
             this.txtStatus.Name = "txtStatus";
+            this.txtStatus.ReadOnly = true;
             this.txtStatus.Size = new System.Drawing.Size(194, 22);
             this.txtStatus.TabIndex = 14;
             // 
