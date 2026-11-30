@@ -40,7 +40,7 @@
             this.LblTitle.ForeColor = System.Drawing.Color.White;
             this.LblTitle.Location = new System.Drawing.Point(432, 67);
             this.LblTitle.Name = "LblTitle";
-            this.LblTitle.Size = new System.Drawing.Size(222, 50);
+            this.LblTitle.Size = new System.Drawing.Size(221, 49);
             this.LblTitle.TabIndex = 0;
             this.LblTitle.Text = "Your Cart";
             // 
@@ -64,8 +64,7 @@
             // 
             // Cart
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.BackgroundImage = global::TOA_Fitness.Properties.Resources.Moody_Blue_Gym_Equipment_Background;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.ClientSize = new System.Drawing.Size(1092, 669);

@@ -49,13 +49,13 @@
             this.button10 = new System.Windows.Forms.Button();
             this.button11 = new System.Windows.Forms.Button();
             this.panel2 = new System.Windows.Forms.Panel();
-            this.btnStore = new System.Windows.Forms.Button();
-            this.btnDashBoard = new System.Windows.Forms.Button();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.btnTrainer = new System.Windows.Forms.Button();
-            this.btnMembership = new System.Windows.Forms.Button();
-            this.panel1 = new System.Windows.Forms.Panel();
             this.buttonPersonalTraining = new System.Windows.Forms.Button();
+            this.btnMembership = new System.Windows.Forms.Button();
+            this.btnTrainer = new System.Windows.Forms.Button();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.btnDashBoard = new System.Windows.Forms.Button();
+            this.btnStore = new System.Windows.Forms.Button();
+            this.panel1 = new System.Windows.Forms.Panel();
             this.panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.panel1.SuspendLayout();
@@ -175,12 +175,12 @@
             this.textBox3.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)));
             this.textBox3.Cursor = System.Windows.Forms.Cursors.Hand;
             this.textBox3.Font = new System.Drawing.Font("Garamond", 22F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox3.Location = new System.Drawing.Point(562, 395);
+            this.textBox3.Location = new System.Drawing.Point(562, 382);
             this.textBox3.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.textBox3.MaxLength = 3;
             this.textBox3.Multiline = true;
             this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(118, 27);
+            this.textBox3.Size = new System.Drawing.Size(118, 42);
             this.textBox3.TabIndex = 52;
             this.textBox3.TextChanged += new System.EventHandler(this.textBox3_TextChanged);
             // 
@@ -317,18 +317,55 @@
             this.panel2.Size = new System.Drawing.Size(266, 700);
             this.panel2.TabIndex = 11;
             // 
-            // btnStore
+            // buttonPersonalTraining
             // 
-            this.btnStore.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("btnStore.BackgroundImage")));
-            this.btnStore.Font = new System.Drawing.Font("Calisto MT", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnStore.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.btnStore.Location = new System.Drawing.Point(0, 257);
-            this.btnStore.Name = "btnStore";
-            this.btnStore.Size = new System.Drawing.Size(266, 62);
-            this.btnStore.TabIndex = 2;
-            this.btnStore.Text = "🛒 Store";
-            this.btnStore.UseVisualStyleBackColor = true;
-            this.btnStore.Click += new System.EventHandler(this.btnStore_Click);
+            this.buttonPersonalTraining.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.buttonPersonalTraining.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("buttonPersonalTraining.BackgroundImage")));
+            this.buttonPersonalTraining.Font = new System.Drawing.Font("Calisto MT", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.buttonPersonalTraining.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.buttonPersonalTraining.Location = new System.Drawing.Point(4, 467);
+            this.buttonPersonalTraining.Name = "buttonPersonalTraining";
+            this.buttonPersonalTraining.Size = new System.Drawing.Size(262, 63);
+            this.buttonPersonalTraining.TabIndex = 56;
+            this.buttonPersonalTraining.Text = "👤 Profile";
+            this.buttonPersonalTraining.UseVisualStyleBackColor = false;
+            this.buttonPersonalTraining.Click += new System.EventHandler(this.buttonPersonalTraining_Click);
+            // 
+            // btnMembership
+            // 
+            this.btnMembership.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("btnMembership.BackgroundImage")));
+            this.btnMembership.Font = new System.Drawing.Font("Calisto MT", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnMembership.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.btnMembership.Location = new System.Drawing.Point(-3, 325);
+            this.btnMembership.Name = "btnMembership";
+            this.btnMembership.Size = new System.Drawing.Size(266, 62);
+            this.btnMembership.TabIndex = 4;
+            this.btnMembership.Text = "💳 Membership";
+            this.btnMembership.UseVisualStyleBackColor = true;
+            this.btnMembership.Click += new System.EventHandler(this.btnMembership_Click);
+            // 
+            // btnTrainer
+            // 
+            this.btnTrainer.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("btnTrainer.BackgroundImage")));
+            this.btnTrainer.Font = new System.Drawing.Font("Calisto MT", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnTrainer.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.btnTrainer.Location = new System.Drawing.Point(0, 393);
+            this.btnTrainer.Name = "btnTrainer";
+            this.btnTrainer.Size = new System.Drawing.Size(263, 68);
+            this.btnTrainer.TabIndex = 3;
+            this.btnTrainer.Text = "💪 Personal Trainer";
+            this.btnTrainer.UseVisualStyleBackColor = true;
+            this.btnTrainer.Click += new System.EventHandler(this.btnTrainer_Click);
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox1.BackgroundImage")));
+            this.pictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.pictureBox1.Location = new System.Drawing.Point(3, -3);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(125, 70);
+            this.pictureBox1.TabIndex = 0;
+            this.pictureBox1.TabStop = false;
             // 
             // btnDashBoard
             // 
@@ -344,41 +381,18 @@
             this.btnDashBoard.UseVisualStyleBackColor = false;
             this.btnDashBoard.Click += new System.EventHandler(this.btnDashBoard_Click);
             // 
-            // pictureBox1
+            // btnStore
             // 
-            this.pictureBox1.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox1.BackgroundImage")));
-            this.pictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.pictureBox1.Location = new System.Drawing.Point(3, -3);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(125, 70);
-            this.pictureBox1.TabIndex = 0;
-            this.pictureBox1.TabStop = false;
-            // 
-            // btnTrainer
-            // 
-            this.btnTrainer.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("btnTrainer.BackgroundImage")));
-            this.btnTrainer.Font = new System.Drawing.Font("Calisto MT", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnTrainer.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.btnTrainer.Location = new System.Drawing.Point(0, 393);
-            this.btnTrainer.Name = "btnTrainer";
-            this.btnTrainer.Size = new System.Drawing.Size(263, 68);
-            this.btnTrainer.TabIndex = 3;
-            this.btnTrainer.Text = "💪 Personal Trainer";
-            this.btnTrainer.UseVisualStyleBackColor = true;
-            this.btnTrainer.Click += new System.EventHandler(this.btnTrainer_Click);
-            // 
-            // btnMembership
-            // 
-            this.btnMembership.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("btnMembership.BackgroundImage")));
-            this.btnMembership.Font = new System.Drawing.Font("Calisto MT", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnMembership.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.btnMembership.Location = new System.Drawing.Point(-3, 325);
-            this.btnMembership.Name = "btnMembership";
-            this.btnMembership.Size = new System.Drawing.Size(266, 62);
-            this.btnMembership.TabIndex = 4;
-            this.btnMembership.Text = "💳 Membership";
-            this.btnMembership.UseVisualStyleBackColor = true;
-            this.btnMembership.Click += new System.EventHandler(this.btnMembership_Click);
+            this.btnStore.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("btnStore.BackgroundImage")));
+            this.btnStore.Font = new System.Drawing.Font("Calisto MT", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnStore.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.btnStore.Location = new System.Drawing.Point(0, 257);
+            this.btnStore.Name = "btnStore";
+            this.btnStore.Size = new System.Drawing.Size(266, 62);
+            this.btnStore.TabIndex = 2;
+            this.btnStore.Text = "🛒 Store";
+            this.btnStore.UseVisualStyleBackColor = true;
+            this.btnStore.Click += new System.EventHandler(this.btnStore_Click);
             // 
             // panel1
             // 
@@ -398,24 +412,9 @@
             this.panel1.Size = new System.Drawing.Size(262, 703);
             this.panel1.TabIndex = 55;
             // 
-            // buttonPersonalTraining
-            // 
-            this.buttonPersonalTraining.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
-            this.buttonPersonalTraining.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("buttonPersonalTraining.BackgroundImage")));
-            this.buttonPersonalTraining.Font = new System.Drawing.Font("Calisto MT", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.buttonPersonalTraining.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.buttonPersonalTraining.Location = new System.Drawing.Point(4, 467);
-            this.buttonPersonalTraining.Name = "buttonPersonalTraining";
-            this.buttonPersonalTraining.Size = new System.Drawing.Size(262, 63);
-            this.buttonPersonalTraining.TabIndex = 56;
-            this.buttonPersonalTraining.Text = "👤 Profile";
-            this.buttonPersonalTraining.UseVisualStyleBackColor = false;
-            this.buttonPersonalTraining.Click += new System.EventHandler(this.buttonPersonalTraining_Click);
-            // 
             // Payment
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.BackColor = System.Drawing.Color.LightGray;
             this.BackgroundImage = global::TOA_Fitness.Properties.Resources.Moody_Blue_Gym_Equipment_Background2;
             this.ClientSize = new System.Drawing.Size(1182, 703);

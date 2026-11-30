@@ -54,6 +54,7 @@
             this.ButtonCart = new System.Windows.Forms.Button();
             this.buttonDeshBoard = new System.Windows.Forms.Button();
             this.panelNevigationButtons = new System.Windows.Forms.Panel();
+            this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.buttonPersonalTraining = new System.Windows.Forms.Button();
             this.buttonPersonalTrainer = new System.Windows.Forms.Button();
             this.buttonMembership = new System.Windows.Forms.Button();
@@ -67,15 +68,14 @@
             this.radioButtonSupM3 = new System.Windows.Forms.RadioButton();
             this.label3 = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.panelProductTracksuit.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxTrackSuit)).BeginInit();
             this.panelProductWaterBottle.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxBottle)).BeginInit();
             this.panelNevigationButtons.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.SuspendLayout();
             // 
             // labelHeading
@@ -394,6 +394,16 @@
             this.panelNevigationButtons.Size = new System.Drawing.Size(240, 1045);
             this.panelNevigationButtons.TabIndex = 6;
             // 
+            // pictureBox2
+            // 
+            this.pictureBox2.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox2.BackgroundImage")));
+            this.pictureBox2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.pictureBox2.Location = new System.Drawing.Point(-3, 0);
+            this.pictureBox2.Name = "pictureBox2";
+            this.pictureBox2.Size = new System.Drawing.Size(125, 70);
+            this.pictureBox2.TabIndex = 4;
+            this.pictureBox2.TabStop = false;
+            // 
             // buttonPersonalTraining
             // 
             this.buttonPersonalTraining.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
@@ -438,7 +448,7 @@
             // 
             // panel1
             // 
-            this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.panel1.BackColor = System.Drawing.Color.Transparent;
             this.panel1.Controls.Add(this.labelSuppDescription);
             this.panel1.Controls.Add(this.labelSuppPrice);
             this.panel1.Controls.Add(this.label5);
@@ -448,10 +458,10 @@
             this.panel1.Controls.Add(this.radioButtonSupM3);
             this.panel1.Controls.Add(this.label3);
             this.panel1.Controls.Add(this.pictureBox1);
-            this.panel1.Location = new System.Drawing.Point(198, 740);
+            this.panel1.Location = new System.Drawing.Point(250, 740);
             this.panel1.Margin = new System.Windows.Forms.Padding(4);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(902, 309);
+            this.panel1.Size = new System.Drawing.Size(878, 309);
             this.panel1.TabIndex = 5;
             // 
             // labelSuppDescription
@@ -559,20 +569,9 @@
             this.pictureBox1.TabIndex = 3;
             this.pictureBox1.TabStop = false;
             // 
-            // pictureBox2
-            // 
-            this.pictureBox2.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox2.BackgroundImage")));
-            this.pictureBox2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.pictureBox2.Location = new System.Drawing.Point(-3, 0);
-            this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.Size = new System.Drawing.Size(125, 70);
-            this.pictureBox2.TabIndex = 4;
-            this.pictureBox2.TabStop = false;
-            // 
             // Store
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(10F, 22F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.AutoScroll = true;
             this.BackgroundImage = global::TOA_Fitness.Properties.Resources.Moody_Blue_Gym_Equipment_Background2;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
@@ -596,10 +595,10 @@
             this.panelProductWaterBottle.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxBottle)).EndInit();
             this.panelNevigationButtons.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             this.ResumeLayout(false);
 
         }

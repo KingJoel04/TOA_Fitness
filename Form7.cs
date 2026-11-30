@@ -11,13 +11,20 @@ using System.Windows.Forms;
 
 namespace TOA_Fitness
 {
+    // Payment page.
+    // The member fills in the card details and presses Confirm.
+    // Any details are accepted, but every box must be filled in.
+    // On success the user's membership is saved as "Active" in Users.csv.
     public partial class Payment : Form
     {
+        // The membership being paid for (set by the Membership page before this page opens)
         public string MembershipType { get; set; }
+
         public Payment()
         {
             InitializeComponent();
-          
+
+            // Open in the middle of the screen at normal size
             this.StartPosition = FormStartPosition.CenterScreen;
             this.WindowState = FormWindowState.Normal;
         }
@@ -55,7 +62,7 @@ namespace TOA_Fitness
 
         private void button7_Click(object sender, EventArgs e)
         {
-            
+
             Membership mem = new Membership();
             mem.Show();
             this.Hide();
@@ -75,8 +82,35 @@ namespace TOA_Fitness
             this.Hide();
         }
 
+        // Returns true if any text box on the form (including ones inside panels) is blank.
+        // Spaces only also counts as blank.
+        private bool HasEmptyField(Control parent)
+        {
+            foreach (Control c in parent.Controls)
+            {
+                if (c is TextBox && string.IsNullOrWhiteSpace(c.Text))
+                    return true;
+
+                // Also check inside panels and other containers
+                if (c.HasChildren && HasEmptyField(c))
+                    return true;
+            }
+            return false;
+        }
+
+        // Confirm button: checks the fields, then saves the membership as Active in Users.csv
         private void button6_Click(object sender, EventArgs e)
         {
+            // If any field is blank, show a message and stop (the payment is not confirmed)
+            if (HasEmptyField(this))
+            {
+                MessageBox.Show("Please fill in all the fields before confirming.",
+                                "Missing Details",
+                                MessageBoxButtons.OK,
+                                MessageBoxIcon.Warning);
+                return;
+            }
+
             try
             {
                 string filePath = Path.Combine(
@@ -87,6 +121,8 @@ namespace TOA_Fitness
 
                 bool userFound = false;
 
+                // Find the logged-in user's line and add the membership and "Active" status to it
+                // New line format: Email, Username, Password, Membership, Status
                 for (int i = 0; i < lines.Length; i++)
                 {
                     string[] parts = lines[i].Split(',');
@@ -107,6 +143,7 @@ namespace TOA_Fitness
 
                 if (userFound)
                 {
+                    // Save the updated lines and remember the membership while the app is running
                     File.WriteAllLines(filePath, lines);
 
                     CurrentUser.Membership = MembershipType;
@@ -121,13 +158,14 @@ namespace TOA_Fitness
             }
             catch (Exception ex)
             {
+                // Show the error message instead of crashing
                 MessageBox.Show(ex.Message);
             }
         }
 
         private void button11_Click(object sender, EventArgs e)
         {
-            
+
         }
 
         private void button10_Click(object sender, EventArgs e)
@@ -152,6 +190,9 @@ namespace TOA_Fitness
 
         }
 
+        // ---------- Sidebar ----------
+        // Each button opens its page and hides the Payment page.
+
         private void btnProfile_Click(object sender, EventArgs e)
         {
             Profile p = new Profile();
@@ -162,7 +203,7 @@ namespace TOA_Fitness
         private void btnDashBoard_Click(object sender, EventArgs e)
         {
             Dashboard DSB = new Dashboard();
-            DSB.Show(); 
+            DSB.Show();
             this.Hide();
         }
 
