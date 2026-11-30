@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.IO;
 using System.Windows.Forms;
+using System.Drawing;
 
 namespace TOA_Fitness
 {
@@ -25,6 +26,9 @@ namespace TOA_Fitness
         public Store()
         {
             InitializeComponent();
+           
+            this.StartPosition = FormStartPosition.CenterScreen;
+            this.WindowState = FormWindowState.Normal;
             this.Load += Store_Load;
 
             radioButtonSIzeTrackSuitM.Click += SizeRadioButton_Click;
@@ -362,6 +366,16 @@ namespace TOA_Fitness
         {
             new CartForm(this).Show();
             this.Hide();
+        }
+
+        private void labelHeading_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Store_Load_1(object sender, EventArgs e)
+        {
+
         }
     }
 }

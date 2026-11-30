@@ -21,6 +21,9 @@ namespace TOA_Fitness
         public Login()
         {
             InitializeComponent();
+            
+            this.StartPosition = FormStartPosition.CenterScreen;
+            this.WindowState = FormWindowState.Normal;
 
             this.ActiveControl = textBoxUsers;
 

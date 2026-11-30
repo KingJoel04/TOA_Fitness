@@ -74,9 +74,9 @@
             this.btnMembership.BackgroundImage = global::TOA_Fitness.Properties.Resources.Designer;
             this.btnMembership.Font = new System.Drawing.Font("Calisto MT", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnMembership.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.btnMembership.Location = new System.Drawing.Point(-3, 334);
+            this.btnMembership.Location = new System.Drawing.Point(-3, 332);
             this.btnMembership.Name = "btnMembership";
-            this.btnMembership.Size = new System.Drawing.Size(270, 71);
+            this.btnMembership.Size = new System.Drawing.Size(273, 70);
             this.btnMembership.TabIndex = 4;
             this.btnMembership.Text = "💳 Membership";
             this.btnMembership.UseVisualStyleBackColor = true;
@@ -87,9 +87,9 @@
             this.btnTrainer.BackgroundImage = global::TOA_Fitness.Properties.Resources.Designer;
             this.btnTrainer.Font = new System.Drawing.Font("Calisto MT", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnTrainer.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.btnTrainer.Location = new System.Drawing.Point(0, 411);
+            this.btnTrainer.Location = new System.Drawing.Point(0, 408);
             this.btnTrainer.Name = "btnTrainer";
-            this.btnTrainer.Size = new System.Drawing.Size(270, 71);
+            this.btnTrainer.Size = new System.Drawing.Size(270, 68);
             this.btnTrainer.TabIndex = 3;
             this.btnTrainer.Text = "💪 Personal Trainer";
             this.btnTrainer.UseVisualStyleBackColor = true;
@@ -109,11 +109,12 @@
             // 
             this.btnDashBoard.BackColor = System.Drawing.Color.Transparent;
             this.btnDashBoard.BackgroundImage = global::TOA_Fitness.Properties.Resources.Designer;
+            this.btnDashBoard.FlatAppearance.BorderSize = 0;
             this.btnDashBoard.Font = new System.Drawing.Font("Calisto MT", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnDashBoard.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.btnDashBoard.Location = new System.Drawing.Point(0, 180);
+            this.btnDashBoard.Location = new System.Drawing.Point(0, 197);
             this.btnDashBoard.Name = "btnDashBoard";
-            this.btnDashBoard.Size = new System.Drawing.Size(270, 71);
+            this.btnDashBoard.Size = new System.Drawing.Size(270, 63);
             this.btnDashBoard.TabIndex = 1;
             this.btnDashBoard.Text = "🏠 DashBoard";
             this.btnDashBoard.UseVisualStyleBackColor = false;
@@ -124,9 +125,9 @@
             this.btnStore.BackgroundImage = global::TOA_Fitness.Properties.Resources.Designer;
             this.btnStore.Font = new System.Drawing.Font("Calisto MT", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnStore.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.btnStore.Location = new System.Drawing.Point(0, 257);
+            this.btnStore.Location = new System.Drawing.Point(0, 266);
             this.btnStore.Name = "btnStore";
-            this.btnStore.Size = new System.Drawing.Size(270, 71);
+            this.btnStore.Size = new System.Drawing.Size(270, 62);
             this.btnStore.TabIndex = 2;
             this.btnStore.Text = "🛒 Store";
             this.btnStore.UseVisualStyleBackColor = true;

@@ -15,6 +15,9 @@ namespace TOA_Fitness
         public Membership()
         {
             InitializeComponent();
+           
+            this.StartPosition = FormStartPosition.CenterScreen;
+            this.WindowState = FormWindowState.Normal;
         }
 
         private void iconButton1_Click(object sender, EventArgs e)

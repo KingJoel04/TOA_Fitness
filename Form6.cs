@@ -15,6 +15,9 @@ namespace TOA_Fitness
         public Cart()
         {
             InitializeComponent();
+       
+            this.StartPosition = FormStartPosition.CenterScreen;
+            this.WindowState = FormWindowState.Normal;
         }
 
         private void btnReturn_Click(object sender, EventArgs e)
@@ -24,6 +27,11 @@ namespace TOA_Fitness
                 if (f is Store) { f.Show(); break; }
             }
             this.Close();
+        }
+
+        private void Cart_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }

@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.pictureBoxLogo = new System.Windows.Forms.PictureBox();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Store));
             this.labelHeading = new System.Windows.Forms.Label();
             this.panelProductTracksuit = new System.Windows.Forms.Panel();
             this.labelPriceTracsuit = new System.Windows.Forms.Label();
@@ -67,7 +67,7 @@
             this.radioButtonSupM3 = new System.Windows.Forms.RadioButton();
             this.label3 = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxLogo)).BeginInit();
+            this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.panelProductTracksuit.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxTrackSuit)).BeginInit();
             this.panelProductWaterBottle.SuspendLayout();
@@ -75,35 +75,26 @@
             this.panelNevigationButtons.SuspendLayout();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.SuspendLayout();
-            // 
-            // pictureBoxLogo
-            // 
-            this.pictureBoxLogo.Image = global::TOA_Fitness.Properties.Resources.TOA_Fitness_logo;
-            this.pictureBoxLogo.Location = new System.Drawing.Point(3, 0);
-            this.pictureBoxLogo.Margin = new System.Windows.Forms.Padding(4);
-            this.pictureBoxLogo.Name = "pictureBoxLogo";
-            this.pictureBoxLogo.Size = new System.Drawing.Size(163, 108);
-            this.pictureBoxLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.pictureBoxLogo.TabIndex = 0;
-            this.pictureBoxLogo.TabStop = false;
             // 
             // labelHeading
             // 
             this.labelHeading.BackColor = System.Drawing.Color.Transparent;
-            this.labelHeading.Font = new System.Drawing.Font("Garamond", 26F, System.Drawing.FontStyle.Bold);
+            this.labelHeading.Font = new System.Drawing.Font("Calisto MT", 25.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelHeading.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.labelHeading.Location = new System.Drawing.Point(462, 18);
             this.labelHeading.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelHeading.Name = "labelHeading";
             this.labelHeading.Size = new System.Drawing.Size(300, 90);
             this.labelHeading.TabIndex = 1;
-            this.labelHeading.Text = "🛒Store";
+            this.labelHeading.Text = "🛒 Store";
             this.labelHeading.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.labelHeading.Click += new System.EventHandler(this.labelHeading_Click);
             // 
             // panelProductTracksuit
             // 
-            this.panelProductTracksuit.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.panelProductTracksuit.BackColor = System.Drawing.Color.Transparent;
             this.panelProductTracksuit.Controls.Add(this.labelPriceTracsuit);
             this.panelProductTracksuit.Controls.Add(this.labelTracSuitDescripstin);
             this.panelProductTracksuit.Controls.Add(this.labelPrice);
@@ -114,10 +105,10 @@
             this.panelProductTracksuit.Controls.Add(this.radioButtonSIzeTrackSuitM);
             this.panelProductTracksuit.Controls.Add(this.label1);
             this.panelProductTracksuit.Controls.Add(this.pictureBoxTrackSuit);
-            this.panelProductTracksuit.Location = new System.Drawing.Point(208, 112);
+            this.panelProductTracksuit.Location = new System.Drawing.Point(250, 112);
             this.panelProductTracksuit.Margin = new System.Windows.Forms.Padding(4);
             this.panelProductTracksuit.Name = "panelProductTracksuit";
-            this.panelProductTracksuit.Size = new System.Drawing.Size(920, 294);
+            this.panelProductTracksuit.Size = new System.Drawing.Size(878, 294);
             this.panelProductTracksuit.TabIndex = 2;
             // 
             // labelPriceTracsuit
@@ -142,11 +133,11 @@
             // labelPrice
             // 
             this.labelPrice.AutoSize = true;
-            this.labelPrice.Font = new System.Drawing.Font("Microsoft Sans Serif", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelPrice.Font = new System.Drawing.Font("Calisto MT", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelPrice.ForeColor = System.Drawing.SystemColors.Control;
             this.labelPrice.Location = new System.Drawing.Point(18, 186);
             this.labelPrice.Name = "labelPrice";
-            this.labelPrice.Size = new System.Drawing.Size(64, 24);
+            this.labelPrice.Size = new System.Drawing.Size(58, 21);
             this.labelPrice.TabIndex = 9;
             this.labelPrice.Text = "Price:";
             // 
@@ -165,7 +156,7 @@
             // buttonTracsuitBuyNow
             // 
             this.buttonTracsuitBuyNow.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
-            this.buttonTracsuitBuyNow.Font = new System.Drawing.Font("Microsoft Sans Serif", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.buttonTracsuitBuyNow.Font = new System.Drawing.Font("Calisto MT", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.buttonTracsuitBuyNow.ForeColor = System.Drawing.SystemColors.Control;
             this.buttonTracsuitBuyNow.Location = new System.Drawing.Point(14, 227);
             this.buttonTracsuitBuyNow.Name = "buttonTracsuitBuyNow";
@@ -178,7 +169,7 @@
             // radioButtonTrackSuitXL
             // 
             this.radioButtonTrackSuitXL.AutoSize = true;
-            this.radioButtonTrackSuitXL.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.radioButtonTrackSuitXL.BackColor = System.Drawing.Color.Transparent;
             this.radioButtonTrackSuitXL.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.radioButtonTrackSuitXL.Location = new System.Drawing.Point(811, 232);
             this.radioButtonTrackSuitXL.Name = "radioButtonTrackSuitXL";
@@ -191,7 +182,7 @@
             // radioButtonTrackSuitL
             // 
             this.radioButtonTrackSuitL.AutoSize = true;
-            this.radioButtonTrackSuitL.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.radioButtonTrackSuitL.BackColor = System.Drawing.Color.Transparent;
             this.radioButtonTrackSuitL.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.radioButtonTrackSuitL.Location = new System.Drawing.Point(751, 232);
             this.radioButtonTrackSuitL.Name = "radioButtonTrackSuitL";
@@ -204,7 +195,7 @@
             // radioButtonSIzeTrackSuitM
             // 
             this.radioButtonSIzeTrackSuitM.AutoSize = true;
-            this.radioButtonSIzeTrackSuitM.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.radioButtonSIzeTrackSuitM.BackColor = System.Drawing.Color.Transparent;
             this.radioButtonSIzeTrackSuitM.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.radioButtonSIzeTrackSuitM.Location = new System.Drawing.Point(666, 232);
             this.radioButtonSIzeTrackSuitM.Name = "radioButtonSIzeTrackSuitM";
@@ -216,8 +207,8 @@
             // 
             // label1
             // 
-            this.label1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.BackColor = System.Drawing.Color.Transparent;
+            this.label1.Font = new System.Drawing.Font("Calisto MT", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.SystemColors.Control;
             this.label1.Location = new System.Drawing.Point(577, 227);
             this.label1.Name = "label1";
@@ -228,7 +219,7 @@
             // 
             // pictureBoxTrackSuit
             // 
-            this.pictureBoxTrackSuit.Image = global::TOA_Fitness.Properties.Resources.TrackSuite_Sat;
+            this.pictureBoxTrackSuit.Image = ((System.Drawing.Image)(resources.GetObject("pictureBoxTrackSuit.Image")));
             this.pictureBoxTrackSuit.Location = new System.Drawing.Point(609, 15);
             this.pictureBoxTrackSuit.Name = "pictureBoxTrackSuit";
             this.pictureBoxTrackSuit.Size = new System.Drawing.Size(239, 209);
@@ -239,7 +230,7 @@
             // panelProductWaterBottle
             // 
             this.panelProductWaterBottle.AutoScroll = true;
-            this.panelProductWaterBottle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.panelProductWaterBottle.BackColor = System.Drawing.Color.Transparent;
             this.panelProductWaterBottle.Controls.Add(this.labelBottlePrice);
             this.panelProductWaterBottle.Controls.Add(this.labelBottleDescription);
             this.panelProductWaterBottle.Controls.Add(this.label4);
@@ -249,10 +240,10 @@
             this.panelProductWaterBottle.Controls.Add(this.radioButtonBottleM2);
             this.panelProductWaterBottle.Controls.Add(this.label2);
             this.panelProductWaterBottle.Controls.Add(this.pictureBoxBottle);
-            this.panelProductWaterBottle.Location = new System.Drawing.Point(212, 435);
+            this.panelProductWaterBottle.Location = new System.Drawing.Point(250, 435);
             this.panelProductWaterBottle.Margin = new System.Windows.Forms.Padding(4);
             this.panelProductWaterBottle.Name = "panelProductWaterBottle";
-            this.panelProductWaterBottle.Size = new System.Drawing.Size(902, 284);
+            this.panelProductWaterBottle.Size = new System.Drawing.Size(878, 284);
             this.panelProductWaterBottle.TabIndex = 3;
             // 
             // labelBottlePrice
@@ -302,7 +293,7 @@
             // buttonBottleBuyNow
             // 
             this.buttonBottleBuyNow.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
-            this.buttonBottleBuyNow.Font = new System.Drawing.Font("Microsoft Sans Serif", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.buttonBottleBuyNow.Font = new System.Drawing.Font("Calisto MT", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.buttonBottleBuyNow.ForeColor = System.Drawing.SystemColors.Control;
             this.buttonBottleBuyNow.Location = new System.Drawing.Point(14, 227);
             this.buttonBottleBuyNow.Name = "buttonBottleBuyNow";
@@ -315,7 +306,7 @@
             // radioButtonL2Bottle
             // 
             this.radioButtonL2Bottle.AutoSize = true;
-            this.radioButtonL2Bottle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.radioButtonL2Bottle.BackColor = System.Drawing.Color.Transparent;
             this.radioButtonL2Bottle.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.radioButtonL2Bottle.Location = new System.Drawing.Point(781, 232);
             this.radioButtonL2Bottle.Name = "radioButtonL2Bottle";
@@ -328,7 +319,7 @@
             // radioButtonBottleM2
             // 
             this.radioButtonBottleM2.AutoSize = true;
-            this.radioButtonBottleM2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.radioButtonBottleM2.BackColor = System.Drawing.Color.Transparent;
             this.radioButtonBottleM2.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.radioButtonBottleM2.Location = new System.Drawing.Point(696, 232);
             this.radioButtonBottleM2.Name = "radioButtonBottleM2";
@@ -340,8 +331,8 @@
             // 
             // label2
             // 
-            this.label2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
-            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.BackColor = System.Drawing.Color.Transparent;
+            this.label2.Font = new System.Drawing.Font("Calisto MT", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.SystemColors.Control;
             this.label2.Location = new System.Drawing.Point(614, 227);
             this.label2.Name = "label2";
@@ -352,8 +343,8 @@
             // 
             // pictureBoxBottle
             // 
-            this.pictureBoxBottle.Image = global::TOA_Fitness.Properties.Resources.WaterBottle;
-            this.pictureBoxBottle.Location = new System.Drawing.Point(591, 6);
+            this.pictureBoxBottle.Image = ((System.Drawing.Image)(resources.GetObject("pictureBoxBottle.Image")));
+            this.pictureBoxBottle.Location = new System.Drawing.Point(609, 6);
             this.pictureBoxBottle.Name = "pictureBoxBottle";
             this.pictureBoxBottle.Size = new System.Drawing.Size(239, 209);
             this.pictureBoxBottle.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -363,8 +354,9 @@
             // ButtonCart
             // 
             this.ButtonCart.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.ButtonCart.Font = new System.Drawing.Font("Calisto MT", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.ButtonCart.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.ButtonCart.Location = new System.Drawing.Point(973, 13);
+            this.ButtonCart.Location = new System.Drawing.Point(991, 21);
             this.ButtonCart.Margin = new System.Windows.Forms.Padding(4);
             this.ButtonCart.Name = "ButtonCart";
             this.ButtonCart.Size = new System.Drawing.Size(123, 53);
@@ -376,36 +368,41 @@
             // buttonDeshBoard
             // 
             this.buttonDeshBoard.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
-            this.buttonDeshBoard.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
+            this.buttonDeshBoard.BackgroundImage = global::TOA_Fitness.Properties.Resources.Designer;
+            this.buttonDeshBoard.Font = new System.Drawing.Font("Calisto MT", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.buttonDeshBoard.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.buttonDeshBoard.Location = new System.Drawing.Point(3, 18);
+            this.buttonDeshBoard.Location = new System.Drawing.Point(-3, 191);
             this.buttonDeshBoard.Name = "buttonDeshBoard";
-            this.buttonDeshBoard.Size = new System.Drawing.Size(163, 51);
+            this.buttonDeshBoard.Size = new System.Drawing.Size(240, 58);
             this.buttonDeshBoard.TabIndex = 0;
-            this.buttonDeshBoard.Text = "DeshBoard";
+            this.buttonDeshBoard.Text = "🏠 DashBoard";
             this.buttonDeshBoard.UseVisualStyleBackColor = false;
             this.buttonDeshBoard.Click += new System.EventHandler(this.buttonDeshBoard_Click);
             // 
             // panelNevigationButtons
             // 
-            this.panelNevigationButtons.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.panelNevigationButtons.BackColor = System.Drawing.Color.Transparent;
+            this.panelNevigationButtons.BackgroundImage = global::TOA_Fitness.Properties.Resources.Designer;
+            this.panelNevigationButtons.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.panelNevigationButtons.Controls.Add(this.pictureBox2);
             this.panelNevigationButtons.Controls.Add(this.buttonPersonalTraining);
             this.panelNevigationButtons.Controls.Add(this.buttonPersonalTrainer);
             this.panelNevigationButtons.Controls.Add(this.buttonMembership);
             this.panelNevigationButtons.Controls.Add(this.buttonDeshBoard);
-            this.panelNevigationButtons.Location = new System.Drawing.Point(3, 104);
+            this.panelNevigationButtons.Location = new System.Drawing.Point(3, 4);
             this.panelNevigationButtons.Name = "panelNevigationButtons";
-            this.panelNevigationButtons.Size = new System.Drawing.Size(163, 945);
+            this.panelNevigationButtons.Size = new System.Drawing.Size(240, 1045);
             this.panelNevigationButtons.TabIndex = 6;
             // 
             // buttonPersonalTraining
             // 
             this.buttonPersonalTraining.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
-            this.buttonPersonalTraining.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
+            this.buttonPersonalTraining.BackgroundImage = global::TOA_Fitness.Properties.Resources.Designer;
+            this.buttonPersonalTraining.Font = new System.Drawing.Font("Calisto MT", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.buttonPersonalTraining.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.buttonPersonalTraining.Location = new System.Drawing.Point(3, 85);
+            this.buttonPersonalTraining.Location = new System.Drawing.Point(-3, 255);
             this.buttonPersonalTraining.Name = "buttonPersonalTraining";
-            this.buttonPersonalTraining.Size = new System.Drawing.Size(160, 54);
+            this.buttonPersonalTraining.Size = new System.Drawing.Size(243, 63);
             this.buttonPersonalTraining.TabIndex = 3;
             this.buttonPersonalTraining.Text = "Profile";
             this.buttonPersonalTraining.UseVisualStyleBackColor = false;
@@ -413,12 +410,13 @@
             // 
             // buttonPersonalTrainer
             // 
-            this.buttonPersonalTrainer.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
-            this.buttonPersonalTrainer.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
+            this.buttonPersonalTrainer.BackColor = System.Drawing.Color.Transparent;
+            this.buttonPersonalTrainer.BackgroundImage = global::TOA_Fitness.Properties.Resources.Designer;
+            this.buttonPersonalTrainer.Font = new System.Drawing.Font("Calisto MT", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.buttonPersonalTrainer.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.buttonPersonalTrainer.Location = new System.Drawing.Point(0, 227);
+            this.buttonPersonalTrainer.Location = new System.Drawing.Point(-3, 391);
             this.buttonPersonalTrainer.Name = "buttonPersonalTrainer";
-            this.buttonPersonalTrainer.Size = new System.Drawing.Size(160, 54);
+            this.buttonPersonalTrainer.Size = new System.Drawing.Size(240, 59);
             this.buttonPersonalTrainer.TabIndex = 2;
             this.buttonPersonalTrainer.Text = "Personal Trainer";
             this.buttonPersonalTrainer.UseVisualStyleBackColor = false;
@@ -427,11 +425,12 @@
             // buttonMembership
             // 
             this.buttonMembership.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
-            this.buttonMembership.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold);
+            this.buttonMembership.BackgroundImage = global::TOA_Fitness.Properties.Resources.Designer;
+            this.buttonMembership.Font = new System.Drawing.Font("Calisto MT", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.buttonMembership.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.buttonMembership.Location = new System.Drawing.Point(0, 158);
+            this.buttonMembership.Location = new System.Drawing.Point(-3, 324);
             this.buttonMembership.Name = "buttonMembership";
-            this.buttonMembership.Size = new System.Drawing.Size(160, 54);
+            this.buttonMembership.Size = new System.Drawing.Size(240, 61);
             this.buttonMembership.TabIndex = 1;
             this.buttonMembership.Text = "Membership";
             this.buttonMembership.UseVisualStyleBackColor = false;
@@ -552,7 +551,7 @@
             // 
             // pictureBox1
             // 
-            this.pictureBox1.Image = global::TOA_Fitness.Properties.Resources.Protein_Supliment;
+            this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
             this.pictureBox1.Location = new System.Drawing.Point(591, 3);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(239, 242);
@@ -560,26 +559,36 @@
             this.pictureBox1.TabIndex = 3;
             this.pictureBox1.TabStop = false;
             // 
+            // pictureBox2
+            // 
+            this.pictureBox2.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox2.BackgroundImage")));
+            this.pictureBox2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.pictureBox2.Location = new System.Drawing.Point(-3, 0);
+            this.pictureBox2.Name = "pictureBox2";
+            this.pictureBox2.Size = new System.Drawing.Size(125, 70);
+            this.pictureBox2.TabIndex = 4;
+            this.pictureBox2.TabStop = false;
+            // 
             // Store
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(10F, 22F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoScroll = true;
-            this.BackgroundImage = global::TOA_Fitness.Properties.Resources.download__13_;
-            this.ClientSize = new System.Drawing.Size(1182, 703);
+            this.BackgroundImage = global::TOA_Fitness.Properties.Resources.Moody_Blue_Gym_Equipment_Background2;
+            this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.ClientSize = new System.Drawing.Size(1203, 703);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.panelNevigationButtons);
             this.Controls.Add(this.ButtonCart);
             this.Controls.Add(this.panelProductWaterBottle);
             this.Controls.Add(this.panelProductTracksuit);
             this.Controls.Add(this.labelHeading);
-            this.Controls.Add(this.pictureBoxLogo);
             this.Font = new System.Drawing.Font("Microsoft Sans Serif", 11F);
             this.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.Name = "Store";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "StoreAbid";
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxLogo)).EndInit();
+            this.Load += new System.EventHandler(this.Store_Load_1);
             this.panelProductTracksuit.ResumeLayout(false);
             this.panelProductTracksuit.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxTrackSuit)).EndInit();
@@ -590,13 +599,12 @@
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             this.ResumeLayout(false);
 
         }
 
         #endregion
-
-        private System.Windows.Forms.PictureBox pictureBoxLogo;
         private System.Windows.Forms.Label labelHeading;
         private System.Windows.Forms.Panel panelProductTracksuit;
         private System.Windows.Forms.Panel panelProductWaterBottle;
@@ -635,5 +643,6 @@
         private System.Windows.Forms.Label labelSuppDescription;
         private System.Windows.Forms.Label labelSuppPrice;
         private System.Windows.Forms.Button buttonPersonalTraining;
+        private System.Windows.Forms.PictureBox pictureBox2;
     }
 }

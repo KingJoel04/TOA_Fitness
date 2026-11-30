@@ -20,6 +20,9 @@ namespace TOA_Fitness
             txtCPassword.UseSystemPasswordChar = true;
             iconButton1.IconSize = 16;
             iconButton2.IconSize = 16;
+            this.StartPosition = FormStartPosition.CenterScreen;
+            this.WindowState = FormWindowState.Normal;
+
         }
 
         private void Registration_Load(object sender, EventArgs e)
@@ -127,6 +130,11 @@ namespace TOA_Fitness
                 txtCPassword.UseSystemPasswordChar = true;
                 iconButton2.IconChar = FontAwesome.Sharp.IconChar.Eye;
             }
+        }
+
+        private void Registration_Load_1(object sender, EventArgs e)
+        {
+
         }
     }
     

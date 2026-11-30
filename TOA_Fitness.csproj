@@ -182,6 +182,7 @@
     <None Include="Resources\Slate Blue Academic Waves.png" />
     <None Include="Resources\TOA Fitness Profile Dashboard.png" />
     <None Include="Resources\download %2816%291.jpg" />
+    <None Include="Resources\Moody Blue Gym Equipment Background2.png" />
     <Content Include="Users.csv">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>

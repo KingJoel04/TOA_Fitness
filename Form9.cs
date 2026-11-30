@@ -31,6 +31,9 @@ namespace TOA_Fitness
         public PersonalTriner()
         {
             InitializeComponent();
+           
+            this.StartPosition = FormStartPosition.CenterScreen;
+            this.WindowState = FormWindowState.Normal;
             this.Load += PersonalTriner_Load;
             txtSearch.TextChanged += txtSearch_TextChanged;
             cboSpecialty.SelectedIndexChanged += cboSpecialty_SelectedIndexChanged;
@@ -191,6 +194,11 @@ namespace TOA_Fitness
         }
 
         private void flpTrainers_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void LblPersonalTrainer_Click(object sender, EventArgs e)
         {
 
         }

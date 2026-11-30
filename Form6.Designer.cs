@@ -38,16 +38,15 @@
             this.LblTitle.BackColor = System.Drawing.Color.Transparent;
             this.LblTitle.Font = new System.Drawing.Font("Calisto MT", 25.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LblTitle.ForeColor = System.Drawing.Color.White;
-            this.LblTitle.Location = new System.Drawing.Point(417, 71);
+            this.LblTitle.Location = new System.Drawing.Point(432, 67);
             this.LblTitle.Name = "LblTitle";
-            this.LblTitle.Size = new System.Drawing.Size(221, 49);
+            this.LblTitle.Size = new System.Drawing.Size(222, 50);
             this.LblTitle.TabIndex = 0;
             this.LblTitle.Text = "Your Cart";
             // 
             // btnReturn
             // 
             this.btnReturn.BackColor = System.Drawing.Color.Transparent;
-            this.btnReturn.BackgroundImage = global::TOA_Fitness.Properties.Resources.download__13_;
             this.btnReturn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnReturn.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnReturn.ForeColor = System.Drawing.Color.White;
@@ -67,12 +66,14 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackgroundImage = global::TOA_Fitness.Properties.Resources.download__13_;
+            this.BackgroundImage = global::TOA_Fitness.Properties.Resources.Moody_Blue_Gym_Equipment_Background;
+            this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.ClientSize = new System.Drawing.Size(1092, 669);
             this.Controls.Add(this.btnReturn);
             this.Controls.Add(this.LblTitle);
             this.Name = "Cart";
             this.Text = "Cart";
+            this.Load += new System.EventHandler(this.Cart_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 

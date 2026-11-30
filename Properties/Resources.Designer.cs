@@ -233,6 +233,16 @@ namespace TOA_Fitness.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Moody_Blue_Gym_Equipment_Background2 {
+            get {
+                object obj = ResourceManager.GetObject("Moody Blue Gym Equipment Background2", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Photo_Icon {
             get {
                 object obj = ResourceManager.GetObject("Photo_Icon", resourceCulture);

@@ -18,6 +18,9 @@ namespace TOA_Fitness
         public Profile()
         {
             InitializeComponent();
+           
+            this.StartPosition = FormStartPosition.CenterScreen;
+            this.WindowState = FormWindowState.Normal;
 
         }
         public Profile(string username)

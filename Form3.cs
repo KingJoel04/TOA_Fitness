@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Windows.Forms;
+using System.Drawing;
 
 namespace TOA_Fitness
 {
@@ -8,6 +9,9 @@ namespace TOA_Fitness
         public Dashboard()
         {
             InitializeComponent();
+            
+            this.StartPosition = FormStartPosition.CenterScreen;
+            this.WindowState = FormWindowState.Normal;
         }
 
         private void Dashboard_Load(object sender, EventArgs e)
@@ -60,6 +64,20 @@ namespace TOA_Fitness
         {
             Profile p = new Profile();
             p.Show();
+            this.Hide();
+        }
+
+        private void iconButton1_Click(object sender, EventArgs e)
+        {
+            PersonalTriner trainer = new PersonalTriner();
+            trainer.Show();
+            this.Hide();
+        }
+
+        private void btnStore_Click_1(object sender, EventArgs e)
+        {
+            Store s = new Store();
+            s.Show();
             this.Hide();
         }
     }
