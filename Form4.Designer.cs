@@ -58,7 +58,7 @@
             this.label1.BackColor = System.Drawing.Color.Transparent;
             this.label1.Font = new System.Drawing.Font("Calisto MT", 48F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.label1.Location = new System.Drawing.Point(248, 21);
+            this.label1.Location = new System.Drawing.Point(343, 21);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(479, 90);
             this.label1.TabIndex = 0;
@@ -84,7 +84,7 @@
             this.label3.BackColor = System.Drawing.Color.Transparent;
             this.label3.Font = new System.Drawing.Font("Garamond", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label3.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.label3.Location = new System.Drawing.Point(3, 101);
+            this.label3.Location = new System.Drawing.Point(21, 106);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(210, 145);
             this.label3.TabIndex = 5;
@@ -115,7 +115,7 @@
             this.iconButton1.IconChar = FontAwesome.Sharp.IconChar.ReplyAll;
             this.iconButton1.IconColor = System.Drawing.Color.Black;
             this.iconButton1.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            this.iconButton1.Location = new System.Drawing.Point(908, 1);
+            this.iconButton1.Location = new System.Drawing.Point(1116, 0);
             this.iconButton1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.iconButton1.Name = "iconButton1";
             this.iconButton1.Size = new System.Drawing.Size(66, 51);
@@ -156,7 +156,7 @@
             this.button3.BackColor = System.Drawing.SystemColors.MenuHighlight;
             this.button3.Cursor = System.Windows.Forms.Cursors.Hand;
             this.button3.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button3.Location = new System.Drawing.Point(48, 249);
+            this.button3.Location = new System.Drawing.Point(64, 252);
             this.button3.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.button3.Name = "button3";
             this.button3.Size = new System.Drawing.Size(140, 53);
@@ -183,7 +183,7 @@
             this.panel1.Controls.Add(this.label5);
             this.panel1.Controls.Add(this.button1);
             this.panel1.Controls.Add(this.label2);
-            this.panel1.Location = new System.Drawing.Point(12, 261);
+            this.panel1.Location = new System.Drawing.Point(107, 265);
             this.panel1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(263, 307);
@@ -206,7 +206,7 @@
             this.panel2.Controls.Add(this.label7);
             this.panel2.Controls.Add(this.label4);
             this.panel2.Controls.Add(this.button2);
-            this.panel2.Location = new System.Drawing.Point(338, 149);
+            this.panel2.Location = new System.Drawing.Point(441, 153);
             this.panel2.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(314, 419);
@@ -217,7 +217,7 @@
             this.label7.AutoSize = true;
             this.label7.BackColor = System.Drawing.Color.Transparent;
             this.label7.Font = new System.Drawing.Font("Garamond", 28.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.Location = new System.Drawing.Point(42, 0);
+            this.label7.Location = new System.Drawing.Point(51, 2);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(231, 106);
             this.label7.TabIndex = 21;
@@ -230,7 +230,7 @@
             this.panel3.Controls.Add(this.label6);
             this.panel3.Controls.Add(this.label3);
             this.panel3.Controls.Add(this.button3);
-            this.panel3.Location = new System.Drawing.Point(700, 261);
+            this.panel3.Location = new System.Drawing.Point(826, 265);
             this.panel3.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.panel3.Name = "panel3";
             this.panel3.Size = new System.Drawing.Size(263, 307);
@@ -253,7 +253,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = global::TOA_Fitness.Properties.Resources.download__13_;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.ClientSize = new System.Drawing.Size(975, 610);
+            this.ClientSize = new System.Drawing.Size(1182, 703);
             this.Controls.Add(this.panel3);
             this.Controls.Add(this.panel2);
             this.Controls.Add(this.panel1);
@@ -261,6 +261,7 @@
             this.Controls.Add(this.iconButton1);
             this.Controls.Add(this.label1);
             this.Name = "Membership";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "VarishMembership";
             this.Load += new System.EventHandler(this.Membership_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();

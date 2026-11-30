@@ -189,5 +189,10 @@ namespace TOA_Fitness
             profile.Show();
             this.Hide();
         }
+
+        private void flpTrainers_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }

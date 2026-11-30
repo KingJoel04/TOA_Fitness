@@ -56,7 +56,7 @@
             this.pnlSideBar.Dock = System.Windows.Forms.DockStyle.Left;
             this.pnlSideBar.Location = new System.Drawing.Point(0, 0);
             this.pnlSideBar.Name = "pnlSideBar";
-            this.pnlSideBar.Size = new System.Drawing.Size(168, 669);
+            this.pnlSideBar.Size = new System.Drawing.Size(168, 703);
             this.pnlSideBar.TabIndex = 0;
             // 
             // btnProfile
@@ -70,7 +70,7 @@
             this.btnProfile.IconFont = FontAwesome.Sharp.IconFont.Auto;
             this.btnProfile.IconSize = 28;
             this.btnProfile.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnProfile.Location = new System.Drawing.Point(0, 619);
+            this.btnProfile.Location = new System.Drawing.Point(0, 653);
             this.btnProfile.Name = "btnProfile";
             this.btnProfile.Size = new System.Drawing.Size(168, 50);
             this.btnProfile.TabIndex = 5;
@@ -173,7 +173,7 @@
             this.pnlContent.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnlContent.Location = new System.Drawing.Point(168, 0);
             this.pnlContent.Name = "pnlContent";
-            this.pnlContent.Size = new System.Drawing.Size(924, 669);
+            this.pnlContent.Size = new System.Drawing.Size(1014, 703);
             this.pnlContent.TabIndex = 2;
             // 
             // flpTrainers
@@ -184,8 +184,9 @@
             this.flpTrainers.Location = new System.Drawing.Point(0, 140);
             this.flpTrainers.Name = "flpTrainers";
             this.flpTrainers.Padding = new System.Windows.Forms.Padding(10);
-            this.flpTrainers.Size = new System.Drawing.Size(924, 529);
+            this.flpTrainers.Size = new System.Drawing.Size(1014, 563);
             this.flpTrainers.TabIndex = 4;
+            this.flpTrainers.Paint += new System.Windows.Forms.PaintEventHandler(this.flpTrainers_Paint);
             // 
             // pnlFilter
             // 
@@ -195,7 +196,7 @@
             this.pnlFilter.Dock = System.Windows.Forms.DockStyle.Top;
             this.pnlFilter.Location = new System.Drawing.Point(0, 80);
             this.pnlFilter.Name = "pnlFilter";
-            this.pnlFilter.Size = new System.Drawing.Size(924, 60);
+            this.pnlFilter.Size = new System.Drawing.Size(1014, 60);
             this.pnlFilter.TabIndex = 3;
             // 
             // cboSpecialty
@@ -227,7 +228,7 @@
             this.LblPersonalTrainer.ForeColor = System.Drawing.Color.White;
             this.LblPersonalTrainer.Location = new System.Drawing.Point(0, 0);
             this.LblPersonalTrainer.Name = "LblPersonalTrainer";
-            this.LblPersonalTrainer.Size = new System.Drawing.Size(924, 80);
+            this.LblPersonalTrainer.Size = new System.Drawing.Size(1014, 80);
             this.LblPersonalTrainer.TabIndex = 2;
             this.LblPersonalTrainer.Text = "Personal Trainer";
             this.LblPersonalTrainer.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -237,11 +238,12 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = global::TOA_Fitness.Properties.Resources.download__13_;
-            this.ClientSize = new System.Drawing.Size(1092, 669);
+            this.ClientSize = new System.Drawing.Size(1182, 703);
             this.Controls.Add(this.pnlContent);
             this.Controls.Add(this.pnlSideBar);
             this.ForeColor = System.Drawing.SystemColors.Control;
             this.Name = "PersonalTriner";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Personal Trainer";
             this.Load += new System.EventHandler(this.PersonalTriner_Load);
             this.pnlSideBar.ResumeLayout(false);

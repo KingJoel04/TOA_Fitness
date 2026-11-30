@@ -54,9 +54,9 @@
             this.LblTitle.BackColor = System.Drawing.Color.Transparent;
             this.LblTitle.Font = new System.Drawing.Font("Calisto MT", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LblTitle.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.LblTitle.Location = new System.Drawing.Point(590, 33);
+            this.LblTitle.Location = new System.Drawing.Point(624, 33);
             this.LblTitle.Name = "LblTitle";
-            this.LblTitle.Size = new System.Drawing.Size(225, 67);
+            this.LblTitle.Size = new System.Drawing.Size(362, 69);
             this.LblTitle.TabIndex = 1;
             this.LblTitle.Text = "Fitness";
             this.LblTitle.Click += new System.EventHandler(this.label1_Click);
@@ -65,7 +65,7 @@
             // 
             this.pictureBox1.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(281, 150);
+            this.pictureBox1.Location = new System.Drawing.Point(326, 150);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(232, 364);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -76,7 +76,7 @@
             // 
             this.pictureBox2.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.pictureBox2.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox2.Image")));
-            this.pictureBox2.Location = new System.Drawing.Point(512, 150);
+            this.pictureBox2.Location = new System.Drawing.Point(557, 150);
             this.pictureBox2.Name = "pictureBox2";
             this.pictureBox2.Size = new System.Drawing.Size(232, 364);
             this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -87,7 +87,7 @@
             // 
             this.pictureBox3.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.pictureBox3.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox3.Image")));
-            this.pictureBox3.Location = new System.Drawing.Point(743, 150);
+            this.pictureBox3.Location = new System.Drawing.Point(788, 150);
             this.pictureBox3.Name = "pictureBox3";
             this.pictureBox3.Size = new System.Drawing.Size(232, 364);
             this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -102,7 +102,7 @@
             this.label2.BackColor = System.Drawing.Color.Transparent;
             this.label2.Font = new System.Drawing.Font("Garamond", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.Color.White;
-            this.label2.Location = new System.Drawing.Point(485, 553);
+            this.label2.Location = new System.Drawing.Point(551, 571);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(277, 34);
             this.label2.TabIndex = 8;
@@ -116,7 +116,7 @@
             this.label3.BackColor = System.Drawing.Color.Transparent;
             this.label3.Font = new System.Drawing.Font("Garamond", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label3.ForeColor = System.Drawing.Color.White;
-            this.label3.Location = new System.Drawing.Point(184, 609);
+            this.label3.Location = new System.Drawing.Point(268, 628);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(886, 34);
             this.label3.TabIndex = 9;
@@ -126,7 +126,7 @@
             // pictureBox4
             // 
             this.pictureBox4.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox4.Image")));
-            this.pictureBox4.Location = new System.Drawing.Point(469, 33);
+            this.pictureBox4.Location = new System.Drawing.Point(503, 33);
             this.pictureBox4.Name = "pictureBox4";
             this.pictureBox4.Size = new System.Drawing.Size(115, 67);
             this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -144,7 +144,7 @@
             this.pnlSidebar.Dock = System.Windows.Forms.DockStyle.Left;
             this.pnlSidebar.Location = new System.Drawing.Point(0, 0);
             this.pnlSidebar.Name = "pnlSidebar";
-            this.pnlSidebar.Size = new System.Drawing.Size(168, 669);
+            this.pnlSidebar.Size = new System.Drawing.Size(233, 703);
             this.pnlSidebar.TabIndex = 12;
             this.pnlSidebar.Paint += new System.Windows.Forms.PaintEventHandler(this.pnlSidebar_Paint);
             // 
@@ -159,7 +159,7 @@
             this.btnProfile.IconFont = FontAwesome.Sharp.IconFont.Auto;
             this.btnProfile.IconSize = 28;
             this.btnProfile.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnProfile.Location = new System.Drawing.Point(0, 618);
+            this.btnProfile.Location = new System.Drawing.Point(0, 652);
             this.btnProfile.Name = "btnProfile";
             this.btnProfile.Size = new System.Drawing.Size(168, 50);
             this.btnProfile.TabIndex = 4;
@@ -180,9 +180,9 @@
             this.btnTrainer.IconFont = FontAwesome.Sharp.IconFont.Auto;
             this.btnTrainer.IconSize = 28;
             this.btnTrainer.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnTrainer.Location = new System.Drawing.Point(0, 150);
+            this.btnTrainer.Location = new System.Drawing.Point(0, 207);
             this.btnTrainer.Name = "btnTrainer";
-            this.btnTrainer.Size = new System.Drawing.Size(168, 50);
+            this.btnTrainer.Size = new System.Drawing.Size(233, 69);
             this.btnTrainer.TabIndex = 3;
             this.btnTrainer.Text = "Personal Trainer";
             this.btnTrainer.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -201,9 +201,9 @@
             this.btnMembership.IconFont = FontAwesome.Sharp.IconFont.Auto;
             this.btnMembership.IconSize = 28;
             this.btnMembership.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnMembership.Location = new System.Drawing.Point(0, 100);
+            this.btnMembership.Location = new System.Drawing.Point(0, 138);
             this.btnMembership.Name = "btnMembership";
-            this.btnMembership.Size = new System.Drawing.Size(168, 50);
+            this.btnMembership.Size = new System.Drawing.Size(233, 69);
             this.btnMembership.TabIndex = 2;
             this.btnMembership.Text = "Membership";
             this.btnMembership.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -222,9 +222,9 @@
             this.btnStore.IconFont = FontAwesome.Sharp.IconFont.Auto;
             this.btnStore.IconSize = 28;
             this.btnStore.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnStore.Location = new System.Drawing.Point(0, 50);
+            this.btnStore.Location = new System.Drawing.Point(0, 69);
             this.btnStore.Name = "btnStore";
-            this.btnStore.Size = new System.Drawing.Size(168, 50);
+            this.btnStore.Size = new System.Drawing.Size(233, 69);
             this.btnStore.TabIndex = 1;
             this.btnStore.Text = "Store";
             this.btnStore.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -244,7 +244,7 @@
             this.btnDashboard.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnDashboard.Location = new System.Drawing.Point(0, 0);
             this.btnDashboard.Name = "btnDashboard";
-            this.btnDashboard.Size = new System.Drawing.Size(168, 50);
+            this.btnDashboard.Size = new System.Drawing.Size(233, 69);
             this.btnDashboard.TabIndex = 0;
             this.btnDashboard.Text = "Dashboard";
             this.btnDashboard.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -256,9 +256,10 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoSize = true;
             this.BackgroundImage = global::TOA_Fitness.Properties.Resources.download__13_;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.ClientSize = new System.Drawing.Size(1092, 669);
+            this.ClientSize = new System.Drawing.Size(1182, 703);
             this.Controls.Add(this.pnlSidebar);
             this.Controls.Add(this.pictureBox4);
             this.Controls.Add(this.label3);

@@ -114,7 +114,7 @@
             this.panelProductTracksuit.Controls.Add(this.radioButtonSIzeTrackSuitM);
             this.panelProductTracksuit.Controls.Add(this.label1);
             this.panelProductTracksuit.Controls.Add(this.pictureBoxTrackSuit);
-            this.panelProductTracksuit.Location = new System.Drawing.Point(176, 112);
+            this.panelProductTracksuit.Location = new System.Drawing.Point(208, 112);
             this.panelProductTracksuit.Margin = new System.Windows.Forms.Padding(4);
             this.panelProductTracksuit.Name = "panelProductTracksuit";
             this.panelProductTracksuit.Size = new System.Drawing.Size(920, 294);
@@ -127,9 +127,8 @@
             this.labelPriceTracsuit.ForeColor = System.Drawing.SystemColors.Control;
             this.labelPriceTracsuit.Location = new System.Drawing.Point(99, 186);
             this.labelPriceTracsuit.Name = "labelPriceTracsuit";
-            this.labelPriceTracsuit.Size = new System.Drawing.Size(62, 26);
+            this.labelPriceTracsuit.Size = new System.Drawing.Size(2, 26);
             this.labelPriceTracsuit.TabIndex = 12;
-            this.labelPriceTracsuit.Text = "label6";
             // 
             // labelTracSuitDescripstin
             // 
@@ -139,7 +138,6 @@
             this.labelTracSuitDescripstin.Name = "labelTracSuitDescripstin";
             this.labelTracSuitDescripstin.Size = new System.Drawing.Size(402, 136);
             this.labelTracSuitDescripstin.TabIndex = 11;
-            this.labelTracSuitDescripstin.Text = "label6";
             // 
             // labelPrice
             // 
@@ -251,7 +249,7 @@
             this.panelProductWaterBottle.Controls.Add(this.radioButtonBottleM2);
             this.panelProductWaterBottle.Controls.Add(this.label2);
             this.panelProductWaterBottle.Controls.Add(this.pictureBoxBottle);
-            this.panelProductWaterBottle.Location = new System.Drawing.Point(194, 434);
+            this.panelProductWaterBottle.Location = new System.Drawing.Point(212, 435);
             this.panelProductWaterBottle.Margin = new System.Windows.Forms.Padding(4);
             this.panelProductWaterBottle.Name = "panelProductWaterBottle";
             this.panelProductWaterBottle.Size = new System.Drawing.Size(902, 284);
@@ -264,9 +262,8 @@
             this.labelBottlePrice.ForeColor = System.Drawing.SystemColors.Control;
             this.labelBottlePrice.Location = new System.Drawing.Point(99, 186);
             this.labelBottlePrice.Name = "labelBottlePrice";
-            this.labelBottlePrice.Size = new System.Drawing.Size(62, 26);
+            this.labelBottlePrice.Size = new System.Drawing.Size(2, 26);
             this.labelBottlePrice.TabIndex = 13;
-            this.labelBottlePrice.Text = "label6";
             // 
             // labelBottleDescription
             // 
@@ -569,7 +566,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoScroll = true;
             this.BackgroundImage = global::TOA_Fitness.Properties.Resources.download__13_;
-            this.ClientSize = new System.Drawing.Size(1109, 1050);
+            this.ClientSize = new System.Drawing.Size(1182, 703);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.panelNevigationButtons);
             this.Controls.Add(this.ButtonCart);
@@ -580,6 +577,7 @@
             this.Font = new System.Drawing.Font("Microsoft Sans Serif", 11F);
             this.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.Name = "Store";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "StoreAbid";
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxLogo)).EndInit();
             this.panelProductTracksuit.ResumeLayout(false);

@@ -261,7 +261,7 @@
             // 
             // txtMembership
             // 
-            this.txtMembership.Location = new System.Drawing.Point(896, 411);
+            this.txtMembership.Location = new System.Drawing.Point(916, 411);
             this.txtMembership.Name = "txtMembership";
             this.txtMembership.ReadOnly = true;
             this.txtMembership.Size = new System.Drawing.Size(194, 22);
@@ -269,7 +269,7 @@
             // 
             // txtStatus
             // 
-            this.txtStatus.Location = new System.Drawing.Point(896, 460);
+            this.txtStatus.Location = new System.Drawing.Point(916, 457);
             this.txtStatus.Name = "txtStatus";
             this.txtStatus.ReadOnly = true;
             this.txtStatus.Size = new System.Drawing.Size(194, 22);
@@ -307,7 +307,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = global::TOA_Fitness.Properties.Resources.Moody_Blue_Gym_Equipment_Background1;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.ClientSize = new System.Drawing.Size(1111, 647);
+            this.ClientSize = new System.Drawing.Size(1182, 703);
             this.Controls.Add(this.btnRenewMembership);
             this.Controls.Add(this.btnEdit);
             this.Controls.Add(this.txtStatus);
@@ -326,6 +326,7 @@
             this.Controls.Add(this.pictureBox2);
             this.Controls.Add(this.panel1);
             this.Name = "Profile";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "User_Profile";
             this.Load += new System.EventHandler(this.Form8_Load);
             this.panel1.ResumeLayout(false);
